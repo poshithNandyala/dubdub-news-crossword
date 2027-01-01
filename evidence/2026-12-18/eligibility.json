@@ -1,0 +1,509 @@
+[
+  {
+    "number": 0,
+    "source": "03f7ad0d8523",
+    "answer": "DUNE",
+    "clue": "Science fiction film franchise that impacted Vrushakarma show counts",
+    "digest": "533644605e9008f1713d830b191dbe812cde8eb2650b4d17d35f0d33b06ac52d",
+    "support": "",
+    "visible_ids": [],
+    "event": "6aabfa319e2c",
+    "method": "independent",
+    "proof_hash": "2139f093ce28441c5a37152c4db73892fd933d0c7cc368a76f5fe20f529c2743",
+    "decision": "exclude",
+    "reason": "Other releases also displaced shows and the story does not identify genre."
+  },
+  {
+    "number": 1,
+    "source": "3d0789153824",
+    "answer": "JAWAN",
+    "clue": "Shah Rukh Khan film whose runtime is surpassed by King",
+    "digest": "71d17b94876c00d5507dc1a8b5ecad28cca75fe69757081a61c29b7d5c3bf6dc",
+    "support": "",
+    "visible_ids": [],
+    "event": "c5590e73c149",
+    "method": "independent",
+    "proof_hash": "09abb12dd4861a96bd6e9102c7ef531525c6793446d16f2b112e5e9765f6c8fd",
+    "decision": "exclude",
+    "reason": "Three films are listed, including another five-letter title."
+  },
+  {
+    "number": 2,
+    "source": "3d0789153824",
+    "answer": "HINDI",
+    "clue": "Language in which the film King is set to arrive",
+    "digest": "1ea9104e0532ee46f491fe2e4663f1673c6a854140830c8a93cef73acd846f04",
+    "support": "",
+    "visible_ids": [],
+    "event": "c5590e73c149",
+    "method": "independent",
+    "proof_hash": "6fdede6df403c1639365aded77069c518ccb9df3f2a8c4d1f8fcf74840bd0678",
+    "decision": "exclude",
+    "reason": "Three languages are listed and two have five letters."
+  },
+  {
+    "number": 3,
+    "source": "41b33f2c6f5b",
+    "answer": "NEPAL",
+    "clue": "Country that held a security meeting with India in Kathmandu",
+    "digest": "036643f5fee93d045c22c0fc0c95032f27f0c8c2b94aba8a29a19b99b4338f56",
+    "support": "",
+    "visible_ids": [
+      "41b33f2c6f5b"
+    ],
+    "event": "fa8b7a71d0d7",
+    "method": "independent",
+    "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 4,
+    "source": "41b33f2c6f5b",
+    "answer": "MUNU",
+    "clue": "First name of the Additional Secretary representing India",
+    "digest": "25f8f86b6a12e8f0539fd9f786e92434ab1127ccad03123a0895c35e7a727c03",
+    "support": "",
+    "visible_ids": [],
+    "event": "fa8b7a71d0d7",
+    "method": "independent",
+    "proof_hash": "ed1182a6c9f6ec42d67f7a5b3b4f7c0553442d69fe50366e77caadb8eca2872e",
+    "decision": "exclude",
+    "reason": "Additional Secretary has no ministry or event anchor."
+  },
+  {
+    "number": 5,
+    "source": "42de085af57a",
+    "answer": "MODI",
+    "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot",
+    "digest": "5e11a06054720facc1e514de6cb96360973aa58c576c3f4c2b30ff020b80127f",
+    "support": "",
+    "visible_ids": [
+      "42de085af57a",
+      "ad7a5d5c3f65"
+    ],
+    "event": "0e37f985e2e0",
+    "method": "independent",
+    "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 6,
+    "source": "42de085af57a",
+    "answer": "ISRAEL",
+    "clue": "Country whose Prime Minister spoke with Narendra Modi",
+    "digest": "05a52d1a3da39f602e27c23fcf1ac52e67553edfaf9c24b4fc25310d627f87e4",
+    "support": "",
+    "visible_ids": [
+      "42de085af57a"
+    ],
+    "event": "0e37f985e2e0",
+    "method": "independent",
+    "proof_hash": "dd3ebbf6a1b2b664887306f2bfef52f4e1a36fd0ea3b030a55f361e33566db83",
+    "decision": "exclude",
+    "reason": "The Indian Prime Minister has several different counterparts. The question lacks a meeting or name anchor."
+  },
+  {
+    "number": 7,
+    "source": "497622e812f2",
+    "answer": "DELHI",
+    "clue": "City where the Export Promotion Councils meeting was inaugurated",
+    "digest": "4bb4b2324a5aca71d4ef9073161b30ecae3e7aea43a355b884f5eb16e6d3a266",
+    "support": "497622e812f2",
+    "visible_ids": [
+      "497622e812f2",
+      "74b2d32014fa",
+      "9614ee1df79b",
+      "eeb63aac6304"
+    ],
+    "event": "2cab85fb3d01",
+    "method": "independent",
+    "proof_hash": "21ff55556e3146d890928fd2527b0944adfeabee1277c3befe494dcdfea4be7f",
+    "decision": "exclude",
+    "reason": "Incomplete place or entity name for the type requested"
+  },
+  {
+    "number": 8,
+    "source": "497622e812f2",
+    "answer": "GIRIRAJ",
+    "clue": "First name of the Union Textiles Minister",
+    "digest": "a240b39d03b26cfabca5a22ffba77261f52b5c154da70926fcd078402e319313",
+    "support": "",
+    "visible_ids": [
+      "497622e812f2"
+    ],
+    "event": "2cab85fb3d01",
+    "method": "independent",
+    "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 9,
+    "source": "5e7d5b474d3e",
+    "answer": "HOCKEY",
+    "clue": "Sport in which Jharkhand won the girls' gold medal",
+    "digest": "b5c1f3d3994b527c6b76880f7a8e5f9d49d8dd819ab3aee964c558f27f463d25",
+    "support": "",
+    "visible_ids": [],
+    "event": "eb0252ddac73",
+    "method": "independent",
+    "proof_hash": "1a2ad007f089f47b5488fd72549891ee04f12009cc800c113d7a3d6d936315f9",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 10,
+    "source": "74b2d32014fa",
+    "answer": "WEEK",
+    "clue": "Duration of the Good Governance event launched by Jitendra Singh",
+    "digest": "19c5040097fb912368bdd6b68817e0b74a4a33dcdbb0e649c5f39148eca09c68",
+    "support": "",
+    "visible_ids": [],
+    "event": "72bbf719933f",
+    "method": "independent",
+    "proof_hash": "68f339e406e4b1920a8781a2699b8437351b0bd424763204330fd40c54ac3b9f",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 11,
+    "source": "7fb600d8fd6e",
+    "answer": "ROYALS",
+    "clue": "IPL franchise that bought Hyderabad batter Kodimela Himateja",
+    "digest": "dd32e1fde90a16a4ec2334e6683b4a6629d9873fe3e5cb7d7c3dc3495e4261ef",
+    "support": "",
+    "visible_ids": [
+      "7fb600d8fd6e"
+    ],
+    "event": "dabf8e2a320f",
+    "method": "independent",
+    "proof_hash": "46ac89cf6ceb0469ec7e1c051454266a5e1cb8b0fec90fae03cf2f3beed58480",
+    "decision": "exclude",
+    "reason": "The complete franchise name is Rajasthan Royals. A full-name headline completion is independently available."
+  },
+  {
+    "number": 12,
+    "source": "7fb600d8fd6e",
+    "answer": "KHAMMAM",
+    "clue": "City associated with the Aces team in the TG20 league",
+    "digest": "002820025959a9bb66ded52ad3cdf1c09d2acabbee46576426cf5e0178801a11",
+    "support": "",
+    "visible_ids": [],
+    "event": "dabf8e2a320f",
+    "method": "independent",
+    "proof_hash": "fbadeca2ecf7cef0035a4f3e99272a4398139a25bd1ecef8d3ce29ac153e3ec0",
+    "decision": "exclude",
+    "reason": "Association with a team does not by itself establish the named administrative category."
+  },
+  {
+    "number": 13,
+    "source": "7fb600d8fd6e",
+    "answer": "ADILABAD",
+    "clue": "District where Himateja’s parents are originally from",
+    "digest": "4867d4120880727bf49cf4732972fdf37d46fb29b932603c51cf62ac53fa057a",
+    "support": "",
+    "visible_ids": [],
+    "event": "dabf8e2a320f",
+    "method": "independent",
+    "proof_hash": "b304ad534f5517fd8143f23fc7a5e287216211e721aa44c16814135e07d3e9fc",
+    "decision": "exclude",
+    "reason": "The source names Adilabad but does not establish a district rather than a city."
+  },
+  {
+    "number": 14,
+    "source": "9614ee1df79b",
+    "answer": "JUAL",
+    "clue": "First name of the Tribal Affairs Minister attending the event",
+    "digest": "a0009b60aa549703035920345f657b918d7d414af01f10d594d8b46eb572badf",
+    "support": "",
+    "visible_ids": [],
+    "event": "873dcb6c04a5",
+    "method": "independent",
+    "proof_hash": "98078b788b5d552917e380e353fca6a97006d05058624d8a09a5419a03113a30",
+    "decision": "exclude",
+    "reason": "The event is unnamed and the evidence is a planned appearance."
+  },
+  {
+    "number": 15,
+    "source": "9614ee1df79b",
+    "answer": "FICCI",
+    "clue": "Organisation that is organising the India Women Trade Fair",
+    "digest": "413eba54ebdbdd6e88d33d91ad8b299985a7dd8e45d83b61112ddf45cc738d43",
+    "support": "",
+    "visible_ids": [],
+    "event": "873dcb6c04a5",
+    "method": "independent",
+    "proof_hash": "02e9459f536dee2099f08ffd14ba0c34a981303504b4bc3ccaa04b6fe1496f71",
+    "decision": "exclude",
+    "reason": "FICCI Ladies Organisation is not the same as its parent."
+  },
+  {
+    "number": 16,
+    "source": "ad7a5d5c3f65",
+    "answer": "SNAKE",
+    "clue": "Stage name of the French DJ who wants Indian citizenship",
+    "digest": "33a6d61d5f539611e91fb102fe4692f71c2c81fda13904b991e393c983806e46",
+    "support": "",
+    "visible_ids": [
+      "ad7a5d5c3f65"
+    ],
+    "event": "3157a44a1686",
+    "method": "independent",
+    "proof_hash": "8debbbf15b521dc026d089233edc55b85824117bc49216a5259f97831bbc9f41",
+    "decision": "exclude",
+    "reason": "The name DJ Snake is incomplete and the statement was a joke."
+  },
+  {
+    "number": 17,
+    "source": "ad7a5d5c3f65",
+    "answer": "RAHMAN",
+    "clue": "Surname of the legendary music composer DJ Snake met",
+    "digest": "6a82a35968baef8326bb294c6fd606d9ba4287481c06a215805813ddc9594edd",
+    "support": "",
+    "visible_ids": [],
+    "event": "3157a44a1686",
+    "method": "independent",
+    "proof_hash": "1ff84ac92c0a2d8b9ed38fc2d2672247c81396a9879da0d9564851bba1366a1c",
+    "decision": "exclude",
+    "reason": "The wording assumes a meeting and a surname classification. Evidence concerns possible collaboration."
+  },
+  {
+    "number": 18,
+    "source": "ad7a5d5c3f65",
+    "answer": "MUMBAI",
+    "clue": "City where DJ Snake is scheduled to perform on December 19",
+    "digest": "1f099110ac284877da28ebaba185a4f6b518129d9f8f81ba2775009cca2565b9",
+    "support": "",
+    "visible_ids": [],
+    "event": "3157a44a1686",
+    "method": "independent",
+    "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 19,
+    "source": "d21f3dc814a3",
+    "answer": "RAMIT",
+    "clue": "First name of the Indian player who defeated Nicolas Mueller",
+    "digest": "43144205da2b1aee3e5877ca807726e4e01d96d1ff5e1f179ae85593334594e5",
+    "support": "",
+    "visible_ids": [],
+    "event": "6c570eca3819",
+    "method": "independent",
+    "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 20,
+    "source": "e3479cc37ebb",
+    "answer": "ANDHRA",
+    "clue": "State where the uncapped leg-spinner Bailapudi Yeswanth is from",
+    "digest": "6ac6df7da3e831f04f95e2b2cf62f7a0d40bbca1660b2d512e4547d6f971bc33",
+    "support": "",
+    "visible_ids": [],
+    "event": "e0aed626f2d4",
+    "method": "independent",
+    "proof_hash": "e4792cd579c18ebe07aaabfa18b315d564ded4cf048c555c28dbb49bb04dc8c8",
+    "decision": "exclude",
+    "reason": "Incomplete place or entity name for the type requested"
+  },
+  {
+    "number": 21,
+    "source": "eeb63aac6304",
+    "answer": "BHUTAN",
+    "clue": "Country whose 119th National Day was celebrated in New Delhi",
+    "digest": "b198ab17f1ce3710d41469e098d9e572c526028ad33c31e640d1fe408152ba04",
+    "support": "eeb63aac6304",
+    "visible_ids": [
+      "eeb63aac6304"
+    ],
+    "event": "c9c386dcbb0a",
+    "method": "independent",
+    "proof_hash": "17e125578d739059daae24e977ff834d6784431cc8b7024aecd5ce1ad9116136",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 22,
+    "source": "03f7ad0d8523",
+    "answer": "BOX",
+    "clue": "Vrushakarma ___ Office: Naga Chaitanya’s Film Surpasses Akhil Akkineni’s Lenin In India",
+    "digest": "4637d5bf1f445718de383b79d4395c9da3e5c051eba6e1d96cefe00fa24affaa",
+    "support": "03f7ad0d8523",
+    "visible_ids": [
+      "03f7ad0d8523"
+    ],
+    "event": "6aabfa319e2c",
+    "method": "exact headline completion",
+    "proof_hash": "cd37302257f6375f65af11b9fc9e324d0a0df1b2c7181f7bfc48f6e19b0213a0",
+    "decision": "exclude",
+    "reason": "Generic Box Office fragment rather than a news hook."
+  },
+  {
+    "number": 23,
+    "source": "3d0789153824",
+    "answer": "KING",
+    "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed",
+    "digest": "7c8983f2d4e949fc2bcc7239ab7a61c39320c99570408c1653db23b4a83f45ef",
+    "support": "3d0789153824",
+    "visible_ids": [
+      "3d0789153824"
+    ],
+    "event": "c5590e73c149",
+    "method": "exact headline completion",
+    "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 24,
+    "source": "41b33f2c6f5b",
+    "answer": "NEPAL",
+    "clue": "India and ___ review defence and security cooperation at 17th bilateral meeting",
+    "digest": "906a3a658c01c83f4c2afb47cb8f603d8322d4a0c808f046a0bbf5ac9d58e470",
+    "support": "41b33f2c6f5b",
+    "visible_ids": [
+      "41b33f2c6f5b"
+    ],
+    "event": "fa8b7a71d0d7",
+    "method": "exact headline completion",
+    "proof_hash": "eea562f83bbe926bc589eb19e21096c711997ee1e3a529c790043e6df7681e4b",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 25,
+    "source": "5e7d5b474d3e",
+    "answer": "KHELO",
+    "clue": "___ India Youth Games: Ranaware, Krishna Chandra set records",
+    "digest": "1949273f68343cb097d5a3f995de79bc3269cbe47ed0b951b016cf4b9322da53",
+    "support": "5e7d5b474d3e",
+    "visible_ids": [
+      "5e7d5b474d3e"
+    ],
+    "event": "eb0252ddac73",
+    "method": "exact headline completion",
+    "proof_hash": "d9c4687bf78c7e4629931487d411677ab0e40193df82fb62e4c6dcfae2c46ded",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 26,
+    "source": "74b2d32014fa",
+    "answer": "UNION",
+    "clue": "___ Minister Jitendra Singh launches Prashasan Gaon Ki Ore Campaign 2026 in New Delhi",
+    "digest": "de3568320ae826ae3e25ab05dd355c385b3a94b39d9224f35ef44f6b932e73ab",
+    "support": "74b2d32014fa",
+    "visible_ids": [
+      "74b2d32014fa",
+      "eeb63aac6304"
+    ],
+    "event": "72bbf719933f",
+    "method": "exact headline completion",
+    "proof_hash": "31bfef988faf77834b3003fde74998774014a43b5109a65b5452be0692f11255",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 27,
+    "source": "7fb600d8fd6e",
+    "answer": "ROYALS",
+    "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction",
+    "digest": "77bae2796bcd063671679f9f2a0ebf2ac7b56d94858791041823b81d099bcfc1",
+    "support": "7fb600d8fd6e",
+    "visible_ids": [
+      "7fb600d8fd6e"
+    ],
+    "event": "dabf8e2a320f",
+    "method": "exact headline completion",
+    "proof_hash": "a68521809e05b83fa14de2017be40359b08a829cfeccd90712098c0748cdf26a",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 28,
+    "source": "9614ee1df79b",
+    "answer": "VICE",
+    "clue": "___ President C P Radhakrishnan to inaugurate Rani Durgavati Mahila Sammelan in New Delhi today",
+    "digest": "57672a9c3f536ebaf11cc94c734920ff128d01831474fda610dec4df04bdcacc",
+    "support": "9614ee1df79b",
+    "visible_ids": [
+      "9614ee1df79b"
+    ],
+    "event": "873dcb6c04a5",
+    "method": "exact headline completion",
+    "proof_hash": "8184375726ab7ca8c3c2a482d84cc1264cc9b50bce99520e6d26e3486b973d7a",
+    "decision": "exclude",
+    "reason": "Long institutional heading and ambiguous generic blank."
+  },
+  {
+    "number": 29,
+    "source": "ad7a5d5c3f65",
+    "answer": "WAITING",
+    "clue": "___ for Indian citizenship: DJ Snake on PM Modi’s reel",
+    "digest": "1dc27f5baff3f89a19be489ad24f9b10e956796b3e3f5344f8fa934a497cd8be",
+    "support": "ad7a5d5c3f65",
+    "visible_ids": [
+      "ad7a5d5c3f65"
+    ],
+    "event": "3157a44a1686",
+    "method": "exact headline completion",
+    "proof_hash": "40b05f4552693e128559b0fb9f693803b9c4e0171ae60d7a81fdac9bc1fd4385",
+    "decision": "exclude",
+    "reason": "An arbitrary opening verb is weak as a news answer."
+  },
+  {
+    "number": 30,
+    "source": "d21f3dc814a3",
+    "answer": "SQUASH",
+    "clue": "India men storm into semifinals of World ___ Team Championships in Cheongju, South Korea",
+    "digest": "a40273bbcfc6fc81c298b6508408dd192ec8238bc417f8f520a731f74c33bf67",
+    "support": "d21f3dc814a3",
+    "visible_ids": [
+      "d21f3dc814a3",
+      "e49f76fa1a5c"
+    ],
+    "event": "6c570eca3819",
+    "method": "exact headline completion",
+    "proof_hash": "309c306ae979f84b690190ca817d28f3a11bc75c05a23dc66a56e428ac10eb5c",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 31,
+    "source": "e3479cc37ebb",
+    "answer": "HETMYER",
+    "clue": "SRH expected ___ to fetch higher auction price: Varun Aaron",
+    "digest": "a285f4fe55fa66a42c026de3e87671dee5405bbc0a229eaf17f8e8c698d5dfaa",
+    "support": "e3479cc37ebb",
+    "visible_ids": [
+      "e3479cc37ebb"
+    ],
+    "event": "e0aed626f2d4",
+    "method": "exact headline completion",
+    "proof_hash": "083b9015dcabee9b28e7d26a07bb4f6e1f70205fc3f932c0d2d3f06d449adc33",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 32,
+    "source": "eeb63aac6304",
+    "answer": "UNION",
+    "clue": "___ Minister Manohar Lal participates in 119th National Day Celebrations of Bhutan in New Delhi",
+    "digest": "5e7d74f9d38b6fc38e7f0e6320b7156be9c4b78f3378964374f49e24a52f2996",
+    "support": "eeb63aac6304",
+    "visible_ids": [
+      "74b2d32014fa",
+      "eeb63aac6304"
+    ],
+    "event": "c9c386dcbb0a",
+    "method": "exact headline completion",
+    "proof_hash": "9af7bce272e6e932c1bd8f0dbd646604eaa04ff8f9a48eeb38de8e907b4ac388",
+    "decision": "exclude",
+    "reason": "Generic office title and long heading."
+  }
+]

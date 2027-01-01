@@ -1,0 +1,97 @@
+{
+  "2026-12-17": {
+    "capture": "2e4cc30de6a64a8e628e62840d1094ad2b02dc7cdc2880cfcc1aae6ed51dcbd4",
+    "excluded": {
+      "976b00d94bd6": "Local event licensing, outside films, music and celebrities."
+    },
+    "ids": [
+      "100696ce291e",
+      "1d8341ec92b7",
+      "33ffb68e01a8",
+      "4f5099472b5c",
+      "54730dfddb47",
+      "5ba6f449a603",
+      "6b1dd8bf0308",
+      "98239c9cae43",
+      "b39dd0788906",
+      "c32c146b5b5a",
+      "d06e4aca3200",
+      "d89564204c10",
+      "de3c875ecfc9",
+      "ecea381044f5",
+      "ed2cf5753844",
+      "fcaa9caf82f9"
+    ],
+    "digest": "fbca30630857f7ddce91da6b833953179f144b798b54519d96dbdd4cef04cbbc",
+    "counts": {
+      "entertainment": 4,
+      "current_affairs": 7,
+      "sports": 5
+    }
+  },
+  "2026-12-18": {
+    "capture": "431b5812b242d7fe0c904e662ee72c1c173aa36a68d8ab6e004ecae906376cfc",
+    "excluded": {
+      "078309c98f3f": "Private medical circumstances.",
+      "315d6f059661": "Arrest is central to the framing.",
+      "49547d71d7b9": "Live theatre listings, outside the assigned entertainment categories.",
+      "7d95eeb30c94": "Attack with possible casualties.",
+      "d25120c4bedf": "Evergreen ranking marked as a last update. Excluded from dated reporting."
+    },
+    "ids": [
+      "03f7ad0d8523",
+      "3d0789153824",
+      "41b33f2c6f5b",
+      "42de085af57a",
+      "497622e812f2",
+      "5e7d5b474d3e",
+      "74b2d32014fa",
+      "7fb600d8fd6e",
+      "9614ee1df79b",
+      "ad7a5d5c3f65",
+      "d21f3dc814a3",
+      "e3479cc37ebb",
+      "e49f76fa1a5c",
+      "eeb63aac6304"
+    ],
+    "digest": "86232bd9480826f5a6ac56baa2b07feb3dcaffcfcc0de4436fd66a0a58d1fcad",
+    "counts": {
+      "entertainment": 3,
+      "current_affairs": 6,
+      "sports": 5
+    }
+  },
+  "2026-12-31": {
+    "capture": "b96d6f624bc846179bcf681f46a2306af04dec7da0efde66417f02946c869935",
+    "excluded": {
+      "16b2bd412683": "Pilgrimage coverage, outside the three news domains.",
+      "24fab4903e85": "Private relationship rumour.",
+      "298ea47e97f3": "Avalanche fatalities.",
+      "30616b7e2192": "Religious festival greetings rather than a political development.",
+      "31ac9e7437b3": "Personal insult and celebrity dispute.",
+      "ffc0ffdb0ca3": "Personal dispute with cross-border political framing."
+    },
+    "ids": [
+      "189734a3bbd7",
+      "2c5346534f82",
+      "4eebb1802981",
+      "877b20df8d56",
+      "880ab800e128",
+      "92916416ab16",
+      "94ed1c25b967",
+      "9e596e1ac903",
+      "b7930a52f643",
+      "b9f8b59e5a66",
+      "bf29f6d71470",
+      "c33a98488bed",
+      "cd9c7986f816",
+      "eb183547adb6"
+    ],
+    "digest": "492b92e5f53d881ecd131f756fc03d0c4fd20a22e1a353a29bf7310e52e11222",
+    "counts": {
+      "current_affairs": 4,
+      "sports": 7,
+      "entertainment": 3
+    }
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "day": "2026-12-31",
+  "id": "final-3",
+  "internal": "16580e0bc2dc1d2e69f2",
+  "digest": "c4179575ee64ceb698f47f8e8fe9d64c02cdeb90eb9b9648cee0a9ad2323234a",
+  "attempts": [
+    {
+      "persona": "sports_fan",
+      "turn": 1,
+      "word": "1A",
+      "topic": "sports",
+      "pattern": "_______",
+      "length": 7,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "CRICKET",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 2,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "C__",
+      "length": 3,
+      "streak_before": 0,
+      "crossings": [
+        1
+      ],
+      "guess": "CUP",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 3,
+      "word": "3A",
+      "topic": "sports",
+      "pattern": "___P__",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "BHOPLA",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 2,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.5561290322580645
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 4,
+      "word": "5D",
+      "topic": "sports",
+      "pattern": "______",
+      "length": 6,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "NORWAY",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 5,
+      "word": "7D",
+      "topic": "sports",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "MURMU",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 6,
+      "word": "8A",
+      "topic": "entertainment",
+      "pattern": "M___A",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        1,
+        5
+      ],
+      "guess": "MYSAA",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 5,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 7,
+      "word": "6A",
+      "topic": "current_affairs",
+      "pattern": "___M_",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "MYMMP",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 5,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 8,
+      "word": "4D",
+      "topic": "entertainment",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "KOLKA",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 2,
+      "score": 5,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 1,
+      "word": "4D",
+      "topic": "entertainment",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "HITEX",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.5561290322580645
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 2,
+      "word": "8A",
+      "topic": "entertainment",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "MYSAA",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 3,
+      "word": "3A",
+      "topic": "sports",
+      "pattern": "_H____",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        2
+      ],
+      "guess": "BHOHAR",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 2,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 4,
+      "word": "5D",
+      "topic": "sports",
+      "pattern": "____A_",
+      "length": 6,
+      "streak_before": 1,
+      "crossings": [
+        5
+      ],
+      "guess": "NORWAY",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 5,
+      "word": "6A",
+      "topic": "current_affairs",
+      "pattern": "_T___",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        2
+      ],
+      "guess": "STAMP",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 6,
+      "word": "7D",
+      "topic": "sports",
+      "pattern": "M__M_",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        1,
+        4
+      ],
+      "guess": "MURMU",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 5,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 7,
+      "word": "1A",
+      "topic": "sports",
+      "pattern": "_______",
+      "length": 7,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "ATHLETI",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 5,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 8,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "___",
+      "length": 3,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "CUP",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 6,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 1,
+      "word": "6A",
+      "topic": "current_affairs",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "STAMP",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 2,
+      "word": "4D",
+      "topic": "entertainment",
+      "pattern": "__T__",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        3
+      ],
+      "guess": "KOTAQ",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 1,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 3,
+      "word": "7D",
+      "topic": "sports",
+      "pattern": "M____",
+      "length": 5,
+      "streak_before": 1,
+      "crossings": [
+        1
+      ],
+      "guess": "MURMU",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 4,
+      "word": "8A",
+      "topic": "entertainment",
+      "pattern": "M____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        1
+      ],
+      "guess": "MYSAA",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 5,
+      "word": "5D",
+      "topic": "sports",
+      "pattern": "____A_",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        5
+      ],
+      "guess": "NORWAY",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 6,
+      "word": "1A",
+      "topic": "sports",
+      "pattern": "_______",
+      "length": 7,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "THROWBQ",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 4,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 7,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "___",
+      "length": 3,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "CUP",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 5,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 8,
+      "word": "3A",
+      "topic": "sports",
+      "pattern": "___P__",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "DELPIR",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 5,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    }
+  ],
+  "metrics": {
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "hits": 3,
+    "all_three": true,
+    "distance": 0,
+    "early": 0,
+    "target_brier": 0.3447742811084226,
+    "forecast_target": {
+      "sports_fan": 0.3741884873910103,
+      "entertainment_fan": 0.45918635863458285,
+      "current_affairs_fan": 0.40822014285344743
+    },
+    "expected": {
+      "sports_fan": 3.824642553314409,
+      "entertainment_fan": 4.4759700168019245,
+      "current_affairs_fan": 4.320497739657404
+    }
+  },
+  "guess_brier": 0.17523787619970402
+}

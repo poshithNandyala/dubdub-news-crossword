@@ -1,0 +1,52 @@
+{
+  "snapshot": "fbca30630857f7ddce91da6b833953179f144b798b54519d96dbdd4cef04cbbc",
+  "drafts": 48,
+  "approved": 44,
+  "title_completions": 11,
+  "rejected": {
+    "generic hook": 4,
+    "answer leak": 3,
+    "weak identifying context": 3,
+    "review or proof": 5
+  },
+  "first": "829fc76e0d3932eb9f99908841ca17768d4aef8c8f2792c65c6a4b7ad201056a",
+  "full": "0b1ec3063d6254447174ecf026a98cb8a4063729ddccff619887555901f35edf",
+  "calls": [
+    {
+      "stage": "draft",
+      "request": "f7591dfce2ff645c399c5d1fccf2b59a79d56156d0004d8f8963b130fd9e6527",
+      "result": "b8119ec182ded17f903cccfc1fb09c0dde3f08f95f4720ee157766dacb16372b"
+    },
+    {
+      "stage": "independent",
+      "request": "0bab40e77952d84c282305120a0d88eda44616c7ee577e7d493e96762a07053f",
+      "result": "da65baeec75ab9d10b45168940daeac7b9f7c1ec437bae098e0c9a026597f915"
+    },
+    {
+      "stage": "headlines",
+      "request": "4a7e51d8e4e118f0d7249e66d91c1140d37cd96f490e2f23a071abd2280288e1",
+      "result": "7f13400d44c99f8c372d86dc751879b801cdd79eb5dd195c1ee52fa42bb6e4fe"
+    },
+    {
+      "stage": "draft",
+      "request": "514e8d57f03a9d254ca374aab0b0a82bc287764d3ce76a6350a10699ee66a81a",
+      "result": "b4ba741b04453ae8065f6b08641177920a2d1a77039583c76e7b755baea9674e"
+    },
+    {
+      "stage": "draft",
+      "request": "167eb9eecfc9ace106a5265a700c8d00e5ccd09fea31cca79be134e9528a1f35",
+      "result": "251533b1ff289039b7ace2fb07d39f8c98d22f39cfbe8eac88d166451caab97f"
+    },
+    {
+      "stage": "independent",
+      "request": "a63d94974134ffe898578e0993f2ddf094250898ea0be3c1f468339f1769c439",
+      "result": "300a9ab6fea5176936a1c01ef0cd1c1e2ca28bdc2a8c745cd08842ea772899af"
+    },
+    {
+      "stage": "headlines",
+      "request": "fcc5048ffce37ac56d14e43a13aaa828fb780414a6e66e48563bebffbf357847",
+      "result": "fe05f13c06e509b7712eca0ba53be2974c1b291b88372a4bbab5fe3f11e02158"
+    }
+  ],
+  "expanded": true
+}

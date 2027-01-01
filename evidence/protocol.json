@@ -1,0 +1,16 @@
+{
+  "version": "release-2027-01-01.1",
+  "submission_ist": "2027-01-01",
+  "prior_day": "2026-12-31",
+  "first_two": "First two days with valid packs, Dec 17 through 23 inclusive, ascending. Skip only insufficient news before drafting.",
+  "split": "No pilot, calibration or test day from this V2 creator. Dec 31 separately used by historical V1.",
+  "topic_control": "Check topic boundaries and publication metadata before generation. No scores or forecasts used for source eligibility.",
+  "editorial": "Apply V2 filters and independent review. Add documented pre-play editorial vetoes for scope, fact, sensitivity, ambiguity or unclear/incomplete names. No hand-written replacements.",
+  "recovery": "Only on insufficient coverage or a failed search. One pass on omitted IDs in original order, batches of at most six with the same prompts and checks.",
+  "lock": "Seal all three winners, their common source evidence and hashes before any release guess. No changes after play starts.",
+  "export": "Keep internal board IDs and map to final-1 through final-3 in chronological order. No changes to plays or clues.",
+  "selector": "visible",
+  "spec": "29cda281a494c2638b7d57890a44b3130f323ba526733d2422617b582a78fa73",
+  "archive": "33485aedbcfe9306edbb9f4863f83a34d1a741c872d15c1398c681bb861a27b6",
+  "checker": "f58904bcb1d9f8ab0527a071b03c24d5f310ffdf72af5cc2318b51d5abd18d1b"
+}

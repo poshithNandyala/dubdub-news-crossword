@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#CRICKET#",
+    "####U####",
+    "#BHOPAL##",
+    "##I#####N",
+    "#STAMP##O",
+    "##E#U###R",
+    "##X#R###W",
+    "####MYSAA",
+    "####U###Y"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CRICKET",
+      "topic": "sports",
+      "source": {
+        "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+        "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "Sport returning to the Olympic programme after 128 years"
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CUP",
+      "topic": "sports",
+      "source": {
+        "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+        "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BHOPAL",
+      "topic": "sports",
+      "source": {
+        "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+        "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "City hosting the 69th National Shooting Championship 2026"
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "HITEX",
+      "topic": "entertainment",
+      "source": {
+        "title": "Telangana Gaddar Film Awards on April 7",
+        "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "Convention complex hosting the Telangana film awards event"
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NORWAY",
+      "topic": "sports",
+      "source": {
+        "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+        "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "Home country of the World Number One Magnus Carlsen"
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "STAMP",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+        "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "MURMU",
+      "topic": "sports",
+      "source": {
+        "title": "President Droupadi Murmu calls upon tribal youth to recognise their sporting potential",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-calls-upon-tribal-youth-to-recognise-their-sporting-potential/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "President Droupadi ___ calls upon tribal youth to recognise their sporting potential"
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "MYSAA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+        "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+        "published_date": "2026-12-31"
+      },
+      "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        },
+        {
+          "word": "3A",
+          "guess": "BHOPLA"
+        },
+        {
+          "word": "5D",
+          "guess": "NORWAY"
+        },
+        {
+          "word": "7D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "6A",
+          "guess": "MYMMP"
+        },
+        {
+          "word": "4D",
+          "guess": "KOLKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "HITEX"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "3A",
+          "guess": "BHOHAR"
+        },
+        {
+          "word": "5D",
+          "guess": "NORWAY"
+        },
+        {
+          "word": "6A",
+          "guess": "STAMP"
+        },
+        {
+          "word": "7D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "1A",
+          "guess": "ATHLETI"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "STAMP"
+        },
+        {
+          "word": "4D",
+          "guess": "KOTAQ"
+        },
+        {
+          "word": "7D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "8A",
+          "guess": "MYSAA"
+        },
+        {
+          "word": "5D",
+          "guess": "NORWAY"
+        },
+        {
+          "word": "1A",
+          "guess": "THROWBQ"
+        },
+        {
+          "word": "2D",
+          "guess": "CUP"
+        },
+        {
+          "word": "3A",
+          "guess": "DELPIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

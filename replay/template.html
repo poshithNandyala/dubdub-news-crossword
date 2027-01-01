@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword Lab · Submission and V2 study</title>
+<style>
+:root{--bg:#f6f5ef;--ink:#152e30;--panel:#fffefa;--line:#d5dbd4;--soft:#546463;--green:#006c54;--mint:#dcf3e5;--warm:#ffc652;--rust:#a3371c;--rose:#fbe7dd;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+button,select,a{font:inherit;color:inherit}button,select{cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-weight:600}
+button:hover:not(:disabled),select:hover{border-color:var(--green);color:var(--green)}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,summary:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #1684bc;outline-offset:2px}
+button.dark,button.dark:hover:not(:disabled){background:var(--ink);color:white;border-color:var(--ink)}
+.wrap{width:min(1100px,94%);margin:auto}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+header>.wrap,nav,.row,.meta,.heading,.fans,.key,.legend,.steps{display:flex;align-items:center;gap:12px}
+header>.wrap,.spread{justify-content:space-between}
+header>.wrap{min-height:72px}.brand{display:flex;align-items:center;gap:11px;font:700 24px Georgia,serif;letter-spacing:-.9px}
+.logo{display:grid;grid-template-columns:repeat(3,10px);gap:2px;padding:2px;background:var(--ink);border-radius:3px}
+.logo i{height:10px;background:#fffefa}.logo i:nth-child(2),.logo i:nth-child(7){background:transparent}.logo i:nth-child(6){background:var(--warm)}
+nav{gap:4px}nav button{background:none;border:1px solid transparent;font-size:14px}
+nav [aria-pressed=true],.fans [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+nav button[aria-pressed=true]:hover,.fans button[aria-pressed=true]:hover{color:white}
+.eyebrow,.stamp,th,.mono{font:700 12px/1.45 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.stamp{display:flex;align-items:center;gap:8px;color:var(--soft);letter-spacing:.03em;font-size:11px}
+.stamp:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
+h1,h2,h3,p{margin:0}h1,h2,.clue{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.14}
+h1{font-size:clamp(34px,4vw,46px)}h2{font-size:27px}h3{font-size:17px}p{color:var(--soft)}
+.eyebrow{color:var(--green)}small,.hint{font-size:13px;color:var(--soft)}.tiny{font-size:12px}
+.heading{justify-content:space-between;flex-wrap:wrap;margin:30px 0 22px}.heading .eyebrow{margin-bottom:6px}
+.heading p{max-width:690px;margin-top:9px}.heading select{font-size:14px;max-width:100%}
+#main{min-height:74vh}.columns{display:grid;grid-template-columns:minmax(320px, .92fr) minmax(360px,1.08fr);gap:20px;align-items:stretch}
+.box{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:24px;min-width:0}
+.board{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px}
+.board .row,.board .legend{width:100%}.board .row button{padding:6px 11px;font-size:13px}
+.grid{display:grid;width:min(100%,395px);grid-template-columns:repeat(9,1fr);aspect-ratio:1;gap:1px;padding:3px;background:var(--ink);border-radius:4px}
+.cell{position:relative;background:#fffefa;display:grid;place-items:center;min-height:0;min-width:0;aspect-ratio:1}
+.cell b{font:700 clamp(18px,2.2vw,27px)/1 var(--mono);margin-top:5px}.cell sup{position:absolute;left:3px;top:1px;font:600 clamp(8px,.85vw,11px)/1.1 "Segoe UI",sans-serif}
+.solved{background:var(--mint);color:#075644}.active{background:#ffe6a9}.active.solved{background:var(--warm);color:var(--ink)}
+.legend{justify-content:center;flex-wrap:wrap;font-size:12px;color:var(--soft);gap:16px}.legend span:before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border:1px solid #0002;border-radius:2px;vertical-align:middle;background:var(--warm)}.legend .known:before{background:var(--mint)}
+.fans{gap:6px;align-items:stretch}.fans button{flex:1;font-size:14px;padding:10px 3px}.fans small{display:block;color:inherit;font:700 17px/1.5 var(--mono)}
+.play{display:flex;flex-direction:column;gap:18px}.play .hint{margin-top:8px}.key{align-items:flex-start;gap:8px}
+.clue{font-size:clamp(23px,2.1vw,29px);line-height:1.22;margin:10px 0 8px}
+.code{font:700 17px/1.4 var(--mono);letter-spacing:.1em;overflow-wrap:anywhere}
+.tag{display:inline-block;padding:4px 9px;border-radius:6px;font:700 12px/1.3 var(--mono);color:var(--soft);background:#ecefe9;letter-spacing:0}
+.good{background:var(--mint);color:var(--green)}.bad{background:var(--rose);color:var(--rust)}
+.result{border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 16px;background:#efefe8}
+.result .eyebrow{font-size:11px;color:var(--soft);margin-bottom:4px}.result .tag{margin-top:6px}
+.bottom{margin-top:auto}.steps{margin:10px 0 15px;gap:6px}
+.steps button{flex:1;min-width:23px;padding:7px 0;border:1px solid transparent;font:700 14px var(--mono)}
+.steps button[aria-current=step]{border:2px solid var(--ink);box-shadow:0 0 0 2px var(--panel) inset}
+.steps .skipped{background:#f0f0ed;color:var(--soft)}
+.link{color:var(--green);border:0;background:none;font-size:14px;text-decoration:underline;padding:2px 0}
+.sources{margin-top:20px}.sources summary{font-weight:650;font-size:17px;cursor:pointer}
+.item{display:grid;grid-template-columns:55px minmax(0,1fr) 105px;gap:10px;align-items:start;padding:15px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.item:first-of-type{margin-top:16px}.item a{display:inline-block;color:var(--green);margin-top:5px;font-size:13px}
+.item .code{font-size:15px;text-align:right}.item p{font-size:13px;margin-top:4px}
+.tablewrap{overflow-x:auto;margin:15px 0 4px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}
+td,th{padding:12px 11px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th{text-transform:uppercase;letter-spacing:.02em;color:var(--soft)}
+td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:none}.focus{background:#edf5ed}
+.score{font:700 15px var(--mono);display:inline-block;min-width:22px;text-align:center;padding:3px;border-radius:4px;margin-left:2px}
+.recap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}.card{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:20px}
+.card b{font:700 32px/1.5 Georgia,serif;display:block}.card .hint{font-size:13px}.spaced{margin-top:18px}.rounds{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+.bar{display:inline-block;width:90px;height:8px;background:#e1e6e0;margin-right:8px;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green)}
+footer{font-size:12px;color:var(--soft);padding:22px 0 34px;margin-top:20px;border-top:1px solid var(--line)}
+@media(max-width:870px){.stamp{display:none}.box{padding:17px}.columns{gap:12px}.play{gap:14px}.row{flex-wrap:wrap}}
+@media(max-width:740px){.columns{grid-template-columns:100%}.grid{max-width:320px}.board{gap:10px}.heading{margin:20px 0 14px}.cell b{font-size:20px}.fans button{font-size:13px}.heading .row{gap:6px}.heading select{padding:8px}.recap{grid-template-columns:100%;gap:8px}.card{padding:12px 18px}.card b{font-size:24px}.item{grid-template-columns:36px minmax(0,1fr)}.item .code{grid-column:2;text-align:left}
+ header>.wrap{justify-content:center;flex-direction:column;padding:14px 0 10px;gap:9px}nav button{padding:8px 11px}.play{gap:12px}h2{font-size:23px}.row .code{font-size:14px}.box{padding:15px}footer .row{gap:5px}}
+@media(max-width:440px){nav{gap:1px}nav button{font-size:13px;padding:7px 9px}}
+</style>
+</head><body>
+<header><div class="wrap"><div class="brand"><span aria-hidden="true" class="logo"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Crossword Lab</div>
+<nav aria-label="Explore the experiment"><button data-tab="finals">Finals</button><button data-tab="play">Replay</button><button data-tab="learn">Learning</button><button data-tab="test">V2 study</button></nav>
+<div class="stamp">Recorded · Offline</div></div></header>
+<main id="main" class="wrap"></main>
+<footer class="wrap"><div class="row spread"><span>Poshith Nandyala · Dubdub content engine · V2</span><span>Qwen3.5 4B · Saved games only · Source links open externally</span></div></footer>
+<script type="application/json" id="records"><!--DATA--></script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('records').textContent);
+const who=['sports_fan','entertainment_fan','current_affairs_fan'], labels=['Sports','Entertainment','Current affairs'];
+const arms=['R0','base','visible'], armName={R0:'Initial',base:'Four groups',visible:'Visibility',pilot:'Pilot',release:'Frozen R5'};
+const groupName={own_headline:'Own · Headline',own_detail:'Own · Detail',other_headline:'Other · Headline',other_detail:'Other · Detail'};
+const main=document.getElementById('main');
+let page='play', idx=11, arm=data.games[idx].selected, fan=0, step=0, show=false, round=0;
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>(100*x).toFixed(1)+'%', num=x=>x.toFixed(4), signed=x=>(x>0?'+':'')+x.toFixed(4);
+const scores=obj=>who.map(w=>`<span class="score ${[5,6].includes(obj[w])?'good':''}">${obj[w]}</span>`).join('');
+const date=d=>'Dec '+Number(d.slice(-2))+', 2026';
+const card=(title,value,note)=>`<div class="card"><div class="eyebrow">${title}</div><b>${value}</b><div class="hint">${note}</div></div>`;
+const gridIndex=(w,i)=>9*(w.row-1)+(w.col-1)+i*(w.direction==='across'?1:9);
+function drawGrid(board,play,turn){
+ const cells=Array.from({length:81},(_,k)=>({ch:board.grid[Math.floor(k/9)][k%9]}));
+ const solved=new Set(play.turns.slice(0,step+1).filter(t=>t.hit).map(t=>t.word));
+ for(const w of board.words)for(let j=0;j<w.answer.length;j++){
+   const c=cells[gridIndex(w,j)];if(j===0)c.no=parseInt(w.id);
+   if(w.id===turn.word)c.active=true;
+   if(solved.has(w.id))c.known=true;
+ }
+ return cells.map(c=>c.ch==='#'?'<div></div>':`<div class="cell ${c.active?'active':''} ${c.known?'solved':''}"><sup>${c.no||''}</sup><b>${c.known||show?c.ch:''}</b></div>`).join('');
+}
+
+
+function replay(){
+ const game=data.games[idx], id=game.ids[arm], board=game.boards[id], play=board.plays[who[fan]];
+ const t=play.turns[step], w=board.words.find(x=>x.id===t.word);
+ const shared=Object.keys(game.ids).filter(a=>game.ids[a]===id);
+ const sourcesOpen=document.querySelector('details')?.open;
+ const sources=board.words.map(x=>{
+   const n=play.turns.findIndex(t=>t.word===x.id), meta=board.info[x.id];
+   const source=x.source;
+   const note=game.notes.find(r=>r.board===id&&r.entry===x.id);
+   const button=n<0?esc(x.id):`<button class="link" data-step="${n}">${x.id}</button>`;
+   return `<div class="item"><div>${button}</div><div><b>${esc(x.clue)}</b> (${x.answer.length})
+    <p>${esc(x.topic.replace('_',' '))} · ${meta.headline?'Headline support':'Article detail'} · ${meta.visible_ids.length?'Answer visible':'No exact answer in headlines'} · ${meta.method==='independent'?'Editorial review':'Headline completion'}</p>
+    <a target="_blank" rel="noreferrer noopener" href="${esc(source.url)}">${esc(source.title)} ↗</a>
+    ${game.checks?`<p><span class="tag good">Source check</span> ${esc(game.checks[x.id].reason)}</p>`:""}
+    ${note?`<p><span class="tag bad">${esc(note.level)}</span> ${esc(note.note)}</p>`:''}</div>
+    <div class="code">${show?x.answer:n>=0&&n<=step&&play.turns[n].hit?x.answer:'·'.repeat(x.answer.length)}</div></div>`
+ }).join('');
+ main.innerHTML=`<div class="heading"><div><div class="eyebrow">${esc(game.phase)} · ${game.count} candidate boards</div><h1>${date(game.day)}</h1></div>
+ <div class="row"><select id="date" aria-label="News date">${[11,12,13,0,1,2,3,4,5,6,7,8,9,10].map(i=>`<option value="${i}" ${idx===i?'selected':''}>${esc(data.games[i].phase)} · ${date(data.games[i].day)}</option>`).join('')}</select>
+ ${Object.keys(game.ids).length===1?'':`<select id="policy" aria-label="Selection policy">${arms.map(a=>`<option value="${a}" ${arm===a?'selected':''}>${armName[a]}${a===game.selected?' · chosen':''}</option>`).join('')}</select>`}</div></div>
+ <div class="columns">
+ <section class="box board"><div class="row spread"><span class="mono" title="${id}">Board ${id.slice(0,8)}</span><button id="show" aria-pressed="${show}">${show?'Hide answers':'Show answers'}</button></div>
+ <div class="grid" aria-label="Nine by nine crossword after this guess">${drawGrid(board,play,t)}</div>
+ <div class="legend"><span>Current entry</span><span class="known">Confirmed</span></div>
+ <div class="hint">${shared.length>1?'Shared play · '+shared.map(a=>armName[a]).join(' / '):armName[arm]+' selection'} · ${show?'Solution revealed':'After guess '+(step+1)}</div></section>
+ <section class="box play">
+ <div><div class="fans" aria-label="Persona and final scores">${who.map((p,i)=>`<button data-fan="${i}" aria-pressed="${fan===i}">${labels[i]}<small>${board.plays[p].score} / 8</small></button>`).join('')}</div>
+ <div class="hint">Final scores above. Each fan reads all headlines and full stories in their own topic.</div></div>
+ <div aria-live="polite"><div class="row spread"><span class="eyebrow">${parseInt(w.id)} ${w.direction} · ${w.answer.length} letters</span><span class="tag">${esc(t.topic.replace('_',' '))}</span></div>
+ <h2 class="clue">${esc(w.clue)}</h2><div class="row"><span class="hint">Before guess</span><span class="code" id="pattern">${t.pattern}</span></div></div>
+ <div class="result"><div><div class="eyebrow">Submitted</div><div class="code" id="guess">${t.guess||'Abstain'}</div><span class="tag ${t.hit?'good':'bad'}">${t.hit?'Correct':t.guess?'Miss':'Empty guess'}</span></div>
+ <div><div class="eyebrow">Score now</div><div class="code">${t.score} / 8</div><div class="hint">Miss streak ${t.streak_after} / ${[3,4,6][fan]}</div></div></div>
+ <div class="bottom"><div class="row spread"><b>Attempt ${step+1} of ${play.turns.length}</b><small>${play.turns.length<8?'Stopped early · '+(8-play.turns.length)+' unplayed':play.stopped?'Limit reached on last turn':'All entries attempted'}</small></div>
+ <div class="steps">${Array.from({length:8},(_,i)=>{const r=play.turns[i];return `<button data-step="${i}" class="${r?r.hit?'good':'bad':'skipped'}" ${r?'':'disabled'} ${step===i?'aria-current="step"':''} title="${r?r.word+' · '+(r.hit?'correct':'miss'):'Unplayed'}">${r?i+1:'–'}</button>`}).join('')}</div>
+ <div class="row spread"><button id="prev" ${step?'':'disabled'}>← Back</button><button class="link" id="restart">Restart</button><button id="next" class="dark" ${step+1===play.turns.length?'disabled':''}>Next guess →</button></div>
+ </div></section></div>
+ <details class="box sources" ${sourcesOpen?'open':''}><summary>All eight clues and publisher sources ${game.notes.some(r=>r.board===id)?'<span class="tag bad">Editorial notes</span>':''}</summary>
+ <p class="spaced">These are creator annotations. The player only received its reading material, the active clue, its length and confirmed letters. The headline flag measures support for the identifying fact. Visibility measures exact answer tokens.</p>
+ ${sources}<p class="tiny">Recorded game digest · ${board.digest.slice(0,20)}…</p></details>`;
+}
+function learn(){
+ const rows=data.rounds,r=rows[round]; if(!r)return;
+ const items=r.updates, count=items.reduce((a,v)=>a+v.attempts,0);
+ main.innerHTML=`<div class="heading"><div><div class="eyebrow">Five calibration dates · R0 to R5</div><h1>What did the creator learn?</h1>
+ <p>Each submission changes a group’s success and failure counts. The creator uses those rates to score new boards. The language model’s weights stay fixed.</p></div></div>
+ <div class="rounds">${rows.map((x,i)=>`<button class="${i===round?'dark':''}" data-round="${i}">Round ${i+1} · Dec ${Number(x.day.slice(-2))}</button>`).join('')}</div>
+ <div class="recap">${card('Final scores',scores(r.measured.scores),'Sports · Entertainment · Current affairs')}
+ ${card('Submissions',count+' / 24',(24-count)+' unplayed entries excluded')}
+ ${card('Rescored pool',r.moved+' / '+data.games[round+1].count,'Boards that changed rank')}</div>
+ <div class="box"><div class="row spread"><h2>Round ${round+1} update</h2><button data-game="${round+1}">Replay this round →</button></div>
+ <div class="tablewrap"><table><thead><tr><th>Group</th><th>Round hits / tries</th><th>Before</th><th>After</th><th>Posterior</th></tr></thead>
+ <tbody>${items.map(u=>{const x=r.after.groups[u.group];return `<tr><td>${groupName[u.group]}</td><td>${u.hits} / ${u.attempts}</td><td>${pct(u.before)}</td><td><span class="bar"><i style="width:${pct(u.after)}"></i></span><b>${pct(u.after)}</b></td><td>Beta(${x.alpha}, ${x.beta})</td></tr>`}).join('')}</tbody></table></div>
+ <p>The four rates start at 50%. After each round the estimate is (2 + cumulative hits) / (4 + cumulative submissions). Blank guesses count as misses. Skipped clues carry no observation.</p>
+ <p class="spaced"><b>Same-board check.</b> The board played was ${r.board.slice(0,8)}. Rescoring the same pool after the update ${r.winner_changed?'would instead pick '+r.diagnostic_winner.slice(0,8):'keeps that winner'}. This is a selection diagnostic. There was no second game.</p></div>
+ <div class="box spaced"><h2>Did visibility help predict guesses?</h2>
+ <p class="spaced">Each loss uses the rates available before that day’s guesses. A smaller Brier loss means a closer probability forecast.</p>
+ <div class="tablewrap"><table><thead><tr><th>News date</th><th>Initial</th><th>Four groups</th><th>Visibility</th><th>Difference</th></tr></thead>
+ <tbody>${rows.map((q,i)=>`<tr class="${i===round?'focus':''}"><td>${date(q.day)}</td>${arms.map(a=>`<td>${num(q.brier[a])}</td>`).join('')}<td>${signed(q.brier.visible-q.brier.base)}</td></tr>`).join('')}</tbody></table></div>
+ <p>Rounds 2–5, weighted by turns, gave ${num(data.evaluation.calibration.base)} for four groups and ${num(data.evaluation.calibration.visible)} for visibility. <b>${armName[data.evaluation.choice]}</b> was locked before testing. In the visibility model a split requires both visible and absent examples, with eight prior observations at the parent rate.</p></div>`;
+}
+
+
+function finals(){
+ const games=data.games.slice(11);
+ const total=games.reduce((sum,g)=>sum+g.result.hits,0), perfect=games.filter(g=>g.result.all_three).length;
+ const attempts=games.reduce((a,g)=>a+Object.values(g.boards[g.ids.release].plays).reduce((n,p)=>n+p.turns.length,0),0);
+ main.innerHTML=`<div class="heading"><div><div class="eyebrow">Submission · January 1, 2027 IST</div>
+ <h1>Three final crosswords</h1>
+ <p>The creator used its frozen R5 estimates on new dates. Each fan played each board once. The last puzzle uses the preceding day’s news.</p></div></div>
+ <div class="recap">${card('In range',total+' / 9','Fan games with 5–6 correct')}${card('All three fans',perfect+' / 3','Puzzles meeting the full target')}${card('Submitted guesses',attempts+' / 72','Unplayed entries are excluded')}</div>
+ <section class="box"><h2>Recorded scores</h2>
+ <div class="tablewrap"><table><thead><tr><th>Puzzle</th><th>News date</th><th>Sports</th><th>Entertainment</th><th>Current affairs</th><th>Early stops</th></tr></thead>
+ <tbody>${games.map((g,i)=>`<tr><td><button data-game="${i+11}" class="link">${g.phase} ↗</button></td><td>${date(g.day)}</td>${who.map(w=>`<td><span class="score ${[5,6].includes(g.result.scores[w])?'good':''}">${g.result.scores[w]}</span></td>`).join('')}<td>${g.result.early}</td></tr>`).join('')}</tbody></table></div>
+ <p>Green marks the target range. Select a puzzle to replay its three sessions. Open the clues and sources panel to inspect publisher links and pre-play review notes.</p></section>
+ <section class="box spaced"><h2>How these games relate to the study</h2>
+ <p class="spaced">Learning shows the five original automatic updates. V2 study compares three policies on five other dates. Its 15 fan scores per policy are separate from these nine games. The finals did not update the creator or influence model selection.</p>
+ <p class="spaced">The December 31 feed was unseen by this V2 creator. An earlier V1 project used the same calendar date. The release used a fresh capture and independent sessions.</p>
+ <div class="row spaced"><button data-tab="learn">See the five updates</button><button data-tab="test">Inspect the study</button></div></section>`;
+}
+function evaluate(){
+ const e=data.evaluation;if(!e)return;
+ const chosen=e.choice, result=e.arms[chosen],delta=e.brier_delta;
+ main.innerHTML=`<div class="heading"><div><div class="eyebrow">Earlier V2 study · 5 dates · Separate from finals</div><h1>V2 study results</h1>
+ <p>Each policy had the same board pool. All winners were locked before play. An identical board shares one recorded game per fan.</p></div></div>
+ <div class="recap">${card('Locked choice',armName[chosen],'Chosen using calibration only')}
+ ${card('In the 5–6 band',result.band+' / 15','Initial selector · '+e.arms.R0.band+' / 15')}
+ ${card('All three fans in range',result.all_three+' / 5','Initial selector · '+e.arms.R0.all_three+' / 5')}</div>
+ <div class="box"><h2>Puzzle selection</h2><p class="spaced">The highlighted policy was chosen in advance. Lower distance means scores were closer to 5–6. A score of 7 and a score of 4 are both one away.</p>
+ <div class="tablewrap"><table><thead><tr><th>Policy</th><th>In band / 15</th><th>All three / 5</th><th>Mean distance</th><th>Early exits</th><th>Band Brier</th></tr></thead>
+ <tbody>${arms.map(a=>{const x=e.arms[a];return `<tr class="${a===chosen?'focus':''}"><td>${armName[a]}</td><td>${x.band}</td><td>${x.all_three}</td><td>${x.distance.toFixed(3)}</td><td>${x.early}</td><td>${num(x.target_brier)}</td></tr>`}).join('')}</tbody></table></div>
+ <p class="hint">The chosen policy expected ${result.expected_band.toFixed(2)} games in range and observed ${result.band}. Its band loss was worse than the initial policy’s. Each band forecast is graded on that policy’s chosen board.</p>
+ <h3 class="spaced">Sports · Entertainment · Current affairs</h3>
+ <div class="tablewrap"><table><thead><tr><th>Date</th><th>Initial</th><th>Four groups</th><th>Visibility</th><th>Unique boards</th></tr></thead>
+ <tbody>${e.days.map((x,i)=>`<tr><td><button class="link" data-game="${6+i}">${date(x.day)} ↗</button></td>${arms.map(a=>`<td class="${a===chosen?'focus':''}">${scores(x.arms[a].scores)}</td>`).join('')}<td>${x.unique}</td></tr>`).join('')}</tbody></table></div>
+ <p>Select any date to inspect its recorded boards. Green numbers are inside the target band. On Dec 13, a bounded pass on omitted stories was approved before any test games. All three policies shared that expanded pool.</p></div>
+ <div class="box spaced"><h2>Prediction on identical guesses</h2>
+ <p class="spaced">This is a separate question. All three predictors scored the same ${e.n} submitted turns from the four-group boards. Brier loss is the mean squared error of predicted success. Negative differences favour visibility.</p>
+ <div class="tablewrap"><table><thead><tr><th>News date</th><th>Initial</th><th>Four groups</th><th>Visibility</th><th>Visibility − four</th></tr></thead>
+ <tbody>${e.days.map((x,i)=>`<tr><td>${date(x.day)}</td>${arms.map(a=>`<td>${num(x.brier[a])}</td>`).join('')}<td>${signed(delta.by_date[i])}</td></tr>`).join('')}
+ <tr class="focus"><td>All turns</td>${arms.map(a=>`<td>${num(e.prediction[a].brier)}</td>`).join('')}<td>${signed(e.prediction.visible.brier-e.prediction.base.brier)}</td></tr></tbody></table></div>
+ <p>Giving each date equal weight, the mean difference was ${signed(delta.mean)}. Dropping one date at a time gives ${signed(delta.range[0])} to ${signed(delta.range[1])}. Five dates and a single simulated player support a limited comparison. No human playtest was conducted.</p></div>`;
+}
+function draw(){
+ document.querySelectorAll('[data-tab]').forEach(btn=>{btn.setAttribute('aria-pressed',String(btn.dataset.tab===page));btn.disabled=btn.dataset.tab!=='play'&&!data.evaluation});
+ ({play:replay,learn,test:evaluate,finals})[page]();
+}
+function jump(i){
+ idx=Number(i); arm=data.games[idx].selected;fan=step=0;show=false;page='play';
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b||b.disabled)return;
+ const d=b.dataset;
+ if(d.tab){page=d.tab}
+ else if(d.game){jump(d.game);window.scrollTo(0,0)}
+ else if(d.round)round=Number(d.round);
+ else if(d.fan){fan=Number(d.fan);step=0;show=false}
+ else if(d.step){step=Number(d.step);if(b.classList.contains('link'))window.scrollTo(0,0)}
+ else if(b.id==='next')step++;
+ else if(b.id==='prev')step--;
+ else if(b.id==='restart'){step=0;show=false}
+ else if(b.id==='show')show=!show;
+ else return;
+ draw();
+ if(b.id)document.getElementById(b.id)?.focus({preventScroll:true});
+});
+document.addEventListener('change',ev=>{
+ if(ev.target.id==='date')jump(ev.target.value);
+ else if(ev.target.id==='policy'){arm=ev.target.value;step=0;show=false}
+ else return;
+ draw();
+});
+document.addEventListener('keydown',ev=>{
+ if(page!=='play'||ev.target.tagName==='SELECT'||ev.ctrlKey||ev.metaKey||ev.altKey)return;
+ if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();document.getElementById(ev.key==='ArrowRight'?'next':'prev').click()}
+});
+draw();
+</script></body></html>

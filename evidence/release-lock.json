@@ -1,0 +1,63 @@
+{
+  "protocol": "ea8656671adbf2d70635b73906bba7a0f697adaf346219fd71df06e5234e3d10",
+  "topics": "4c4c22245ba3e4d1bb7c1a25320496a40345b662ab31b1b1a1c0e716e223eb38",
+  "check": "2e227a01ea34e855a6cb9d6e7d5748d8526678acf5efe110844e8b9912619d6c",
+  "cohort": "9d917f2f8a6ebb57d92108dcd49fc45c4e3b50562bab04420e74722f892a7f77",
+  "r5": "4c34b4b526bc79f260cbc9e495cbad897f52408ef36f86f1ad49af5cc57f92b2",
+  "provider": "29cda281a494c2638b7d57890a44b3130f323ba526733d2422617b582a78fa73",
+  "scripts": {
+    "protocol.py": "6d34190c89f6b6322b781df985da2707e63a968d0d4cbce50925ca35204077e0",
+    "capture.py": "9c770537ceada71719907106d87a162a73acf41cea85f9ca1559dfdd96ae8306",
+    "author.py": "2f331510dda15d46402c4a2bcac679f0f474309d7e2d5b3f2e60dc6a39cf72e4",
+    "editorial.py": "2a4184f2ce9b651966a3a5912b2002e53ab658ef61aa9b3089820c8322845822",
+    "publishers.py": "70d40d8830f9afcb80dd920f54e16721c30372833887fcd54ae75b7cad924bf6",
+    "run.py": "7524a81433f2c5d456810c025b190e7b270c0d8696905d214307e80d876f7c76"
+  },
+  "selected": [
+    {
+      "day": "2026-12-17",
+      "internal": "75f5162321693608cc3a",
+      "export": "final-1",
+      "snapshot": "fbca30630857f7ddce91da6b833953179f144b798b54519d96dbdd4cef04cbbc",
+      "files": {
+        "sources": "51353453e4e6b69ba8249b0b35c9c12258197b9e21cc56903131d17779e43630",
+        "review": "d98a13089bf38fa6f3726ae952b56550e7cbd8074717f453f072e56042266216",
+        "eligibility": "d2a94957ef3c916ca9b48522ab0e88902e8990c652ec4ba8b45b600404b41806",
+        "pool": "237f12d486174326321b91039c61e1c2a3be624344aee887f915b6332368ae2d",
+        "rankings": "1ed40da0ae7e1bb6a96707cc358d95bb8d75d01e32d2e5f7ed04127e7ad296aa",
+        "search": "3cecf41552dcdfe91ce19c05afa657d1a932bdae32c2fda041e8dcbbd475add1",
+        "checks": "21a73bcc7f8a9bea7961cac3ee52470bef992794d5c3025cea499509f7bf9f6f"
+      }
+    },
+    {
+      "day": "2026-12-18",
+      "internal": "09edb2a47250a753b18e",
+      "export": "final-2",
+      "snapshot": "86232bd9480826f5a6ac56baa2b07feb3dcaffcfcc0de4436fd66a0a58d1fcad",
+      "files": {
+        "sources": "7871b7105addcefb0932f8137184d4dd4129b00c8d535515781ceebfbc42485b",
+        "review": "e9cb8dde2780366dc1588d2875e02eca597bb88865643796a2ca0a8586ea194a",
+        "eligibility": "a676e91f3870e1e95ca078474d01104f17dc699f8872715bd281c738e60e7811",
+        "pool": "2e20505df56b2faf2de20e43c9d4c441618f6484888162e611eb81464442edcc",
+        "rankings": "ebc591b6fcd5a6b8dc651808ac4bbed8705f576afd9fe021d0d6a2bdf5e09abc",
+        "search": "83492219902331ea709553f0db86824eae5e872418be9ef66b6a361ff6dc767d",
+        "checks": "0ca67ac9ca9eefe390dbc145be0bf85d603870c63a4d3818227320e23f578ef0"
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "internal": "16580e0bc2dc1d2e69f2",
+      "export": "final-3",
+      "snapshot": "492b92e5f53d881ecd131f756fc03d0c4fd20a22e1a353a29bf7310e52e11222",
+      "files": {
+        "sources": "bc8b046b781cc3a7b932fb58c5d4fa656ed0af9772f6e5406ba17cae4e91976b",
+        "review": "00429a10fd6ff88e1b45ce3891ee80e378e29029f639947f7af60877ee5bb9fb",
+        "eligibility": "e42471bcdd4298c01f71073aaa3cec3576bc1cf13c3bc9245707c53026ebfbb5",
+        "pool": "cba1f1447a18cd7a570e285974d9f6ed540820927788a042f6b587417a4038f2",
+        "rankings": "ed28230815904376fae567ea5062aded89d6490d505f364b08ec0d5f1997d9a6",
+        "search": "20e2ff36a12e300ed14723862d284f263adac341de704350b3be84a08e9aff52",
+        "checks": "36e1815f26dc1707c31d91697742d661040bbf44f7a8172a4f5379abe6d0ec6f"
+      }
+    }
+  ]
+}

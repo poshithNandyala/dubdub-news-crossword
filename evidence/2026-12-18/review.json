@@ -1,0 +1,32 @@
+{
+  "snapshot": "86232bd9480826f5a6ac56baa2b07feb3dcaffcfcc0de4436fd66a0a58d1fcad",
+  "drafts": 42,
+  "approved": 33,
+  "title_completions": 11,
+  "rejected": {
+    "unverified quotation": 5,
+    "generic hook": 6,
+    "weak identifying context": 1,
+    "review or proof": 8
+  },
+  "first": "ae2c9b07c8876d28c2dc9034ef2071f79106bd39c7cdfccb42e0da5fe7eab441",
+  "full": "ae2c9b07c8876d28c2dc9034ef2071f79106bd39c7cdfccb42e0da5fe7eab441",
+  "calls": [
+    {
+      "stage": "draft",
+      "request": "50c0d7b227fd8f07f3d5681eab7e12b4f22eb6372043d35f8be138a8c1401a95",
+      "result": "600e98be253e50aeea355e69781a84cf6809c4e08e4efacc42b761e4aeea8c58"
+    },
+    {
+      "stage": "independent",
+      "request": "99a104fd0b2bc4acf01359ee928659713e39a918149194b6ebadaed663e1ee9f",
+      "result": "b9d99670128c3b35e683f3d225112059d800bc529b1d6e9c48fd7794333ebe36"
+    },
+    {
+      "stage": "headlines",
+      "request": "0359c49792527114cf5bc823f2637c39ca663b55a200d1584f7ea8fd56a97740",
+      "result": "602ec712e199818c1b1d21bac688ce0fcce627b28a12f88cc8f051f1444d5e95"
+    }
+  ],
+  "expanded": false
+}

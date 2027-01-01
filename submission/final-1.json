@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-17",
+  "grid": [
+    "NETS#####",
+    "##E###A#T",
+    "DELHI#L#E",
+    "##A###L#L",
+    "BENGALURU",
+    "##G#####G",
+    "#NAKSHA#U",
+    "##N######",
+    "#MARITIME"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "NETS",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan lauds Mohammed Siraj’s work ethic",
+        "url": "https://www.siasat.com/ishan-kishan-lauds-mohammed-sirajs-work-ethic-3602820/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "Practice area where Mohammed Siraj honed his skills before his comeback"
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "TELANGANA",
+      "topic": "sports",
+      "source": {
+        "title": "Nikhat Zareen off to a winning start in Elite Women’s National Boxing",
+        "url": "https://www.siasat.com/nikhat-zareen-off-to-a-winning-start-in-elite-womens-national-boxing-3602780/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "State represented by boxer Nikhat Zareen in the national championship"
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ALLU",
+      "topic": "entertainment",
+      "source": {
+        "title": "Allu Arjun Assembles Hyderabad for India’s First Screening of Avengers: Doomsday",
+        "url": "https://www.siasat.com/allu-arjun-assembles-hyderabad-for-indias-first-screening-of-avengers-doomsday-3603010/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "___ Arjun Assembles Hyderabad for India’s First Screening of Avengers: Doomsday"
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "TELUGU",
+      "topic": "entertainment",
+      "source": {
+        "title": "Idupu Kayitham Box Office Collection Day 6: Needs Less Than 6 Crore To Enter The Safe Zone",
+        "url": "https://www.koimoi.com/box-office/idupu-kayitham-box-office-collection-day-6-needs-less-than-6-crore-to-enter-the-safe-zone/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "Language of the drama film Idupu Kayitham starring Priyadarshi"
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DELHI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Election Commission extends deadline for voter list inclusion under SIR in Delhi",
+        "url": "https://newsonair.gov.in/election-commission-extends-deadline-for-voter-list-inclusion-under-sir-in-delhi/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "Election Commission extends deadline for voter list inclusion under SIR in ___"
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BENGALURU",
+      "topic": "sports",
+      "source": {
+        "title": "Men’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+        "url": "https://newsonair.gov.in/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "City hosting the second ODI between India and Sri Lanka"
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "NAKSHA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Shivraj Singh Chouhan says NAKSHA initiative will transform urban land records and benefit citizens",
+        "url": "https://newsonair.gov.in/rural-development-minister-shivraj-singh-chouhan-says-naksha-initiative-will-transform-urban-land-records-and-benefit-citizens/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "Initiative aimed at updating urban land records in India"
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MARITIME",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi holds talks with Ukrainian President Zelenskyy in Brussels, focusing on ending over-4-year war in Ukraine",
+        "url": "https://newsonair.gov.in/pm-modi-holds-talks-with-ukrainian-president-zelenskyy-in-brussels-focusing-on-ending-over-4-year-war-in-ukraine/",
+        "published_date": "2026-12-17"
+      },
+      "clue": "Type of corridor framework India proposed to Russia and Ukraine for shipping"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NETS"
+        },
+        {
+          "word": "2D",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "6A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "3D",
+          "guess": "ALLU"
+        },
+        {
+          "word": "4D",
+          "guess": "TAMUJY"
+        },
+        {
+          "word": "5A",
+          "guess": "SILSY"
+        },
+        {
+          "word": "7A",
+          "guess": "NAKSHA"
+        },
+        {
+          "word": "8A",
+          "guess": "TANKWAYA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ALLU"
+        },
+        {
+          "word": "4D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "6A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "2D",
+          "guess": "KARINAGNK"
+        },
+        {
+          "word": "1A",
+          "guess": "GYMN"
+        },
+        {
+          "word": "5A",
+          "guess": "SIRIY"
+        },
+        {
+          "word": "7A",
+          "guess": "NAKSHA"
+        },
+        {
+          "word": "8A",
+          "guess": "CORRIDOR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DELTA"
+        },
+        {
+          "word": "7A",
+          "guess": "NAKSHA"
+        },
+        {
+          "word": "8A",
+          "guess": "MARITIME"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHMIAAA"
+        },
+        {
+          "word": "1A",
+          "guess": "NETS"
+        },
+        {
+          "word": "3D",
+          "guess": "ALLU"
+        },
+        {
+          "word": "6A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "4D",
+          "guess": "TAMUJU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

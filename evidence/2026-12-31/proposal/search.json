@@ -1,0 +1,162 @@
+{
+  "discovered": 6,
+  "trace": [
+    {
+      "seed": 0,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 1,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 2,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 3,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 4,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 5,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 6,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 7,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 8,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 9,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 10,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 11,
+      "nodes": 500,
+      "found": 0,
+      "minimum_per_topic": 2
+    },
+    {
+      "seed": 12,
+      "retry": [
+        {
+          "mode": "revised",
+          "cap": 500,
+          "visited": 500,
+          "found": 5
+        }
+      ],
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 112,
+      "found": 2,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 113,
+      "found": 1,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 114,
+      "found": 32,
+      "nodes": 418,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 115,
+      "found": 4,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 116,
+      "found": 6,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 117,
+      "found": 0,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 118,
+      "found": 0,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 119,
+      "found": 2,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 120,
+      "found": 3,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 121,
+      "found": 2,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 122,
+      "found": 6,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    },
+    {
+      "seed": 123,
+      "found": 0,
+      "nodes": 1000,
+      "minimum_per_topic": 1
+    }
+  ],
+  "private_digest": "f57e187f2ef6fbcffbb087d07f272b33886a3ebf1537b3b65dca7851c4543abe"
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-18",
+  "grid": [
+    "##GIRIRAJ",
+    "#M##A####",
+    "#U##MODI#",
+    "#M##I####",
+    "#BHUTAN##",
+    "#A####E##",
+    "KING##P##",
+    "######A##",
+    "###KHELO#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GIRIRAJ",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+        "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "First name of the Union Textiles Minister"
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RAMIT",
+      "topic": "sports",
+      "source": {
+        "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+        "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "First name of the Indian player who defeated Nicolas Mueller"
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "MUMBAI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+        "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "City where DJ Snake is scheduled to perform on December 19"
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "MODI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+        "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "BHUTAN",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Manohar Lal participates in 119th National Day Celebrations of Bhutan in New Delhi",
+        "url": "https://newsonair.gov.in/union-minister-manohar-lal-participates-in-119th-national-day-celebrations-of-bhutan-in-new-delhi/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "Country whose 119th National Day was celebrated in New Delhi"
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "NEPAL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+        "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "Country that held a security meeting with India in Kathmandu"
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KING",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+        "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KHELO",
+      "topic": "sports",
+      "source": {
+        "title": "Khelo India Youth Games: Ranaware, Krishna Chandra set records",
+        "url": "https://www.siasat.com/khelo-india-youth-games-ranaware-krishna-chandra-set-records-3603944/",
+        "published_date": "2026-12-18"
+      },
+      "clue": "___ India Youth Games: Ranaware, Krishna Chandra set records"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RAMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "KHLOI"
+        },
+        {
+          "word": "1A",
+          "guess": "SIRAJRJ"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "INDTAL"
+        },
+        {
+          "word": "3D",
+          "guess": "NEWYOR"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "2D",
+          "guess": "RANJT"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "8A",
+          "guess": "RANLW"
+        },
+        {
+          "word": "1A",
+          "guess": "GIRIRAJ"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GIRIRAJ"
+        },
+        {
+          "word": "4A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMES"
+        },
+        {
+          "word": "5A",
+          "guess": "BHUTAN"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "3D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "KHILA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

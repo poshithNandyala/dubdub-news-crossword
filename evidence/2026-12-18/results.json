@@ -1,0 +1,610 @@
+{
+  "day": "2026-12-18",
+  "id": "final-2",
+  "internal": "09edb2a47250a753b18e",
+  "digest": "46bb9d5a1079db2460e5b445ddd4b289704d51d5b29a0063999f6e807f405bc7",
+  "attempts": [
+    {
+      "persona": "sports_fan",
+      "turn": 1,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "RAMIT",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.5561290322580645
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 2,
+      "word": "8A",
+      "topic": "sports",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "KHLOI",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": false,
+      "streak_after": 1,
+      "score": 1,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 3,
+      "word": "1A",
+      "topic": "current_affairs",
+      "pattern": "__R____",
+      "length": 7,
+      "streak_before": 1,
+      "crossings": [
+        3
+      ],
+      "guess": "SIRAJRJ",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 2,
+      "score": 1,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 4,
+      "word": "4A",
+      "topic": "current_affairs",
+      "pattern": "M___",
+      "length": 4,
+      "streak_before": 2,
+      "crossings": [
+        1
+      ],
+      "guess": "MODI",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 5,
+      "word": "5A",
+      "topic": "current_affairs",
+      "pattern": "___T__",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "INDTAL",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": false,
+      "streak_after": 1,
+      "score": 2,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 6,
+      "word": "3D",
+      "topic": "entertainment",
+      "pattern": "______",
+      "length": 6,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "NEWYOR",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 2,
+      "score": 2,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 7,
+      "word": "6D",
+      "topic": "current_affairs",
+      "pattern": "_____",
+      "length": 5,
+      "streak_before": 2,
+      "crossings": [],
+      "guess": "NEPAL",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "sports_fan",
+      "turn": 8,
+      "word": "7A",
+      "topic": "entertainment",
+      "pattern": "____",
+      "length": 4,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "KING",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 1,
+      "word": "3D",
+      "topic": "entertainment",
+      "pattern": "______",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "MUMBAI",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.5561290322580645
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 2,
+      "word": "7A",
+      "topic": "entertainment",
+      "pattern": "_I__",
+      "length": 4,
+      "streak_before": 0,
+      "crossings": [
+        2
+      ],
+      "guess": "KING",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 3,
+      "word": "5A",
+      "topic": "current_affairs",
+      "pattern": "B_____",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        1
+      ],
+      "guess": "BHUTAN",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 4,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "____T",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        5
+      ],
+      "guess": "RANJT",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 3,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 5,
+      "word": "6D",
+      "topic": "current_affairs",
+      "pattern": "N____",
+      "length": 5,
+      "streak_before": 1,
+      "crossings": [
+        1
+      ],
+      "guess": "NEPAL",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 6,
+      "word": "8A",
+      "topic": "sports",
+      "pattern": "___L_",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "RANLW",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": false,
+      "streak_after": 1,
+      "score": 4,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 7,
+      "word": "1A",
+      "topic": "current_affairs",
+      "pattern": "_______",
+      "length": 7,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "GIRIRAJ",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 5,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "entertainment_fan",
+      "turn": 8,
+      "word": "4A",
+      "topic": "current_affairs",
+      "pattern": "____",
+      "length": 4,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "MODI",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 6,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.5845864661654135
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 1,
+      "word": "1A",
+      "topic": "current_affairs",
+      "pattern": "_______",
+      "length": 7,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "GIRIRAJ",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 1,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 2,
+      "word": "4A",
+      "topic": "current_affairs",
+      "pattern": "____",
+      "length": 4,
+      "streak_before": 0,
+      "crossings": [],
+      "guess": "MODI",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 2,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 3,
+      "word": "2D",
+      "topic": "sports",
+      "pattern": "R_M__",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        1,
+        3
+      ],
+      "guess": "RAMES",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": false,
+      "streak_after": 1,
+      "score": 2,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 4,
+      "word": "5A",
+      "topic": "current_affairs",
+      "pattern": "______",
+      "length": 6,
+      "streak_before": 1,
+      "crossings": [],
+      "guess": "BHUTAN",
+      "fits_pattern": true,
+      "group": "own_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 3,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.5294117647058824,
+        "visible": 0.5294117647058824
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 5,
+      "word": "6D",
+      "topic": "current_affairs",
+      "pattern": "N____",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        1
+      ],
+      "guess": "NEPAL",
+      "fits_pattern": true,
+      "group": "own_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 4,
+      "support": false,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6129032258064516,
+        "visible": 0.7168458781362007
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 6,
+      "word": "3D",
+      "topic": "entertainment",
+      "pattern": "___B__",
+      "length": 6,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "MUMBAI",
+      "fits_pattern": true,
+      "group": "other_detail",
+      "hit": true,
+      "streak_after": 0,
+      "score": 5,
+      "support": false,
+      "visible": false,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.42105263157894735,
+        "visible": 0.30166880616174585
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 7,
+      "word": "7A",
+      "topic": "entertainment",
+      "pattern": "_I__",
+      "length": 4,
+      "streak_before": 0,
+      "crossings": [
+        2
+      ],
+      "guess": "KING",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": true,
+      "streak_after": 0,
+      "score": 6,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    },
+    {
+      "persona": "current_affairs_fan",
+      "turn": 8,
+      "word": "8A",
+      "topic": "sports",
+      "pattern": "___L_",
+      "length": 5,
+      "streak_before": 0,
+      "crossings": [
+        4
+      ],
+      "guess": "KHILA",
+      "fits_pattern": true,
+      "group": "other_headline",
+      "hit": false,
+      "streak_after": 1,
+      "score": 6,
+      "support": true,
+      "visible": true,
+      "probabilities": {
+        "R0": 0.5,
+        "base": 0.6153846153846154,
+        "visible": 0.6153846153846154
+      }
+    }
+  ],
+  "metrics": {
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "hits": 2,
+    "all_three": false,
+    "distance": 0.3333333333333333,
+    "early": 0,
+    "target_brier": 0.26754419487084175,
+    "forecast_target": {
+      "sports_fan": 0.39464198942210454,
+      "entertainment_fan": 0.4121956882672966,
+      "current_affairs_fan": 0.45102242677325016
+    },
+    "expected": {
+      "sports_fan": 3.8614178083164843,
+      "entertainment_fan": 4.126813785193317,
+      "current_affairs_fan": 4.504522183155347
+    }
+  },
+  "guess_brier": 0.20428744620879494
+}

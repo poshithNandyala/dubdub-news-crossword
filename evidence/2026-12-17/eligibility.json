@@ -1,0 +1,681 @@
+[
+  {
+    "number": 0,
+    "source": "100696ce291e",
+    "answer": "HYDERABAD",
+    "clue": "City where Allu Arjun hosted the first Avengers: Doomsday screening",
+    "digest": "b2856aa64d954f901aa30ce6e4588b5c2110a1331abb5e94008c199ba98ff416",
+    "support": "100696ce291e",
+    "visible_ids": [
+      "100696ce291e"
+    ],
+    "event": "f314111a5532",
+    "method": "independent",
+    "proof_hash": "5d5c7466482429867a6f7ff80f6fd1a90d0657b4a2434af6861014e2756f36b3",
+    "decision": "exclude",
+    "reason": "First screening is qualified as first in India, not first worldwide."
+  },
+  {
+    "number": 1,
+    "source": "100696ce291e",
+    "answer": "DOOMSDAY",
+    "clue": "Marvel film title that Allu Arjun screened in India",
+    "digest": "c49f1d42f199e5f735d24826b184f288f1a9a295016cfda5eedb57ec37649387",
+    "support": "100696ce291e",
+    "visible_ids": [
+      "100696ce291e"
+    ],
+    "event": "f314111a5532",
+    "method": "independent",
+    "proof_hash": "43d2d6a1dac38a8733f2a824f9dba6846921d75d620c51698b4aadf758a79a6a",
+    "decision": "exclude",
+    "reason": "The title needs Avengers as well as the subtitle."
+  },
+  {
+    "number": 2,
+    "source": "100696ce291e",
+    "answer": "BUNNY",
+    "clue": "Nickname of actor Allu Arjun who hosted the Marvel screening",
+    "digest": "ac721a2e1fdb5b083cd1609d399235a32f55898c707e06d8240d0fe1f506409a",
+    "support": "",
+    "visible_ids": [],
+    "event": "f314111a5532",
+    "method": "independent",
+    "proof_hash": "ebd9fd39cf956fdd23825223ab53147d453401e844a41203c44ff7ebe6f9549f",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 3,
+    "source": "1d8341ec92b7",
+    "answer": "BLUEPRINT",
+    "clue": "PM Modi described the India-EU trade deal as a what for prosperity?",
+    "digest": "172257d70d5933acafaffd0be949941c0f858ce2fa1dccee1c968757f5099e9b",
+    "support": "",
+    "visible_ids": [],
+    "event": "589cc87c8a1a",
+    "method": "independent",
+    "proof_hash": "d25743fa85eee7e8aa3413cf79e6adf4daec8d2872d86c0dd511b3fedf689376",
+    "decision": "exclude",
+    "reason": "Awkward a-what wording gives an unclear part of speech."
+  },
+  {
+    "number": 4,
+    "source": "33ffb68e01a8",
+    "answer": "BENGALURU",
+    "clue": "City hosting the second ODI between India and Sri Lanka",
+    "digest": "efdb791fec65802a225838bc01bbdf5171c01cdb10fd6bda0402b80f73facee4",
+    "support": "33ffb68e01a8",
+    "visible_ids": [
+      "33ffb68e01a8"
+    ],
+    "event": "ed8008a25683",
+    "method": "independent",
+    "proof_hash": "4bc5d5b71fbba2048076186a37b8e2bc8b4a56459358ff8fbed82468425899ff",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 5,
+    "source": "33ffb68e01a8",
+    "answer": "CRICKET",
+    "clue": "Sport featuring India and Sri Lanka in a three-match series",
+    "digest": "4db57f3a214b011029a8367039e1afd56b057eacce288cddd7ec5a2388c7d856",
+    "support": "33ffb68e01a8",
+    "visible_ids": [
+      "33ffb68e01a8"
+    ],
+    "event": "ed8008a25683",
+    "method": "independent",
+    "proof_hash": "3683a3d061f763b52c7d33ec9d928d8b3973478b29f8b8df20c982fd342363ba",
+    "decision": "exclude",
+    "reason": "The pair of countries and a three-match series do not identify a sport uniquely."
+  },
+  {
+    "number": 6,
+    "source": "54730dfddb47",
+    "answer": "HARYANA",
+    "clue": "State whose shooters won gold at the Khelo India Youth Games",
+    "digest": "8598a36bf50897be007c2125b1d38377bc6a5f0b93020e35c4ac2f2ed545f1f1",
+    "support": "",
+    "visible_ids": [
+      "54730dfddb47"
+    ],
+    "event": "4680c2fd2b8c",
+    "method": "independent",
+    "proof_hash": "9e504e4bb4169067ec280ade97656b802389e2ef3e64dcd139f410d94cdc8003",
+    "decision": "exclude",
+    "reason": "The competition has several gold winners. Use the headline with both names."
+  },
+  {
+    "number": 7,
+    "source": "54730dfddb47",
+    "answer": "HOCKEY",
+    "clue": "Sport where Odisha and Madhya Pradesh set up a title clash",
+    "digest": "a8dd30ac20f90fce4d29bde5daaab9910beaa68c5f8e3559f73f4e36fd90533e",
+    "support": "",
+    "visible_ids": [],
+    "event": "4680c2fd2b8c",
+    "method": "independent",
+    "proof_hash": "5aaa22d9a4fc86bccb17694532876f96897428d7f196875cc2765f9530f44404",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 8,
+    "source": "54730dfddb47",
+    "answer": "HIMANSHI",
+    "clue": "First name of the shooter who won gold at Khelo India",
+    "digest": "ef3f9b3c59b2d0e0896c2dcee73b51e3d5e845188bb2717e05beab04db2da10d",
+    "support": "54730dfddb47",
+    "visible_ids": [
+      "54730dfddb47"
+    ],
+    "event": "4680c2fd2b8c",
+    "method": "independent",
+    "proof_hash": "5e7225b72119d14f2b43e9eb11773735c997c122713c2edb04237bb9435640df",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 9,
+    "source": "6b1dd8bf0308",
+    "answer": "NAKSHA",
+    "clue": "Initiative aimed at updating urban land records in India",
+    "digest": "8e2cafcb993e753437dbb2ea802791b076e3f2090a45ec8c52d68a371eaff783",
+    "support": "",
+    "visible_ids": [
+      "6b1dd8bf0308"
+    ],
+    "event": "2a7f5ea20384",
+    "method": "independent",
+    "proof_hash": "32d16b8a4565414ef96c3340caa8ba8d1f77dfe635e9a1bb63c8bb5117b949a2",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 10,
+    "source": "6b1dd8bf0308",
+    "answer": "DELHI",
+    "clue": "City hosting the National Symposium on the NAKSHA initiative",
+    "digest": "0835130f5e4b6c1d8c984ccca2214350f2fba5629bc599d94c189d8120bb9ec1",
+    "support": "",
+    "visible_ids": [
+      "de3c875ecfc9"
+    ],
+    "event": "2a7f5ea20384",
+    "method": "independent",
+    "proof_hash": "854b6ea9ec5d8eb3e14f1ac383e9bb02b7fa146b257ef52f7d088f35aa36f58e",
+    "decision": "exclude",
+    "reason": "Incomplete place or entity name for the type requested"
+  },
+  {
+    "number": 11,
+    "source": "98239c9cae43",
+    "answer": "NIKHAT",
+    "clue": "First name of the two-time World Champion boxer from Telangana",
+    "digest": "36f322750eec20068882a6ae78121c0a0befd01fffef3f7c8090a801d59f1e80",
+    "support": "",
+    "visible_ids": [
+      "98239c9cae43"
+    ],
+    "event": "c09f3f185275",
+    "method": "independent",
+    "proof_hash": "1f2f8524ae1e9b607c44cdc8ee60292c376302da2390f1a00fd04d15ec403e0f",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 12,
+    "source": "98239c9cae43",
+    "answer": "TELANGANA",
+    "clue": "State represented by boxer Nikhat Zareen in the national championship",
+    "digest": "6507d805e01beba369b598d33a96d9dca70506d1708e5aa0f3e255427e65fb2a",
+    "support": "",
+    "visible_ids": [],
+    "event": "c09f3f185275",
+    "method": "independent",
+    "proof_hash": "cb18a1f15aa79e3dec3263ee1f077c1266a5395775f74de2c86b76982bb64f2a",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 13,
+    "source": "98239c9cae43",
+    "answer": "BOXING",
+    "clue": "Combat sport featuring the Elite Women’s National Championship",
+    "digest": "a9a897795e3b7eff36db97d4d8f69ca6476c88d7737492228e98c67ad8df1d67",
+    "support": "",
+    "visible_ids": [
+      "98239c9cae43"
+    ],
+    "event": "c09f3f185275",
+    "method": "independent",
+    "proof_hash": "caa9daadee11e3fa7644b0728ff0169f105b72218bea065a28fcb2c135f4cdc2",
+    "decision": "exclude",
+    "reason": "The championship label alone is shared by several sports."
+  },
+  {
+    "number": 14,
+    "source": "fcaa9caf82f9",
+    "answer": "SQUASH",
+    "clue": "Sport in which India reached the World Team Championship semifinals",
+    "digest": "2407da8548a1090672b8486b0107a52172246bb5c2cb704866bd829e8d7e9729",
+    "support": "",
+    "visible_ids": [
+      "fcaa9caf82f9"
+    ],
+    "event": "b9d77bff5a76",
+    "method": "independent",
+    "proof_hash": "1afa71f598c668f911b776c7dd6f6e4852122dd1f18dbf6887f969c8471896c0",
+    "decision": "exclude",
+    "reason": "The sport hook omits the opponent and venue."
+  },
+  {
+    "number": 15,
+    "source": "fcaa9caf82f9",
+    "answer": "KOREA",
+    "clue": "Country hosting the World Team Squash Championships",
+    "digest": "fcb0cf183b9611f5f86ec478ad9825331eeebfdf87f824e2f66add1709104558",
+    "support": "fcaa9caf82f9",
+    "visible_ids": [
+      "fcaa9caf82f9"
+    ],
+    "event": "b9d77bff5a76",
+    "method": "independent",
+    "proof_hash": "72433bb9799348b3cd8f951c391899f35d8efa8a3c96e6561872ef9c8eb6b3c1",
+    "decision": "exclude",
+    "reason": "Incomplete place or entity name for the type requested"
+  },
+  {
+    "number": 16,
+    "source": "100696ce291e",
+    "answer": "ALLU",
+    "clue": "___ Arjun Assembles Hyderabad for India’s First Screening of Avengers: Doomsday",
+    "digest": "948280dcb732279650f4fca54c753c58d454e66bb209dfd0365be611a1316822",
+    "support": "100696ce291e",
+    "visible_ids": [
+      "100696ce291e"
+    ],
+    "event": "f314111a5532",
+    "method": "exact headline completion",
+    "proof_hash": "6f5e27e8aa8977178372a19f936dbb43e44267b56722ee2d7b634a952499ca51",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 17,
+    "source": "1d8341ec92b7",
+    "answer": "MODI",
+    "clue": "India-EU FTA to provide preferential access to 99.5% of India’s exports: PM ___",
+    "digest": "ff331173308929d8f42c3f7a20b401baad2ba783bc6ea79769df5672555d329c",
+    "support": "1d8341ec92b7",
+    "visible_ids": [
+      "1d8341ec92b7",
+      "c32c146b5b5a"
+    ],
+    "event": "589cc87c8a1a",
+    "method": "exact headline completion",
+    "proof_hash": "195a63e0c023998b0b9cc3979265be2abf71e1f0d8150e4169f5a0de19dc51b9",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 18,
+    "source": "33ffb68e01a8",
+    "answer": "MEN",
+    "clue": "___’s Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+    "digest": "662ef038432d8bf9d638e9e678cd0faebdfe193d7f23dcd5ed9b837561462b1b",
+    "support": "33ffb68e01a8",
+    "visible_ids": [
+      "33ffb68e01a8",
+      "fcaa9caf82f9"
+    ],
+    "event": "ed8008a25683",
+    "method": "exact headline completion",
+    "proof_hash": "c058a48cc65950d50b0a0001f8e911560c0053f07f9fb345fb488a589e7dd666",
+    "decision": "exclude",
+    "reason": "The possessive fragment is a poor standalone crossword clue."
+  },
+  {
+    "number": 19,
+    "source": "54730dfddb47",
+    "answer": "HARYANA",
+    "clue": "___ shooters Shubham Chauhan, Himanshi win gold at Khelo India Youth Games",
+    "digest": "bc2c747b211b34b5a71ac0b7d793c8630af0b2a03847c0dd8fce0fc7b2046264",
+    "support": "54730dfddb47",
+    "visible_ids": [
+      "54730dfddb47"
+    ],
+    "event": "4680c2fd2b8c",
+    "method": "exact headline completion",
+    "proof_hash": "5a837bd067ce08a2b53ab436aeae66d3f7398c43d74b4535031d498643d18a93",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 20,
+    "source": "98239c9cae43",
+    "answer": "NIKHAT",
+    "clue": "___ Zareen off to a winning start in Elite Women’s National Boxing",
+    "digest": "f4dadb3aba6f387dc31988408de79343e1b4081aa8a332fd158faab13dd4b5c3",
+    "support": "98239c9cae43",
+    "visible_ids": [
+      "98239c9cae43"
+    ],
+    "event": "c09f3f185275",
+    "method": "exact headline completion",
+    "proof_hash": "fa0046a2f3a8016af52ef2743ec5f017f9de564b1e6a7bfab7b4673ac994485c",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 21,
+    "source": "4f5099472b5c",
+    "answer": "OLIVE",
+    "clue": "Greek agricultural product mentioned as a trade opportunity in the India-EU agreement",
+    "digest": "78dc653127567bc97aaf89ba0347d3eee115a3e3f0d4968220c081340805518a",
+    "support": "",
+    "visible_ids": [],
+    "event": "7f690f9fd9c3",
+    "method": "independent",
+    "proof_hash": "fcd6602690bf5a153620be7e802f057ed9d27d8a5169e7d0dde04533e6a2f3ad",
+    "decision": "exclude",
+    "reason": "The article specifies olive oil. The clue does not ask for a component."
+  },
+  {
+    "number": 22,
+    "source": "4f5099472b5c",
+    "answer": "BRUSSELS",
+    "clue": "Belgian city where Prime Minister Kyriakos Mitsotakis discussed the India-EU trade pact",
+    "digest": "43322c03cfd09b4eb6af5c03ae9fce32fc2d22d27668ca7605ab5e2a576dc2c6",
+    "support": "",
+    "visible_ids": [
+      "c32c146b5b5a"
+    ],
+    "event": "7f690f9fd9c3",
+    "method": "independent",
+    "proof_hash": "30314759a2d68e03a0b27423262909cca48b686f10d57369f826bfdde725afdf",
+    "decision": "exclude",
+    "reason": "The passage names the city but does not explicitly mention the country qualifier."
+  },
+  {
+    "number": 23,
+    "source": "5ba6f449a603",
+    "answer": "TELUGU",
+    "clue": "Language of the drama film Idupu Kayitham starring Priyadarshi",
+    "digest": "aee7ae9709963eea085e8fc29bd67a3c6a3c954fffd8fa03ceb915cd48ff3085",
+    "support": "",
+    "visible_ids": [],
+    "event": "b4128af118be",
+    "method": "independent",
+    "proof_hash": "7a855871a3a9de2c7b18ad7efd97ddc098fae83f2ed34c67567ae3cc2bcd1dd9",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 24,
+    "source": "5ba6f449a603",
+    "answer": "BUDGET",
+    "clue": "Financial target Idupu Kayitham needs to meet for full recovery",
+    "digest": "fdd74615309fdc73661cb2b61499af59a73323b13483e21f0223403751a9f607",
+    "support": "",
+    "visible_ids": [],
+    "event": "b4128af118be",
+    "method": "independent",
+    "proof_hash": "65c54943809cb71862b394880c16825dfbad3aed3840bc59585f7c52ffc71245",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 25,
+    "source": "b39dd0788906",
+    "answer": "PIYUSH",
+    "clue": "First name of the Union Minister who called the EU pact a trade deal",
+    "digest": "f09796c341b068b246c8fb59a76ad643e2aa84ef84ec1ab1723209d94a9e3c3d",
+    "support": "",
+    "visible_ids": [],
+    "event": "b8060c6e3ab5",
+    "method": "independent",
+    "proof_hash": "f990343c99e1f151aebd52436a9e57cd37b17fea5937054a3947a631b2a72092",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 26,
+    "source": "b39dd0788906",
+    "answer": "BRIDGE",
+    "clue": "Metaphorical structure created between India and the European Union by the trade deal",
+    "digest": "7e844ba39cac6a2a9886b4a6ea88ed0668a09599753c178d170401440a5aacf4",
+    "support": "",
+    "visible_ids": [],
+    "event": "b8060c6e3ab5",
+    "method": "independent",
+    "proof_hash": "89045e183dd7f58ebfe8115ba6c60992f05d0349da01ed6ea82334d41aca7bca",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 27,
+    "source": "c32c146b5b5a",
+    "answer": "MODI",
+    "clue": "Surname of the Indian Prime Minister who met Volodymyr Zelenskyy in Brussels",
+    "digest": "7d247d39ae4b58876f754c13428905f70f30de8a5392d305af46f362d96ed34b",
+    "support": "",
+    "visible_ids": [
+      "1d8341ec92b7",
+      "c32c146b5b5a"
+    ],
+    "event": "97e16cd00ab4",
+    "method": "independent",
+    "proof_hash": "8fac9b3108c5d26920876fc2ef499cbbd1eb8e8bf0665f3b06e6e8b620f112c7",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 28,
+    "source": "c32c146b5b5a",
+    "answer": "MARITIME",
+    "clue": "Type of corridor framework India proposed to Russia and Ukraine for shipping",
+    "digest": "7b7339a86e4cf2f94e1cf689286f3e252bea10b26bec92c425ebbce49293d10d",
+    "support": "",
+    "visible_ids": [],
+    "event": "97e16cd00ab4",
+    "method": "independent",
+    "proof_hash": "c6d89f544bee31d6b35fefbfa69273e38b1162abe8ea63a50a4072e5df225fa4",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 29,
+    "source": "d06e4aca3200",
+    "answer": "GIRIRAJ",
+    "clue": "First name of the Textiles Minister who set a 350 billion dollar target",
+    "digest": "44a0dd167b2d3bc9fdef2378b759f7e8dbe2360f24a1c9da6592c6cc08f60da6",
+    "support": "d06e4aca3200",
+    "visible_ids": [
+      "d06e4aca3200"
+    ],
+    "event": "feb54ae918e3",
+    "method": "independent",
+    "proof_hash": "31c9bc03c692644b2d86cb698550d43f82f1dd46988c87c1dcc4b4d32eeb7893",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 30,
+    "source": "d06e4aca3200",
+    "answer": "EXPORTS",
+    "clue": "Trade activity the government aims to boost to 100 billion dollars",
+    "digest": "901b9fc4a3da5a373acf6ea32029a98d3c557c73f82f4bcade62d14e9e3afca9",
+    "support": "",
+    "visible_ids": [
+      "1d8341ec92b7"
+    ],
+    "event": "feb54ae918e3",
+    "method": "independent",
+    "proof_hash": "10e2e34830a30e2bbb914746c6c23f91ae95677fb286969c0be7530a484f3c6e",
+    "decision": "exclude",
+    "reason": "The type of trade and industry context are underspecified."
+  },
+  {
+    "number": 31,
+    "source": "d89564204c10",
+    "answer": "ISHAN",
+    "clue": "First name of the wicketkeeper-batter who praised Mohammed Siraj’s work ethic",
+    "digest": "b2ad821ea66a6374c4e7363a46fa72cfe8ec9e3dea1b56045535189cb53d5385",
+    "support": "d89564204c10",
+    "visible_ids": [
+      "d89564204c10"
+    ],
+    "event": "9bccbdd3769c",
+    "method": "independent",
+    "proof_hash": "8f30b30c4c7356c6173a2b612dc559b24490e0046e1ef1d26a4155582ee6e10b",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 32,
+    "source": "d89564204c10",
+    "answer": "NETS",
+    "clue": "Practice area where Mohammed Siraj honed his skills before his comeback",
+    "digest": "7942e5b71aef9cca161e1d4bd8dfbb302099f2da11921760bca3edef3e581014",
+    "support": "",
+    "visible_ids": [],
+    "event": "9bccbdd3769c",
+    "method": "independent",
+    "proof_hash": "4b0b5603e02c48e7709926390a34064572c5222e199ee8bd6f57bdc1e987991d",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 33,
+    "source": "de3c875ecfc9",
+    "answer": "DELHI",
+    "clue": "Capital city where the Election Commission extended the voter list deadline",
+    "digest": "0527a0da5c80867f791ddc7a3b18c222382aa1b15639c0a8f727906e1a937261",
+    "support": "de3c875ecfc9",
+    "visible_ids": [
+      "de3c875ecfc9"
+    ],
+    "event": "dbe9020fee69",
+    "method": "independent",
+    "proof_hash": "f272746cd24dd067575d0db3ee0ac432a5d396f49893f69817365b96ae02d152",
+    "decision": "exclude",
+    "reason": "The electoral territory and national capital are different scopes."
+  },
+  {
+    "number": 34,
+    "source": "de3c875ecfc9",
+    "answer": "EPIC",
+    "clue": "Unique identification numbers used by voters to access the ECINET app",
+    "digest": "b8e6dfb0b4d1f45752d9b7d958def6b82d740395d8ad9c128f565780827d68e4",
+    "support": "",
+    "visible_ids": [],
+    "event": "dbe9020fee69",
+    "method": "independent",
+    "proof_hash": "73847a845ec1084164f868876ada3d92a449c0dcfb7460990905c4db13939337",
+    "decision": "exclude",
+    "reason": "EPIC qualifies the numbers, and the report describes a voter search rather than access control."
+  },
+  {
+    "number": 35,
+    "source": "ecea381044f5",
+    "answer": "MADDOCK",
+    "clue": "Production house behind the profitable 2026 film starring Shraddha Kapoor",
+    "digest": "569a9a6cd450651e9d38d7b45d21a67d9a30ed0312bd171e3046ecf61fd0ee9f",
+    "support": "",
+    "visible_ids": [],
+    "event": "e6718a4549e3",
+    "method": "independent",
+    "proof_hash": "e0de7d7ea723d19500a6deb58d4d301cc0875f28d4d93382471626739f80433f",
+    "decision": "exclude",
+    "reason": "Incomplete production company name without a missing-word indication."
+  },
+  {
+    "number": 36,
+    "source": "ed2cf5753844",
+    "answer": "DNEG",
+    "clue": "Studio that produced the film Ramayana alongside Prime Focus Studios",
+    "digest": "6be7295ad0720c74e173d06d63307970d95639408d96734992dcc2e33f5164b2",
+    "support": "",
+    "visible_ids": [],
+    "event": "347efc4bea6c",
+    "method": "independent",
+    "proof_hash": "dc19b43f4b5f44a5092ef385e6091251fd563e96326953a5888cf5f7e5184dc4",
+    "decision": "exclude",
+    "reason": "The excerpt lists companies and people in different production roles."
+  },
+  {
+    "number": 37,
+    "source": "ed2cf5753844",
+    "answer": "DIWALI",
+    "clue": "Festival after which the film Ramayana saw a box office blast",
+    "digest": "567cd72da24f47bf8b747eeccef82d25251f16bc8212ed6f113f4446f37ad9a2",
+    "support": "",
+    "visible_ids": [],
+    "event": "347efc4bea6c",
+    "method": "independent",
+    "proof_hash": "35db842ffa041ca0f5bfb223791f9be9f6aa112430c553c4a10d41bdbdae1587",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 38,
+    "source": "4f5099472b5c",
+    "answer": "EUROPE",
+    "clue": "India should be ___’s first priority in strengthening international ties: Greek PM Kyriakos Mitsotakis",
+    "digest": "0c6c3cfc27b3e0390605175e4bb1b5d39514d966cf3052fb46416e103aa05517",
+    "support": "4f5099472b5c",
+    "visible_ids": [
+      "4f5099472b5c"
+    ],
+    "event": "7f690f9fd9c3",
+    "method": "exact headline completion",
+    "proof_hash": "31c2fd41bd3c54b3cf0987a62a01db7cc040a0cc07c6c70b7a45f44991503970",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 39,
+    "source": "b39dd0788906",
+    "answer": "MOTHER",
+    "clue": "India-EU FTA is the ‘___ of All Trade Deals’: Commerce Minister",
+    "digest": "3f0687f30a20700ac29e83321aa2084fdc9d97225408c5678462635d4a5fb93c",
+    "support": "b39dd0788906",
+    "visible_ids": [
+      "b39dd0788906"
+    ],
+    "event": "b8060c6e3ab5",
+    "method": "exact headline completion",
+    "proof_hash": "3330816c1e85927130ae978b26c306e70e733ab3d4fd4a4f4afacb16996b6f6f",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 40,
+    "source": "d06e4aca3200",
+    "answer": "GIRIRAJ",
+    "clue": "Government aims to raise India’s textile market to $350 billion, says Textiles Minister ___ Singh",
+    "digest": "ad44fd7e833123f379e1a2b941a30141cbc30762dd01b36dcc4691775c18bdb7",
+    "support": "d06e4aca3200",
+    "visible_ids": [
+      "d06e4aca3200"
+    ],
+    "event": "feb54ae918e3",
+    "method": "exact headline completion",
+    "proof_hash": "91bd82b46f5c5dd04086e77b6dd0d85335ebc11365582b272d31a2c52a721a38",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 41,
+    "source": "d89564204c10",
+    "answer": "KISHAN",
+    "clue": "Ishan ___ lauds Mohammed Siraj’s work ethic",
+    "digest": "4bab79b45e14ecf14d3a22f2eb53bd992d6015e375e36d268b160c64c780ca19",
+    "support": "d89564204c10",
+    "visible_ids": [
+      "d89564204c10"
+    ],
+    "event": "9bccbdd3769c",
+    "method": "exact headline completion",
+    "proof_hash": "947a39edd537131aee742c3d6f0ab04e6c8a080566dd2e7c5db0e918af8c266d",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 42,
+    "source": "de3c875ecfc9",
+    "answer": "DELHI",
+    "clue": "Election Commission extends deadline for voter list inclusion under SIR in ___",
+    "digest": "505d750bba1af4a9acdd6601a831ee4ed04d3ebf3b90c68a4d2105aa61454303",
+    "support": "de3c875ecfc9",
+    "visible_ids": [
+      "de3c875ecfc9"
+    ],
+    "event": "dbe9020fee69",
+    "method": "exact headline completion",
+    "proof_hash": "98a133b6fb3cc4fccde1b117dc9ba973ce34624be003a6373e79bbd41c176ed3",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 43,
+    "source": "ed2cf5753844",
+    "answer": "BOX",
+    "clue": "Ramayana ___ Office Collection Day 42: Registers Bollywood’s 5th-Longest 1 Crore Streak!",
+    "digest": "af129a3a55f380ab146232188db7d5b88d2f595d54bf32fa52f79a06897a7d84",
+    "support": "ed2cf5753844",
+    "visible_ids": [
+      "5ba6f449a603",
+      "ecea381044f5",
+      "ed2cf5753844"
+    ],
+    "event": "347efc4bea6c",
+    "method": "exact headline completion",
+    "proof_hash": "b545fa2405544d80d5f5599ae1025e9646e60d235d5c7357ef8e15b26cf98f30",
+    "decision": "exclude",
+    "reason": "Generic fragment in a long financial headline."
+  }
+]

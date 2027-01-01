@@ -1,0 +1,1721 @@
+{
+  "09edb2a47250a753b18e": {
+    "board": {
+      "puzzle_id": "09edb2a47250a753b18e",
+      "news_date": "2026-12-18",
+      "grid": [
+        "##GIRIRAJ",
+        "#M##A####",
+        "#U##MODI#",
+        "#M##I####",
+        "#BHUTAN##",
+        "#A####E##",
+        "KING##P##",
+        "######A##",
+        "###KHELO#"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 3,
+          "answer": "GIRIRAJ",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+            "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Union Textiles Minister"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 5,
+          "answer": "RAMIT",
+          "topic": "sports",
+          "source": {
+            "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+            "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Indian player who defeated Nicolas Mueller"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 2,
+          "answer": "MUMBAI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+            "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "City where DJ Snake is scheduled to perform on December 19"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 5,
+          "answer": "MODI",
+          "topic": "current_affairs",
+          "source": {
+            "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+            "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 2,
+          "answer": "BHUTAN",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Union Minister Manohar Lal participates in 119th National Day Celebrations of Bhutan in New Delhi",
+            "url": "https://newsonair.gov.in/union-minister-manohar-lal-participates-in-119th-national-day-celebrations-of-bhutan-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country whose 119th National Day was celebrated in New Delhi"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 5,
+          "col": 7,
+          "answer": "NEPAL",
+          "topic": "current_affairs",
+          "source": {
+            "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+            "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country that held a security meeting with India in Kathmandu"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 7,
+          "col": 1,
+          "answer": "KING",
+          "topic": "entertainment",
+          "source": {
+            "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+            "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 4,
+          "answer": "KHELO",
+          "topic": "sports",
+          "source": {
+            "title": "Khelo India Youth Games: Ranaware, Krishna Chandra set records",
+            "url": "https://www.siasat.com/khelo-india-youth-games-ranaware-krishna-chandra-set-records-3603944/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "___ India Youth Games: Ranaware, Krishna Chandra set records"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "497622e812f2",
+        "event": "2cab85fb3d01",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "497622e812f2"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b"
+      },
+      "2D": {
+        "id": "d21f3dc814a3",
+        "event": "6c570eca3819",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961"
+      },
+      "3D": {
+        "id": "ad7a5d5c3f65",
+        "event": "3157a44a1686",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163"
+      },
+      "4A": {
+        "id": "42de085af57a",
+        "event": "0e37f985e2e0",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "42de085af57a",
+          "ad7a5d5c3f65"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d"
+      },
+      "5A": {
+        "id": "eeb63aac6304",
+        "event": "c9c386dcbb0a",
+        "headline": true,
+        "headline_id": "eeb63aac6304",
+        "visible_ids": [
+          "eeb63aac6304"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "17e125578d739059daae24e977ff834d6784431cc8b7024aecd5ce1ad9116136"
+      },
+      "6D": {
+        "id": "41b33f2c6f5b",
+        "event": "fa8b7a71d0d7",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "41b33f2c6f5b"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a"
+      },
+      "7A": {
+        "id": "3d0789153824",
+        "event": "c5590e73c149",
+        "headline": true,
+        "headline_id": "3d0789153824",
+        "visible_ids": [
+          "3d0789153824"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a"
+      },
+      "8A": {
+        "id": "5e7d5b474d3e",
+        "event": "eb0252ddac73",
+        "headline": true,
+        "headline_id": "5e7d5b474d3e",
+        "visible_ids": [
+          "5e7d5b474d3e"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "d9c4687bf78c7e4629931487d411677ab0e40193df82fb62e4c6dcfae2c46ded"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.875,
+      "crossings": 0.875,
+      "score": 95.0
+    }
+  },
+  "105721975ae425ce9f3c": {
+    "board": {
+      "puzzle_id": "105721975ae425ce9f3c",
+      "news_date": "2026-12-18",
+      "grid": [
+        "##MUMBAI#",
+        "####O####",
+        "####D#R##",
+        "#GIRIRAJ#",
+        "###O##M##",
+        "#W#Y#KING",
+        "NEPAL#T##",
+        "#E#L#####",
+        "#K#S#####"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 3,
+          "answer": "MUMBAI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+            "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "City where DJ Snake is scheduled to perform on December 19"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 5,
+          "answer": "MODI",
+          "topic": "current_affairs",
+          "source": {
+            "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+            "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 3,
+          "col": 7,
+          "answer": "RAMIT",
+          "topic": "sports",
+          "source": {
+            "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+            "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Indian player who defeated Nicolas Mueller"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 4,
+          "col": 2,
+          "answer": "GIRIRAJ",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+            "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Union Textiles Minister"
+        },
+        {
+          "id": "5D",
+          "direction": "down",
+          "row": 4,
+          "col": 4,
+          "answer": "ROYALS",
+          "topic": "sports",
+          "source": {
+            "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+            "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 6,
+          "col": 2,
+          "answer": "WEEK",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Union Minister Jitendra Singh launches Prashasan Gaon Ki Ore Campaign 2026 in New Delhi",
+            "url": "https://newsonair.gov.in/union-minister-jitendra-singh-launches-prashasan-gaon-ki-ore-campaign-2026-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Duration of the Good Governance event launched by Jitendra Singh"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 6,
+          "col": 6,
+          "answer": "KING",
+          "topic": "entertainment",
+          "source": {
+            "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+            "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 7,
+          "col": 1,
+          "answer": "NEPAL",
+          "topic": "current_affairs",
+          "source": {
+            "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+            "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country that held a security meeting with India in Kathmandu"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "ad7a5d5c3f65",
+        "event": "3157a44a1686",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163"
+      },
+      "2D": {
+        "id": "42de085af57a",
+        "event": "0e37f985e2e0",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "42de085af57a",
+          "ad7a5d5c3f65"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d"
+      },
+      "3D": {
+        "id": "d21f3dc814a3",
+        "event": "6c570eca3819",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961"
+      },
+      "4A": {
+        "id": "497622e812f2",
+        "event": "2cab85fb3d01",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "497622e812f2"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b"
+      },
+      "5D": {
+        "id": "7fb600d8fd6e",
+        "event": "dabf8e2a320f",
+        "headline": true,
+        "headline_id": "7fb600d8fd6e",
+        "visible_ids": [
+          "7fb600d8fd6e"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "a68521809e05b83fa14de2017be40359b08a829cfeccd90712098c0748cdf26a"
+      },
+      "6D": {
+        "id": "74b2d32014fa",
+        "event": "72bbf719933f",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "68f339e406e4b1920a8781a2699b8437351b0bd424763204330fd40c54ac3b9f"
+      },
+      "7A": {
+        "id": "3d0789153824",
+        "event": "c5590e73c149",
+        "headline": true,
+        "headline_id": "3d0789153824",
+        "visible_ids": [
+          "3d0789153824"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a"
+      },
+      "8A": {
+        "id": "41b33f2c6f5b",
+        "event": "fa8b7a71d0d7",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "41b33f2c6f5b"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.875,
+      "crossings": 0.875,
+      "score": 95.0
+    }
+  },
+  "21e4f6a653e8886c1a8e": {
+    "board": {
+      "puzzle_id": "21e4f6a653e8886c1a8e",
+      "news_date": "2026-12-18",
+      "grid": [
+        "MUMBAI###",
+        "##O######",
+        "##D###R##",
+        "#GIRIRAJ#",
+        "###O##M##",
+        "#W#Y#KING",
+        "NEPAL#T##",
+        "#E#L#####",
+        "#K#S#####"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 1,
+          "answer": "MUMBAI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+            "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "City where DJ Snake is scheduled to perform on December 19"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 3,
+          "answer": "MODI",
+          "topic": "current_affairs",
+          "source": {
+            "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+            "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 3,
+          "col": 7,
+          "answer": "RAMIT",
+          "topic": "sports",
+          "source": {
+            "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+            "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Indian player who defeated Nicolas Mueller"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 4,
+          "col": 2,
+          "answer": "GIRIRAJ",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+            "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Union Textiles Minister"
+        },
+        {
+          "id": "5D",
+          "direction": "down",
+          "row": 4,
+          "col": 4,
+          "answer": "ROYALS",
+          "topic": "sports",
+          "source": {
+            "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+            "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 6,
+          "col": 2,
+          "answer": "WEEK",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Union Minister Jitendra Singh launches Prashasan Gaon Ki Ore Campaign 2026 in New Delhi",
+            "url": "https://newsonair.gov.in/union-minister-jitendra-singh-launches-prashasan-gaon-ki-ore-campaign-2026-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Duration of the Good Governance event launched by Jitendra Singh"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 6,
+          "col": 6,
+          "answer": "KING",
+          "topic": "entertainment",
+          "source": {
+            "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+            "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 7,
+          "col": 1,
+          "answer": "NEPAL",
+          "topic": "current_affairs",
+          "source": {
+            "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+            "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country that held a security meeting with India in Kathmandu"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "ad7a5d5c3f65",
+        "event": "3157a44a1686",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163"
+      },
+      "2D": {
+        "id": "42de085af57a",
+        "event": "0e37f985e2e0",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "42de085af57a",
+          "ad7a5d5c3f65"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d"
+      },
+      "3D": {
+        "id": "d21f3dc814a3",
+        "event": "6c570eca3819",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961"
+      },
+      "4A": {
+        "id": "497622e812f2",
+        "event": "2cab85fb3d01",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "497622e812f2"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b"
+      },
+      "5D": {
+        "id": "7fb600d8fd6e",
+        "event": "dabf8e2a320f",
+        "headline": true,
+        "headline_id": "7fb600d8fd6e",
+        "visible_ids": [
+          "7fb600d8fd6e"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "a68521809e05b83fa14de2017be40359b08a829cfeccd90712098c0748cdf26a"
+      },
+      "6D": {
+        "id": "74b2d32014fa",
+        "event": "72bbf719933f",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "68f339e406e4b1920a8781a2699b8437351b0bd424763204330fd40c54ac3b9f"
+      },
+      "7A": {
+        "id": "3d0789153824",
+        "event": "c5590e73c149",
+        "headline": true,
+        "headline_id": "3d0789153824",
+        "visible_ids": [
+          "3d0789153824"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a"
+      },
+      "8A": {
+        "id": "41b33f2c6f5b",
+        "event": "fa8b7a71d0d7",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "41b33f2c6f5b"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.875,
+      "crossings": 0.875,
+      "score": 95.0
+    }
+  },
+  "5698911effc34c9e6f35": {
+    "board": {
+      "puzzle_id": "5698911effc34c9e6f35",
+      "news_date": "2026-12-18",
+      "grid": [
+        "##GIRIRAJ",
+        "#M##A####",
+        "#U##MODI#",
+        "#M##I####",
+        "#BHUTAN##",
+        "#A####E##",
+        "KING##P##",
+        "######A##",
+        "##ROYALS#"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 3,
+          "answer": "GIRIRAJ",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+            "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Union Textiles Minister"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 5,
+          "answer": "RAMIT",
+          "topic": "sports",
+          "source": {
+            "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+            "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Indian player who defeated Nicolas Mueller"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 2,
+          "answer": "MUMBAI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+            "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "City where DJ Snake is scheduled to perform on December 19"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 5,
+          "answer": "MODI",
+          "topic": "current_affairs",
+          "source": {
+            "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+            "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 2,
+          "answer": "BHUTAN",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Union Minister Manohar Lal participates in 119th National Day Celebrations of Bhutan in New Delhi",
+            "url": "https://newsonair.gov.in/union-minister-manohar-lal-participates-in-119th-national-day-celebrations-of-bhutan-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country whose 119th National Day was celebrated in New Delhi"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 5,
+          "col": 7,
+          "answer": "NEPAL",
+          "topic": "current_affairs",
+          "source": {
+            "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+            "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country that held a security meeting with India in Kathmandu"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 7,
+          "col": 1,
+          "answer": "KING",
+          "topic": "entertainment",
+          "source": {
+            "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+            "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 3,
+          "answer": "ROYALS",
+          "topic": "sports",
+          "source": {
+            "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+            "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "497622e812f2",
+        "event": "2cab85fb3d01",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "497622e812f2"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b"
+      },
+      "2D": {
+        "id": "d21f3dc814a3",
+        "event": "6c570eca3819",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961"
+      },
+      "3D": {
+        "id": "ad7a5d5c3f65",
+        "event": "3157a44a1686",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163"
+      },
+      "4A": {
+        "id": "42de085af57a",
+        "event": "0e37f985e2e0",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "42de085af57a",
+          "ad7a5d5c3f65"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d"
+      },
+      "5A": {
+        "id": "eeb63aac6304",
+        "event": "c9c386dcbb0a",
+        "headline": true,
+        "headline_id": "eeb63aac6304",
+        "visible_ids": [
+          "eeb63aac6304"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "17e125578d739059daae24e977ff834d6784431cc8b7024aecd5ce1ad9116136"
+      },
+      "6D": {
+        "id": "41b33f2c6f5b",
+        "event": "fa8b7a71d0d7",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "41b33f2c6f5b"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a"
+      },
+      "7A": {
+        "id": "3d0789153824",
+        "event": "c5590e73c149",
+        "headline": true,
+        "headline_id": "3d0789153824",
+        "visible_ids": [
+          "3d0789153824"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a"
+      },
+      "8A": {
+        "id": "7fb600d8fd6e",
+        "event": "dabf8e2a320f",
+        "headline": true,
+        "headline_id": "7fb600d8fd6e",
+        "visible_ids": [
+          "7fb600d8fd6e"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "a68521809e05b83fa14de2017be40359b08a829cfeccd90712098c0748cdf26a"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.875,
+      "crossings": 0.875,
+      "score": 95.0
+    }
+  },
+  "7c7184037a8c1b64a919": {
+    "board": {
+      "puzzle_id": "7c7184037a8c1b64a919",
+      "news_date": "2026-12-18",
+      "grid": [
+        "##MUMBAI#",
+        "##O######",
+        "##D###R##",
+        "#GIRIRAJ#",
+        "###O##M##",
+        "#W#Y#KING",
+        "NEPAL#T##",
+        "#E#L#####",
+        "#K#S#####"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 3,
+          "answer": "MUMBAI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Waiting for Indian citizenship: DJ Snake on PM Modi’s reel",
+            "url": "https://www.siasat.com/waiting-for-indian-citizenship-dj-snake-on-pm-modis-reel-3603684/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "City where DJ Snake is scheduled to perform on December 19"
+        },
+        {
+          "id": "1D",
+          "direction": "down",
+          "row": 1,
+          "col": 3,
+          "answer": "MODI",
+          "topic": "current_affairs",
+          "source": {
+            "title": "PM Modi & his Israeli counterpart Gadi Eisenkot reaffirm commitment to further strengthen India-Israel Special Strategic Partnership",
+            "url": "https://newsonair.gov.in/pm-modi-his-israeli-counterpart-gadi-eisenkot-reaffirm-commitment-to-further-strengthen-india-israel-special-strategic-partnership/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Surname of the Indian Prime Minister who spoke with Gadi Eisenkot"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 3,
+          "col": 7,
+          "answer": "RAMIT",
+          "topic": "sports",
+          "source": {
+            "title": "India men storm into semifinals of World Squash Team Championships in Cheongju, South Korea",
+            "url": "https://newsonair.gov.in/india-men-storm-into-semifinals-of-world-squash-team-championships-in-cheongju-south-korea/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Indian player who defeated Nicolas Mueller"
+        },
+        {
+          "id": "3A",
+          "direction": "across",
+          "row": 4,
+          "col": 2,
+          "answer": "GIRIRAJ",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Textiles Minister Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+            "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-inaugurates-first-meeting-of-coordination-committee-for-export-promotion-councils-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "First name of the Union Textiles Minister"
+        },
+        {
+          "id": "4D",
+          "direction": "down",
+          "row": 4,
+          "col": 4,
+          "answer": "ROYALS",
+          "topic": "sports",
+          "source": {
+            "title": "Hyderabad batter bought by Rajasthan Royals at IPL auction",
+            "url": "https://www.siasat.com/hyderabad-batter-bought-by-rajasthan-royals-at-ipl-auction-3603456/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Hyderabad batter bought by Rajasthan ___ at IPL auction"
+        },
+        {
+          "id": "5D",
+          "direction": "down",
+          "row": 6,
+          "col": 2,
+          "answer": "WEEK",
+          "topic": "current_affairs",
+          "source": {
+            "title": "Union Minister Jitendra Singh launches Prashasan Gaon Ki Ore Campaign 2026 in New Delhi",
+            "url": "https://newsonair.gov.in/union-minister-jitendra-singh-launches-prashasan-gaon-ki-ore-campaign-2026-in-new-delhi/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Duration of the Good Governance event launched by Jitendra Singh"
+        },
+        {
+          "id": "6A",
+          "direction": "across",
+          "row": 6,
+          "col": 6,
+          "answer": "KING",
+          "topic": "entertainment",
+          "source": {
+            "title": "SRK’s King clears CBFC: Religious reference axed; plot, runtime revealed",
+            "url": "https://www.siasat.com/srks-king-clears-cbfc-religious-reference-axed-plot-runtime-revealed-3603597/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "SRK’s ___ clears CBFC: Religious reference axed; plot, runtime revealed"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 7,
+          "col": 1,
+          "answer": "NEPAL",
+          "topic": "current_affairs",
+          "source": {
+            "title": "India and Nepal review defence and security cooperation at 17th bilateral meeting",
+            "url": "https://newsonair.gov.in/india-and-nepal-review-defence-and-security-cooperation-at-17th-bilateral-meeting/",
+            "published_date": "2026-12-18"
+          },
+          "clue": "Country that held a security meeting with India in Kathmandu"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "ad7a5d5c3f65",
+        "event": "3157a44a1686",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "7d3982f565ab93c54438734fb7f02d9cf8ff2db3ac42f413315c2004b6f58163"
+      },
+      "1D": {
+        "id": "42de085af57a",
+        "event": "0e37f985e2e0",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "42de085af57a",
+          "ad7a5d5c3f65"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "a7821f222baeb02584fe8e920f2e7d2d3e5397ddf797949a736e574b6348b45d"
+      },
+      "2D": {
+        "id": "d21f3dc814a3",
+        "event": "6c570eca3819",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "eba5801ec968226a9c845096ce1262d02b8d89ad27651dd297a7be7e10fb0961"
+      },
+      "3A": {
+        "id": "497622e812f2",
+        "event": "2cab85fb3d01",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "497622e812f2"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "23c43e61d1a29ce8c6b0aa1787e645daf32bc9b62028cde6799815af2d1b191b"
+      },
+      "4D": {
+        "id": "7fb600d8fd6e",
+        "event": "dabf8e2a320f",
+        "headline": true,
+        "headline_id": "7fb600d8fd6e",
+        "visible_ids": [
+          "7fb600d8fd6e"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "a68521809e05b83fa14de2017be40359b08a829cfeccd90712098c0748cdf26a"
+      },
+      "5D": {
+        "id": "74b2d32014fa",
+        "event": "72bbf719933f",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "68f339e406e4b1920a8781a2699b8437351b0bd424763204330fd40c54ac3b9f"
+      },
+      "6A": {
+        "id": "3d0789153824",
+        "event": "c5590e73c149",
+        "headline": true,
+        "headline_id": "3d0789153824",
+        "visible_ids": [
+          "3d0789153824"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "5f9abedb399572e668206b2517a59d1b892bdc03391e2c02d8217f88f504b07a"
+      },
+      "7A": {
+        "id": "41b33f2c6f5b",
+        "event": "fa8b7a71d0d7",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "41b33f2c6f5b"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e14a0297d525f004c56dc04927530775818af4883c8ab3e273610b4802ac810a"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.875,
+      "crossings": 0.875,
+      "score": 95.0
+    }
+  }
+}

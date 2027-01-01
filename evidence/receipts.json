@@ -1,0 +1,4041 @@
+{
+  "events": [
+    {
+      "at": "2027-01-01T02:34:46+00:00",
+      "config": "ea8656671adbf2d70635b73906bba7a0f697adaf346219fd71df06e5234e3d10",
+      "event": "capture",
+      "free": {
+        "commit": 29656,
+        "disk": 3823,
+        "ram": 6719
+      }
+    },
+    {
+      "at": "2027-01-01T02:34:55+00:00",
+      "digest": "a17bd3300d5c8f99581a2483af55735cd15914824efd76025dde88a1e45d7390",
+      "event": "dates"
+    },
+    {
+      "at": "2027-01-01T02:35:48+00:00",
+      "config": "ea8656671adbf2d70635b73906bba7a0f697adaf346219fd71df06e5234e3d10",
+      "event": "author",
+      "free": {
+        "commit": 29625,
+        "disk": 3823,
+        "ram": 6547
+      }
+    },
+    {
+      "at": "2027-01-01T02:35:49+00:00",
+      "event": "request",
+      "kind_id": "creator.draft",
+      "request": "f7591dfce2ff645c399c5d1fccf2b59a79d56156d0004d8f8963b130fd9e6527",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:00+00:00",
+      "event": "accepted",
+      "kind_id": "creator.draft",
+      "request": "f7591dfce2ff645c399c5d1fccf2b59a79d56156d0004d8f8963b130fd9e6527",
+      "result": "b8119ec182ded17f903cccfc1fb09c0dde3f08f95f4720ee157766dacb16372b",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:00+00:00",
+      "event": "request",
+      "kind_id": "creator.independent",
+      "request": "0bab40e77952d84c282305120a0d88eda44616c7ee577e7d493e96762a07053f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:03+00:00",
+      "event": "accepted",
+      "kind_id": "creator.independent",
+      "request": "0bab40e77952d84c282305120a0d88eda44616c7ee577e7d493e96762a07053f",
+      "result": "da65baeec75ab9d10b45168940daeac7b9f7c1ec437bae098e0c9a026597f915",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:03+00:00",
+      "event": "request",
+      "kind_id": "creator.headlines",
+      "request": "4a7e51d8e4e118f0d7249e66d91c1140d37cd96f490e2f23a071abd2280288e1",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:05+00:00",
+      "event": "accepted",
+      "kind_id": "creator.headlines",
+      "request": "4a7e51d8e4e118f0d7249e66d91c1140d37cd96f490e2f23a071abd2280288e1",
+      "result": "7f13400d44c99f8c372d86dc751879b801cdd79eb5dd195c1ee52fa42bb6e4fe",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:05+00:00",
+      "event": "coverage"
+    },
+    {
+      "at": "2027-01-01T02:36:05+00:00",
+      "event": "request",
+      "kind_id": "creator.draft",
+      "request": "514e8d57f03a9d254ca374aab0b0a82bc287764d3ce76a6350a10699ee66a81a",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:12+00:00",
+      "event": "accepted",
+      "kind_id": "creator.draft",
+      "request": "514e8d57f03a9d254ca374aab0b0a82bc287764d3ce76a6350a10699ee66a81a",
+      "result": "b4ba741b04453ae8065f6b08641177920a2d1a77039583c76e7b755baea9674e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:12+00:00",
+      "event": "request",
+      "kind_id": "creator.draft",
+      "request": "167eb9eecfc9ace106a5265a700c8d00e5ccd09fea31cca79be134e9528a1f35",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:19+00:00",
+      "event": "accepted",
+      "kind_id": "creator.draft",
+      "request": "167eb9eecfc9ace106a5265a700c8d00e5ccd09fea31cca79be134e9528a1f35",
+      "result": "251533b1ff289039b7ace2fb07d39f8c98d22f39cfbe8eac88d166451caab97f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:36:19+00:00",
+      "event": "request",
+      "kind_id": "creator.independent",
+      "request": "a63d94974134ffe898578e0993f2ddf094250898ea0be3c1f468339f1769c439",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:35+00:00",
+      "event": "accepted",
+      "kind_id": "creator.independent",
+      "request": "a63d94974134ffe898578e0993f2ddf094250898ea0be3c1f468339f1769c439",
+      "result": "300a9ab6fea5176936a1c01ef0cd1c1e2ca28bdc2a8c745cd08842ea772899af",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:35+00:00",
+      "event": "request",
+      "kind_id": "creator.headlines",
+      "request": "fcc5048ffce37ac56d14e43a13aaa828fb780414a6e66e48563bebffbf357847",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:38+00:00",
+      "event": "accepted",
+      "kind_id": "creator.headlines",
+      "request": "fcc5048ffce37ac56d14e43a13aaa828fb780414a6e66e48563bebffbf357847",
+      "result": "fe05f13c06e509b7712eca0ba53be2974c1b291b88372a4bbab5fe3f11e02158",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:38+00:00",
+      "event": "request",
+      "kind_id": "creator.draft",
+      "request": "50c0d7b227fd8f07f3d5681eab7e12b4f22eb6372043d35f8be138a8c1401a95",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:44+00:00",
+      "event": "accepted",
+      "kind_id": "creator.draft",
+      "request": "50c0d7b227fd8f07f3d5681eab7e12b4f22eb6372043d35f8be138a8c1401a95",
+      "result": "600e98be253e50aeea355e69781a84cf6809c4e08e4efacc42b761e4aeea8c58",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:44+00:00",
+      "event": "request",
+      "kind_id": "creator.independent",
+      "request": "99a104fd0b2bc4acf01359ee928659713e39a918149194b6ebadaed663e1ee9f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:52+00:00",
+      "event": "accepted",
+      "kind_id": "creator.independent",
+      "request": "99a104fd0b2bc4acf01359ee928659713e39a918149194b6ebadaed663e1ee9f",
+      "result": "b9d99670128c3b35e683f3d225112059d800bc529b1d6e9c48fd7794333ebe36",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:52+00:00",
+      "event": "request",
+      "kind_id": "creator.headlines",
+      "request": "0359c49792527114cf5bc823f2637c39ca663b55a200d1584f7ea8fd56a97740",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:55+00:00",
+      "event": "accepted",
+      "kind_id": "creator.headlines",
+      "request": "0359c49792527114cf5bc823f2637c39ca663b55a200d1584f7ea8fd56a97740",
+      "result": "602ec712e199818c1b1d21bac688ce0fcce627b28a12f88cc8f051f1444d5e95",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:37:55+00:00",
+      "event": "request",
+      "kind_id": "creator.draft",
+      "request": "5779d07cfb5194a55508a3e1df70adc5dd3824759bc8be339d1477b16030bbe9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:06+00:00",
+      "event": "accepted",
+      "kind_id": "creator.draft",
+      "request": "5779d07cfb5194a55508a3e1df70adc5dd3824759bc8be339d1477b16030bbe9",
+      "result": "05365fbfc3bbbabd26f23aa54e2c752e1a08538e5c5789c8d3b7f1883591f570",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:06+00:00",
+      "event": "request",
+      "kind_id": "creator.independent",
+      "request": "fb80121f0d181bd82766162750789c98f58ce3eee1fe4dee93dcc422926bca2d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:07+00:00",
+      "cmd": "2026-12-17",
+      "digest": "d2a94957ef3c916ca9b48522ab0e88902e8990c652ec4ba8b45b600404b41806",
+      "event": "eligibility"
+    },
+    {
+      "at": "2027-01-01T02:38:16+00:00",
+      "event": "accepted",
+      "kind_id": "creator.independent",
+      "request": "fb80121f0d181bd82766162750789c98f58ce3eee1fe4dee93dcc422926bca2d",
+      "result": "38904848c54bc28f7f604a20a8c918a96d3ec797d7f6908fcd0dd6b3ade32c91",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:16+00:00",
+      "event": "request",
+      "kind_id": "creator.headlines",
+      "request": "71436b89b2975a42945870e2cc50484065a29948928f6208cd23bf56a18561bf",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:17+00:00",
+      "cmd": "2026-12-17",
+      "digest": "1ed40da0ae7e1bb6a96707cc358d95bb8d75d01e32d2e5f7ed04127e7ad296aa",
+      "event": "ranked"
+    },
+    {
+      "at": "2027-01-01T02:38:19+00:00",
+      "event": "accepted",
+      "kind_id": "creator.headlines",
+      "request": "71436b89b2975a42945870e2cc50484065a29948928f6208cd23bf56a18561bf",
+      "result": "c3dc071a4fa55fcdb370839c4754b1d299b87ab1bfc0ec584fe47d6198066f08",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:38:19+00:00",
+      "event": "authored"
+    },
+    {
+      "at": "2027-01-01T02:38:42+00:00",
+      "cmd": "2026-12-18",
+      "digest": "a676e91f3870e1e95ca078474d01104f17dc699f8872715bd281c738e60e7811",
+      "event": "eligibility"
+    },
+    {
+      "at": "2027-01-01T02:38:45+00:00",
+      "cmd": "2026-12-18",
+      "digest": "ebc591b6fcd5a6b8dc651808ac4bbed8705f576afd9fe021d0d6a2bdf5e09abc",
+      "event": "ranked"
+    },
+    {
+      "at": "2027-01-01T02:39:13+00:00",
+      "cmd": "2026-12-31",
+      "digest": "1446fe67236d95f8fccc150c3cb53ee4626438620bc0c1c86354f8f33fb9baf4",
+      "event": "eligibility"
+    },
+    {
+      "at": "2027-01-01T02:39:15+00:00",
+      "cmd": "2026-12-31",
+      "digest": "b95858bc40b4a6ecbef812d58db32316892aa87fd9ab01c5c2c5ef95b79ef0e7",
+      "event": "ranked"
+    },
+    {
+      "at": "2027-01-01T02:40:04+00:00",
+      "cmd": "2026-12-31",
+      "digest": "03d1d96dc2a22f2c575e6a1ccb1c567142f823fda888cedce8f34586f2d44754",
+      "event": "rejected_before_play"
+    },
+    {
+      "at": "2027-01-01T02:40:34+00:00",
+      "cmd": "2026-12-17",
+      "digest": "21a73bcc7f8a9bea7961cac3ee52470bef992794d5c3025cea499509f7bf9f6f",
+      "event": "source_review"
+    },
+    {
+      "at": "2027-01-01T02:40:34+00:00",
+      "cmd": "2026-12-18",
+      "digest": "0ca67ac9ca9eefe390dbc145be0bf85d603870c63a4d3818227320e23f578ef0",
+      "event": "source_review"
+    },
+    {
+      "at": "2027-01-01T02:40:34+00:00",
+      "cmd": "2026-12-31",
+      "digest": "36e1815f26dc1707c31d91697742d661040bbf44f7a8172a4f5379abe6d0ec6f",
+      "event": "source_review"
+    },
+    {
+      "at": "2027-01-01T02:41:06+00:00",
+      "config": "29cda281a494c2638b7d57890a44b3130f323ba526733d2422617b582a78fa73",
+      "digest": "fe689a38a0c36e183a872324de06445a63799edecea3cc723a0f00ddfee790fb",
+      "event": "release_locked"
+    },
+    {
+      "at": "2027-01-01T02:41:11+00:00",
+      "config": "29cda281a494c2638b7d57890a44b3130f323ba526733d2422617b582a78fa73",
+      "digest": "fe689a38a0c36e183a872324de06445a63799edecea3cc723a0f00ddfee790fb",
+      "event": "start",
+      "free": {
+        "commit": 29417,
+        "disk": 3810,
+        "ram": 6512
+      }
+    },
+    {
+      "at": "2027-01-01T02:41:11+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "8248d425b4a3d2a05924902255f1135e33c12bf174b841148ff1a5f99f52b49f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:30+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "8248d425b4a3d2a05924902255f1135e33c12bf174b841148ff1a5f99f52b49f",
+      "result": "7f61f9ad3b8d0133bcf48229effcacacc0c4a84203eaa7c134287bf61a3b8eb2",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:30+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "NETS",
+      "hit": true,
+      "pattern": "____",
+      "persona": "sports_fan",
+      "request": "8248d425b4a3d2a05924902255f1135e33c12bf174b841148ff1a5f99f52b49f",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:41:30+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "b581edf47ee7e6054c6c3c165144f35654a74dc103693fa741c8e28908684ffd",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:32+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "b581edf47ee7e6054c6c3c165144f35654a74dc103693fa741c8e28908684ffd",
+      "result": "3aa1ce0d91ecd86060747b3753674ee65209e611a43162f049d483f3a276f3c5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:32+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "TELANGANA",
+      "hit": true,
+      "pattern": "T________",
+      "persona": "sports_fan",
+      "request": "b581edf47ee7e6054c6c3c165144f35654a74dc103693fa741c8e28908684ffd",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:41:32+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "711f11b68513819edd3e2c6f87fb9a20507cce329a148f750df33b6306647587",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:33+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "711f11b68513819edd3e2c6f87fb9a20507cce329a148f750df33b6306647587",
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:33+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "BENGALURU",
+      "hit": true,
+      "pattern": "__N______",
+      "persona": "sports_fan",
+      "request": "711f11b68513819edd3e2c6f87fb9a20507cce329a148f750df33b6306647587",
+      "solved": 3,
+      "streak": 0,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:41:33+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "613d4abc6211f382e247e29d77fd2e3495647ea63ece792af0fb76ebace43f0e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:35+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "613d4abc6211f382e247e29d77fd2e3495647ea63ece792af0fb76ebace43f0e",
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:35+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "ALLU",
+      "hit": true,
+      "pattern": "___U",
+      "persona": "sports_fan",
+      "request": "613d4abc6211f382e247e29d77fd2e3495647ea63ece792af0fb76ebace43f0e",
+      "solved": 4,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:41:35+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ac14631212266cbac199d16ba65eae3cef1f14619c40c3f4a4e3e109afe266f9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:37+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ac14631212266cbac199d16ba65eae3cef1f14619c40c3f4a4e3e109afe266f9",
+      "result": "9b84b1e8a7cd34e4dfe07966b8529e865e4d9c40de0786a2c7adc08ff680151d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:37+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "TAMUJY",
+      "hit": false,
+      "pattern": "___U__",
+      "persona": "sports_fan",
+      "request": "ac14631212266cbac199d16ba65eae3cef1f14619c40c3f4a4e3e109afe266f9",
+      "solved": 4,
+      "streak": 1,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:41:37+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "9707848fc2bb6292a83d204471647b816e3dd708552de0964a4905b387553e51",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:38+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "9707848fc2bb6292a83d204471647b816e3dd708552de0964a4905b387553e51",
+      "result": "db6ebadf6cb94fbd39bfecb02589849218227e9f09dbbb8778d002e9c16e34c0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:38+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "SILSY",
+      "hit": false,
+      "pattern": "__L__",
+      "persona": "sports_fan",
+      "request": "9707848fc2bb6292a83d204471647b816e3dd708552de0964a4905b387553e51",
+      "solved": 4,
+      "streak": 2,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:41:39+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "9ff5bf604f96c406ef9f678f9b6203afc6b47fb765e4daa0ae443103bd23f0f1",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:40+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "9ff5bf604f96c406ef9f678f9b6203afc6b47fb765e4daa0ae443103bd23f0f1",
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:40+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "NAKSHA",
+      "hit": true,
+      "pattern": "_A____",
+      "persona": "sports_fan",
+      "request": "9ff5bf604f96c406ef9f678f9b6203afc6b47fb765e4daa0ae443103bd23f0f1",
+      "solved": 5,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:41:40+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "db3eb06dceb5c8da11daa6841e6a3fa87ed63585267646af5f04bc7e150d0caa",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:42+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "db3eb06dceb5c8da11daa6841e6a3fa87ed63585267646af5f04bc7e150d0caa",
+      "result": "23073860c2a4912914a736fd170d196ddbf96e2f1202d95e47673f7bcc3dcf92",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:41:42+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "TANKWAYA",
+      "hit": false,
+      "pattern": "_A______",
+      "persona": "sports_fan",
+      "request": "db3eb06dceb5c8da11daa6841e6a3fa87ed63585267646af5f04bc7e150d0caa",
+      "solved": 5,
+      "streak": 1,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:41:42+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "4e47ec316a93b10a93d88f27a37f140be730653421ae388853d3a12c98d01b5e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:03+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "4e47ec316a93b10a93d88f27a37f140be730653421ae388853d3a12c98d01b5e",
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:03+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "ALLU",
+      "hit": true,
+      "pattern": "____",
+      "persona": "entertainment_fan",
+      "request": "4e47ec316a93b10a93d88f27a37f140be730653421ae388853d3a12c98d01b5e",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:42:03+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "17975db7878f499b7e7d3ed182d129cfa5d3c3fa76f3818fc6d91b43c1d7bfc5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:04+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "17975db7878f499b7e7d3ed182d129cfa5d3c3fa76f3818fc6d91b43c1d7bfc5",
+      "result": "ed37525d8b0ef25eeab79e7153e8eae25de2b1d831ee11c1959c223fc5c49973",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:04+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "TELUGU",
+      "hit": true,
+      "pattern": "______",
+      "persona": "entertainment_fan",
+      "request": "17975db7878f499b7e7d3ed182d129cfa5d3c3fa76f3818fc6d91b43c1d7bfc5",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:42:04+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "a004cffae06304475f15002ac38b5fd9daead36907d75494fc2401585147a98c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:06+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "a004cffae06304475f15002ac38b5fd9daead36907d75494fc2401585147a98c",
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:06+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "BENGALURU",
+      "hit": true,
+      "pattern": "______U_U",
+      "persona": "entertainment_fan",
+      "request": "a004cffae06304475f15002ac38b5fd9daead36907d75494fc2401585147a98c",
+      "solved": 3,
+      "streak": 0,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:42:06+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "a1953461a514a95bf8607b123dd6e1ced6b527a6b7005107493968cbd6edc5b9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:08+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "a1953461a514a95bf8607b123dd6e1ced6b527a6b7005107493968cbd6edc5b9",
+      "result": "b364a1f659d0fda7ccafd6b5c40bb47387e5ed26b282077c5f9a7e145761c2ef",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:08+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "KARINAGNK",
+      "hit": false,
+      "pattern": "____N____",
+      "persona": "entertainment_fan",
+      "request": "a1953461a514a95bf8607b123dd6e1ced6b527a6b7005107493968cbd6edc5b9",
+      "solved": 3,
+      "streak": 1,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:42:08+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ac7388773153124ad49e17d8dd9712ff6d12a199a8fa4eac6556fbb1f942c1c1",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:09+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ac7388773153124ad49e17d8dd9712ff6d12a199a8fa4eac6556fbb1f942c1c1",
+      "result": "59b6253616dce1801332706fb494e52c3fbd7b5727022266923d4644d4038700",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:09+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "GYMN",
+      "hit": false,
+      "pattern": "____",
+      "persona": "entertainment_fan",
+      "request": "ac7388773153124ad49e17d8dd9712ff6d12a199a8fa4eac6556fbb1f942c1c1",
+      "solved": 3,
+      "streak": 2,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:42:09+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ea6532bcaf50f7d23ece05d0c589b827af49aabc88f63daa829d17b7193a0450",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:11+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ea6532bcaf50f7d23ece05d0c589b827af49aabc88f63daa829d17b7193a0450",
+      "result": "9f5eaa6dc445ed246e72dab0ca0bd33df3fe69fd4a6a23650bd1099e2bf7ab3f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:11+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "SIRIY",
+      "hit": false,
+      "pattern": "_____",
+      "persona": "entertainment_fan",
+      "request": "ea6532bcaf50f7d23ece05d0c589b827af49aabc88f63daa829d17b7193a0450",
+      "solved": 3,
+      "streak": 3,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:42:11+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "b8a0bb6db07a43d2a29dfc99068c36ab157e49c440c31d07bdca0f28ab4673cd",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:12+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "b8a0bb6db07a43d2a29dfc99068c36ab157e49c440c31d07bdca0f28ab4673cd",
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:12+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "NAKSHA",
+      "hit": true,
+      "pattern": "______",
+      "persona": "entertainment_fan",
+      "request": "b8a0bb6db07a43d2a29dfc99068c36ab157e49c440c31d07bdca0f28ab4673cd",
+      "solved": 4,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:42:12+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "056452e96c8e761a5ed5403eb14ed309c8eb1de6f20ba0f4e98d60b2f8b96291",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:14+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "056452e96c8e761a5ed5403eb14ed309c8eb1de6f20ba0f4e98d60b2f8b96291",
+      "result": "2f426582b682faf12160467e7ff69312f3c218d1bc8aa9e56226cb3c4a84d0d4",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:14+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "CORRIDOR",
+      "hit": false,
+      "pattern": "________",
+      "persona": "entertainment_fan",
+      "request": "056452e96c8e761a5ed5403eb14ed309c8eb1de6f20ba0f4e98d60b2f8b96291",
+      "solved": 4,
+      "streak": 1,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:42:14+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "e0b06a7ee561f3a8c16722660e1af7cb8e32e6436e011eb5c9a7d8f111b06aae",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:26+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "e0b06a7ee561f3a8c16722660e1af7cb8e32e6436e011eb5c9a7d8f111b06aae",
+      "result": "bfcd34cd959a24e71cc3d53b0a5da48226ec6c5ad52a8849c82041652ab37dc5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:26+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "DELTA",
+      "hit": false,
+      "pattern": "_____",
+      "persona": "current_affairs_fan",
+      "request": "e0b06a7ee561f3a8c16722660e1af7cb8e32e6436e011eb5c9a7d8f111b06aae",
+      "solved": 0,
+      "streak": 1,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:42:26+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "f9c2634816b4821ea7d53287c9ccad9bcd88ca8ebcd927af7cba52ea45d33050",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:27+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "f9c2634816b4821ea7d53287c9ccad9bcd88ca8ebcd927af7cba52ea45d33050",
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:27+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "NAKSHA",
+      "hit": true,
+      "pattern": "______",
+      "persona": "current_affairs_fan",
+      "request": "f9c2634816b4821ea7d53287c9ccad9bcd88ca8ebcd927af7cba52ea45d33050",
+      "solved": 1,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:42:27+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "407a56bb3a4d8ef866deab2ce5cbc2231a66bad6ed7bdb7ff50f663505a16fa5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:29+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "407a56bb3a4d8ef866deab2ce5cbc2231a66bad6ed7bdb7ff50f663505a16fa5",
+      "result": "ffd27001ae9506b27d41fd728401eb339a6204b53045040a60e37d1476bee6bf",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:29+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "MARITIME",
+      "hit": true,
+      "pattern": "________",
+      "persona": "current_affairs_fan",
+      "request": "407a56bb3a4d8ef866deab2ce5cbc2231a66bad6ed7bdb7ff50f663505a16fa5",
+      "solved": 2,
+      "streak": 0,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:42:29+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "169346e85f97f196214fcc3040079578cab4651a458cfa7381975c03cc93dd33",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:30+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "169346e85f97f196214fcc3040079578cab4651a458cfa7381975c03cc93dd33",
+      "result": "5e189d61fc299b7e51af736dd910db3b89b066570c819c85ec7259facfb66ea5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:30+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "KASHMIAAA",
+      "hit": false,
+      "pattern": "______A_A",
+      "persona": "current_affairs_fan",
+      "request": "169346e85f97f196214fcc3040079578cab4651a458cfa7381975c03cc93dd33",
+      "solved": 2,
+      "streak": 1,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:42:31+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "8e4dd27a68cd14c20a0cc2aaec02fa69d8c90b78e0dac46f20456144022f72a2",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:32+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "8e4dd27a68cd14c20a0cc2aaec02fa69d8c90b78e0dac46f20456144022f72a2",
+      "result": "7f61f9ad3b8d0133bcf48229effcacacc0c4a84203eaa7c134287bf61a3b8eb2",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:32+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "NETS",
+      "hit": true,
+      "pattern": "____",
+      "persona": "current_affairs_fan",
+      "request": "8e4dd27a68cd14c20a0cc2aaec02fa69d8c90b78e0dac46f20456144022f72a2",
+      "solved": 3,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:42:32+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "c0e4aa95695fb3eb67b936b0252eb5f56060da416a75655f24597c7945218d79",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:34+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "c0e4aa95695fb3eb67b936b0252eb5f56060da416a75655f24597c7945218d79",
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:34+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "ALLU",
+      "hit": true,
+      "pattern": "____",
+      "persona": "current_affairs_fan",
+      "request": "c0e4aa95695fb3eb67b936b0252eb5f56060da416a75655f24597c7945218d79",
+      "solved": 4,
+      "streak": 0,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:42:34+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "cabf1e8e286a764fef0ab163357efe5c8d459e42624b7217d402446132747773",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:35+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "cabf1e8e286a764fef0ab163357efe5c8d459e42624b7217d402446132747773",
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:35+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "BENGALURU",
+      "hit": true,
+      "pattern": "______U__",
+      "persona": "current_affairs_fan",
+      "request": "cabf1e8e286a764fef0ab163357efe5c8d459e42624b7217d402446132747773",
+      "solved": 5,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:42:35+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "714910c1c7b8cf22aa146d862bb81d1ce89c61c5b10d5362eb720078474e4743",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:37+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "714910c1c7b8cf22aa146d862bb81d1ce89c61c5b10d5362eb720078474e4743",
+      "result": "5a86b296bd587fa731144dd8b753d8925796a3f9f70d0d7085929d0c70260b27",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:42:37+00:00",
+      "board": "75f5162321693608cc3a",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "TAMUJU",
+      "hit": false,
+      "pattern": "___U__",
+      "persona": "current_affairs_fan",
+      "request": "714910c1c7b8cf22aa146d862bb81d1ce89c61c5b10d5362eb720078474e4743",
+      "solved": 5,
+      "streak": 1,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:42:38+00:00",
+      "event": "unloaded",
+      "free": {
+        "commit": 29030,
+        "disk": 3808,
+        "ram": 6383
+      }
+    },
+    {
+      "at": "2027-01-01T02:42:38+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "416ca5e78518f2f55b78b5ee34490017997254b568063b795b4d8f31556b1e0d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:05+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "416ca5e78518f2f55b78b5ee34490017997254b568063b795b4d8f31556b1e0d",
+      "result": "9fa1ff421ed6fca35355e142f965c96608571f928132602c435226091d953fda",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:05+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "RAMIT",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "sports_fan",
+      "request": "416ca5e78518f2f55b78b5ee34490017997254b568063b795b4d8f31556b1e0d",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:43:05+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "e9e9fadaa049361f9bd2f34e30312f265527c9db430cdfbe682f6d5d888f73d7",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:07+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "e9e9fadaa049361f9bd2f34e30312f265527c9db430cdfbe682f6d5d888f73d7",
+      "result": "8edb9dcf36537c6883c124b4bf60254d2eb35adcc7c86b24ee1ef9a4b817f431",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:07+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "KHLOI",
+      "hit": false,
+      "pattern": "_____",
+      "persona": "sports_fan",
+      "request": "e9e9fadaa049361f9bd2f34e30312f265527c9db430cdfbe682f6d5d888f73d7",
+      "solved": 1,
+      "streak": 1,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:43:07+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "6507db2c10e5d782bcbf57a52d90e7112b1b83e20b9066640a5a1e9bf4880c19",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:08+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "6507db2c10e5d782bcbf57a52d90e7112b1b83e20b9066640a5a1e9bf4880c19",
+      "result": "655fdcf6387ef1634a77deb126af09b5e960b09979d4bf4cda85ea7b1ff6ab80",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:08+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "SIRAJRJ",
+      "hit": false,
+      "pattern": "__R____",
+      "persona": "sports_fan",
+      "request": "6507db2c10e5d782bcbf57a52d90e7112b1b83e20b9066640a5a1e9bf4880c19",
+      "solved": 1,
+      "streak": 2,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:43:09+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "23a104405d11ec4baf32a20d051da8a4bfc5ac0aba3da41febe5c69231ae64af",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:10+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "23a104405d11ec4baf32a20d051da8a4bfc5ac0aba3da41febe5c69231ae64af",
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:10+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "4A",
+      "event": "submission",
+      "guess": "MODI",
+      "hit": true,
+      "pattern": "M___",
+      "persona": "sports_fan",
+      "request": "23a104405d11ec4baf32a20d051da8a4bfc5ac0aba3da41febe5c69231ae64af",
+      "solved": 2,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:43:10+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "2dbea7368da45c235a64d935c09fc49164e939fad843aaf4bde3e750e7f3a03d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:12+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "2dbea7368da45c235a64d935c09fc49164e939fad843aaf4bde3e750e7f3a03d",
+      "result": "cda8518e565b99ef7702655d406ca72c0a0d731c50afb18eda591aa2e6fbcfc9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:12+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "INDTAL",
+      "hit": false,
+      "pattern": "___T__",
+      "persona": "sports_fan",
+      "request": "2dbea7368da45c235a64d935c09fc49164e939fad843aaf4bde3e750e7f3a03d",
+      "solved": 2,
+      "streak": 1,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:43:12+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "bddc1a5311baabe7c71e2bbd04995d1494bed5309ebc0809ec355f1deeaf58bf",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:13+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "bddc1a5311baabe7c71e2bbd04995d1494bed5309ebc0809ec355f1deeaf58bf",
+      "result": "fb9393a854cea23631c82debcaef2498e3d3f05301912a89d15b55c0081ad6b7",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:13+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "NEWYOR",
+      "hit": false,
+      "pattern": "______",
+      "persona": "sports_fan",
+      "request": "bddc1a5311baabe7c71e2bbd04995d1494bed5309ebc0809ec355f1deeaf58bf",
+      "solved": 2,
+      "streak": 2,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:43:14+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "f7c54198a68216ac26080ebf5a08db4a21ece3d181d33413615fe13b2343b3d0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:15+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "f7c54198a68216ac26080ebf5a08db4a21ece3d181d33413615fe13b2343b3d0",
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:15+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "6D",
+      "event": "submission",
+      "guess": "NEPAL",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "sports_fan",
+      "request": "f7c54198a68216ac26080ebf5a08db4a21ece3d181d33413615fe13b2343b3d0",
+      "solved": 3,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:43:15+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "4646785cdbb21e9cbe6aeb9582ad695d01aaeaeb53f8cbe95a5656f312ec3186",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:17+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "4646785cdbb21e9cbe6aeb9582ad695d01aaeaeb53f8cbe95a5656f312ec3186",
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:17+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "KING",
+      "hit": true,
+      "pattern": "____",
+      "persona": "sports_fan",
+      "request": "4646785cdbb21e9cbe6aeb9582ad695d01aaeaeb53f8cbe95a5656f312ec3186",
+      "solved": 4,
+      "streak": 0,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:43:17+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "f9b77f8e8ecdcd2d7c31a98096e349e3ba0110d0e924a67df3a9d21aaf628077",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:29+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "f9b77f8e8ecdcd2d7c31a98096e349e3ba0110d0e924a67df3a9d21aaf628077",
+      "result": "fd9bdb19e506e9a4b8414e369c86dc003758eb81260d6fbd8df8eced52c1958b",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:29+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "MUMBAI",
+      "hit": true,
+      "pattern": "______",
+      "persona": "entertainment_fan",
+      "request": "f9b77f8e8ecdcd2d7c31a98096e349e3ba0110d0e924a67df3a9d21aaf628077",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:43:29+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "a35c2eff520c744c5b1de56b1f3762c4154b6ac6be2c814ed6fb504fb96e8384",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:31+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "a35c2eff520c744c5b1de56b1f3762c4154b6ac6be2c814ed6fb504fb96e8384",
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:31+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "KING",
+      "hit": true,
+      "pattern": "_I__",
+      "persona": "entertainment_fan",
+      "request": "a35c2eff520c744c5b1de56b1f3762c4154b6ac6be2c814ed6fb504fb96e8384",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:43:31+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "20cb46aef85a46ae005fd5ac029fd2747750f26ca172e4165473c6bf1e64c032",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:32+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "20cb46aef85a46ae005fd5ac029fd2747750f26ca172e4165473c6bf1e64c032",
+      "result": "160d0323151e83908b7e1c6f7f5f68b4acf4e5fba1d39292e476c53f7da95c84",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:32+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "BHUTAN",
+      "hit": true,
+      "pattern": "B_____",
+      "persona": "entertainment_fan",
+      "request": "20cb46aef85a46ae005fd5ac029fd2747750f26ca172e4165473c6bf1e64c032",
+      "solved": 3,
+      "streak": 0,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:43:33+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ce73a2b095ea29f52a236f9097cc9b0d8e8f9174a4c7563d4ddc6efd1b4a8cef",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:34+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ce73a2b095ea29f52a236f9097cc9b0d8e8f9174a4c7563d4ddc6efd1b4a8cef",
+      "result": "cb4c424de306aa0e8973770b989785563ace5e3ff0104eeaf5d30eabd5f2921c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:34+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "RANJT",
+      "hit": false,
+      "pattern": "____T",
+      "persona": "entertainment_fan",
+      "request": "ce73a2b095ea29f52a236f9097cc9b0d8e8f9174a4c7563d4ddc6efd1b4a8cef",
+      "solved": 3,
+      "streak": 1,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:43:34+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "7fdc575d675b2e56e8d4a56f68af6172683dca94a52be12d38e1d739ad54b52f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:36+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "7fdc575d675b2e56e8d4a56f68af6172683dca94a52be12d38e1d739ad54b52f",
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:36+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "6D",
+      "event": "submission",
+      "guess": "NEPAL",
+      "hit": true,
+      "pattern": "N____",
+      "persona": "entertainment_fan",
+      "request": "7fdc575d675b2e56e8d4a56f68af6172683dca94a52be12d38e1d739ad54b52f",
+      "solved": 4,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:43:36+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "92fc02c74e5ed19b1b398d84dd17172ee1e76cd8301bdfeb4e04a2bb9abde56c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:37+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "92fc02c74e5ed19b1b398d84dd17172ee1e76cd8301bdfeb4e04a2bb9abde56c",
+      "result": "497436b1edba2499a8562972c659aec99d50dea34b86760c2c61211659e6bd5c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:37+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "RANLW",
+      "hit": false,
+      "pattern": "___L_",
+      "persona": "entertainment_fan",
+      "request": "92fc02c74e5ed19b1b398d84dd17172ee1e76cd8301bdfeb4e04a2bb9abde56c",
+      "solved": 4,
+      "streak": 1,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:43:37+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "7be188d055702aac1c864c01843defb8a31976554a3739d15f80252cad4a52d0",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:39+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "7be188d055702aac1c864c01843defb8a31976554a3739d15f80252cad4a52d0",
+      "result": "956c4590928f34cbf1a08e3c7d64c57cb42e29012795d3704c6c321c52ec4d58",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:39+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "GIRIRAJ",
+      "hit": true,
+      "pattern": "_______",
+      "persona": "entertainment_fan",
+      "request": "7be188d055702aac1c864c01843defb8a31976554a3739d15f80252cad4a52d0",
+      "solved": 5,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:43:39+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "6cc84fdbdf07dc82997807a5fb945006933c037ae3a779b6a85d9eea68368634",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:40+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "6cc84fdbdf07dc82997807a5fb945006933c037ae3a779b6a85d9eea68368634",
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:40+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "4A",
+      "event": "submission",
+      "guess": "MODI",
+      "hit": true,
+      "pattern": "____",
+      "persona": "entertainment_fan",
+      "request": "6cc84fdbdf07dc82997807a5fb945006933c037ae3a779b6a85d9eea68368634",
+      "solved": 6,
+      "streak": 0,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:43:40+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "e145b673db7147bae1ac346bdaf2112b2f5b6219a50349d4b0aebbd3cff8cb94",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:51+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "e145b673db7147bae1ac346bdaf2112b2f5b6219a50349d4b0aebbd3cff8cb94",
+      "result": "956c4590928f34cbf1a08e3c7d64c57cb42e29012795d3704c6c321c52ec4d58",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:51+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "GIRIRAJ",
+      "hit": true,
+      "pattern": "_______",
+      "persona": "current_affairs_fan",
+      "request": "e145b673db7147bae1ac346bdaf2112b2f5b6219a50349d4b0aebbd3cff8cb94",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:43:51+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "3203dcac3eb501480ee6a2ecbb4a4680d5e6858f272bdcaccd3b53e848567aa3",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:52+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "3203dcac3eb501480ee6a2ecbb4a4680d5e6858f272bdcaccd3b53e848567aa3",
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:52+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "4A",
+      "event": "submission",
+      "guess": "MODI",
+      "hit": true,
+      "pattern": "____",
+      "persona": "current_affairs_fan",
+      "request": "3203dcac3eb501480ee6a2ecbb4a4680d5e6858f272bdcaccd3b53e848567aa3",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:43:52+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "708b3ab81ce669da89281aad6431d7d0fa5a1821c8dfe85cc4f9934aaa7ba510",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:54+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "708b3ab81ce669da89281aad6431d7d0fa5a1821c8dfe85cc4f9934aaa7ba510",
+      "result": "31e5df5e36cf69cf3d68fd5317e0d54c9b7941e76fa3c6a325b4799b5f9417ab",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:54+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "RAMES",
+      "hit": false,
+      "pattern": "R_M__",
+      "persona": "current_affairs_fan",
+      "request": "708b3ab81ce669da89281aad6431d7d0fa5a1821c8dfe85cc4f9934aaa7ba510",
+      "solved": 2,
+      "streak": 1,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:43:54+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "8e37c53a65c781cc125cb7d924f154c47a61b4c6d132357868a43c6c5b976aec",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:55+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "8e37c53a65c781cc125cb7d924f154c47a61b4c6d132357868a43c6c5b976aec",
+      "result": "160d0323151e83908b7e1c6f7f5f68b4acf4e5fba1d39292e476c53f7da95c84",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:55+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "5A",
+      "event": "submission",
+      "guess": "BHUTAN",
+      "hit": true,
+      "pattern": "______",
+      "persona": "current_affairs_fan",
+      "request": "8e37c53a65c781cc125cb7d924f154c47a61b4c6d132357868a43c6c5b976aec",
+      "solved": 3,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:43:56+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "fa4778bc863b6bccd634bbc9870e8fd7d2d462ecfbc429ff0c72b5eeb762b654",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:57+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "fa4778bc863b6bccd634bbc9870e8fd7d2d462ecfbc429ff0c72b5eeb762b654",
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:57+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "6D",
+      "event": "submission",
+      "guess": "NEPAL",
+      "hit": true,
+      "pattern": "N____",
+      "persona": "current_affairs_fan",
+      "request": "fa4778bc863b6bccd634bbc9870e8fd7d2d462ecfbc429ff0c72b5eeb762b654",
+      "solved": 4,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:43:57+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "b096b07ebcc9d7fdf870a43cb58846dfab71dc1b0337fe6a200d387a8a61c784",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:59+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "b096b07ebcc9d7fdf870a43cb58846dfab71dc1b0337fe6a200d387a8a61c784",
+      "result": "fd9bdb19e506e9a4b8414e369c86dc003758eb81260d6fbd8df8eced52c1958b",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:43:59+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "3D",
+      "event": "submission",
+      "guess": "MUMBAI",
+      "hit": true,
+      "pattern": "___B__",
+      "persona": "current_affairs_fan",
+      "request": "b096b07ebcc9d7fdf870a43cb58846dfab71dc1b0337fe6a200d387a8a61c784",
+      "solved": 5,
+      "streak": 0,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:43:59+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "fdf736d93e05064d19d9cb26531c67e7335369c42ddee239837600b97b09965c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:00+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "fdf736d93e05064d19d9cb26531c67e7335369c42ddee239837600b97b09965c",
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:00+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "7A",
+      "event": "submission",
+      "guess": "KING",
+      "hit": true,
+      "pattern": "_I__",
+      "persona": "current_affairs_fan",
+      "request": "fdf736d93e05064d19d9cb26531c67e7335369c42ddee239837600b97b09965c",
+      "solved": 6,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:44:00+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "24a9938728565c77153ac5b3346bb7a5dbbf1a9f78a90a970643660f39269307",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:02+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "24a9938728565c77153ac5b3346bb7a5dbbf1a9f78a90a970643660f39269307",
+      "result": "3dc35765aeae7bf97fdbbfd7a35c3c0b6adb3fc89677f6bb893935410f08ec9d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:02+00:00",
+      "board": "09edb2a47250a753b18e",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "KHILA",
+      "hit": false,
+      "pattern": "___L_",
+      "persona": "current_affairs_fan",
+      "request": "24a9938728565c77153ac5b3346bb7a5dbbf1a9f78a90a970643660f39269307",
+      "solved": 6,
+      "streak": 1,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:44:03+00:00",
+      "event": "unloaded",
+      "free": {
+        "commit": 29123,
+        "disk": 3807,
+        "ram": 6442
+      }
+    },
+    {
+      "at": "2027-01-01T02:44:03+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "244e1472683ec23c57dd0ea20ae645c946c7580fc7fe33a4fa86559b172bc8ee",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:20+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "244e1472683ec23c57dd0ea20ae645c946c7580fc7fe33a4fa86559b172bc8ee",
+      "result": "1fa1843305d4364b3d7b91ba9f47df2f25c8acd4e0a184632483c67ff4577e72",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:20+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "CRICKET",
+      "hit": true,
+      "pattern": "_______",
+      "persona": "sports_fan",
+      "request": "244e1472683ec23c57dd0ea20ae645c946c7580fc7fe33a4fa86559b172bc8ee",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:44:20+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "0e0962ebaafcab981edcf122e1750eceef9f50f766c938491f2b46cfb9d566b6",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:22+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "0e0962ebaafcab981edcf122e1750eceef9f50f766c938491f2b46cfb9d566b6",
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:22+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "CUP",
+      "hit": true,
+      "pattern": "C__",
+      "persona": "sports_fan",
+      "request": "0e0962ebaafcab981edcf122e1750eceef9f50f766c938491f2b46cfb9d566b6",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:44:22+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ccbe57f34f061dd5ef6f027895e7d6ed8edc6190f60917e84838ae6b00ea66ba",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:24+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ccbe57f34f061dd5ef6f027895e7d6ed8edc6190f60917e84838ae6b00ea66ba",
+      "result": "897f973a825a48440de159b63e517659273160fd44f6e30982915cc1a9332be7",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:24+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "3A",
+      "event": "submission",
+      "guess": "BHOPLA",
+      "hit": false,
+      "pattern": "___P__",
+      "persona": "sports_fan",
+      "request": "ccbe57f34f061dd5ef6f027895e7d6ed8edc6190f60917e84838ae6b00ea66ba",
+      "solved": 2,
+      "streak": 1,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:44:24+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "6ae839178892724e43dd95e1f22b8a4765d6d9988d35b1579220bedfc2c4e89d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:26+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "6ae839178892724e43dd95e1f22b8a4765d6d9988d35b1579220bedfc2c4e89d",
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:26+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "5D",
+      "event": "submission",
+      "guess": "NORWAY",
+      "hit": true,
+      "pattern": "______",
+      "persona": "sports_fan",
+      "request": "6ae839178892724e43dd95e1f22b8a4765d6d9988d35b1579220bedfc2c4e89d",
+      "solved": 3,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:44:26+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "ed565ce76df5d638b31d43c542fda1c8f4950347cd4f2df4a6e31abab75b8c41",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:27+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "ed565ce76df5d638b31d43c542fda1c8f4950347cd4f2df4a6e31abab75b8c41",
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:27+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "7D",
+      "event": "submission",
+      "guess": "MURMU",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "sports_fan",
+      "request": "ed565ce76df5d638b31d43c542fda1c8f4950347cd4f2df4a6e31abab75b8c41",
+      "solved": 4,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:44:27+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "67ef9d8e27e41476bd1b67d514f51965314845d02dd07a2e781612c042ca6142",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:29+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "67ef9d8e27e41476bd1b67d514f51965314845d02dd07a2e781612c042ca6142",
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:29+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "MYSAA",
+      "hit": true,
+      "pattern": "M___A",
+      "persona": "sports_fan",
+      "request": "67ef9d8e27e41476bd1b67d514f51965314845d02dd07a2e781612c042ca6142",
+      "solved": 5,
+      "streak": 0,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:44:29+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "19cda7c9d00592f1f5da93d5705ff20f15c2c464bfa249c799861f25ac42d1e1",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:31+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "19cda7c9d00592f1f5da93d5705ff20f15c2c464bfa249c799861f25ac42d1e1",
+      "result": "b08c362e3186f4606a115463b003831567b76b5bfcf300adc94de9d523b6f19c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:31+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "MYMMP",
+      "hit": false,
+      "pattern": "___M_",
+      "persona": "sports_fan",
+      "request": "19cda7c9d00592f1f5da93d5705ff20f15c2c464bfa249c799861f25ac42d1e1",
+      "solved": 5,
+      "streak": 1,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:44:31+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "f0b2d293a08f3dd20b528e54dd68a170dc25605c2e62f6ba6d669c18ec4872ad",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:32+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "f0b2d293a08f3dd20b528e54dd68a170dc25605c2e62f6ba6d669c18ec4872ad",
+      "result": "7670293e73e1aebe8383a9e73e23acb2cb1217e64489f72d04fffa454d72905f",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:32+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "KOLKA",
+      "hit": false,
+      "pattern": "_____",
+      "persona": "sports_fan",
+      "request": "f0b2d293a08f3dd20b528e54dd68a170dc25605c2e62f6ba6d669c18ec4872ad",
+      "solved": 5,
+      "streak": 2,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:44:32+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "02c25aae655b37a1d9d8cfa70c7d2d17484f3a1d344d3d13b22307121f1f8aa5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:45+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "02c25aae655b37a1d9d8cfa70c7d2d17484f3a1d344d3d13b22307121f1f8aa5",
+      "result": "619aef9707d9ed978d9e646459ecf6d2e477b1b24432369cc195c26969184e58",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:45+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "HITEX",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "entertainment_fan",
+      "request": "02c25aae655b37a1d9d8cfa70c7d2d17484f3a1d344d3d13b22307121f1f8aa5",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:44:45+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "0bc08403eb600aba8b30a56415140b0b8071fdbeca0427b1e45b6af4f7bcc19c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:46+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "0bc08403eb600aba8b30a56415140b0b8071fdbeca0427b1e45b6af4f7bcc19c",
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:46+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "MYSAA",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "entertainment_fan",
+      "request": "0bc08403eb600aba8b30a56415140b0b8071fdbeca0427b1e45b6af4f7bcc19c",
+      "solved": 2,
+      "streak": 0,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:44:46+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "b1987f0dc36578056345d47056ca26c5ce886544403644dc174c891e56966639",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:48+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "b1987f0dc36578056345d47056ca26c5ce886544403644dc174c891e56966639",
+      "result": "7dd50fff5cc599d17098ae00a2f357e2eba0ffae0faf1a195c2aff6bf7c50cd1",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:48+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "3A",
+      "event": "submission",
+      "guess": "BHOHAR",
+      "hit": false,
+      "pattern": "_H____",
+      "persona": "entertainment_fan",
+      "request": "b1987f0dc36578056345d47056ca26c5ce886544403644dc174c891e56966639",
+      "solved": 2,
+      "streak": 1,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:44:48+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "8d9405acc121e0adeb6cd447e61598caa8571b5701f4e7df4e555086915f16d2",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:50+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "8d9405acc121e0adeb6cd447e61598caa8571b5701f4e7df4e555086915f16d2",
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:50+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "5D",
+      "event": "submission",
+      "guess": "NORWAY",
+      "hit": true,
+      "pattern": "____A_",
+      "persona": "entertainment_fan",
+      "request": "8d9405acc121e0adeb6cd447e61598caa8571b5701f4e7df4e555086915f16d2",
+      "solved": 3,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:44:50+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "e090acdf0785511b7e53ca712dea04d50c427576c7187fce62cb13ef46368ed9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:51+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "e090acdf0785511b7e53ca712dea04d50c427576c7187fce62cb13ef46368ed9",
+      "result": "a258eee06efb13b6f29cc273756d34bd2508c7abd3d3c14cacfc5fbe90f1c94a",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:51+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "STAMP",
+      "hit": true,
+      "pattern": "_T___",
+      "persona": "entertainment_fan",
+      "request": "e090acdf0785511b7e53ca712dea04d50c427576c7187fce62cb13ef46368ed9",
+      "solved": 4,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:44:51+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "d3bbb2e619076f4e6562a6afb8989e21b6d2a8956a1a6e8622d7404d3904ba77",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:53+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "d3bbb2e619076f4e6562a6afb8989e21b6d2a8956a1a6e8622d7404d3904ba77",
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:53+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "7D",
+      "event": "submission",
+      "guess": "MURMU",
+      "hit": true,
+      "pattern": "M__M_",
+      "persona": "entertainment_fan",
+      "request": "d3bbb2e619076f4e6562a6afb8989e21b6d2a8956a1a6e8622d7404d3904ba77",
+      "solved": 5,
+      "streak": 0,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:44:53+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "64e27704dc5ad3689ceacad91e525e0eab807cfd86cfe2feba179b3673295fed",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:54+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "64e27704dc5ad3689ceacad91e525e0eab807cfd86cfe2feba179b3673295fed",
+      "result": "bc4a16234f9ce18ff43be111c0d5432b5579c017d7df2066752f7004ad5d6380",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:54+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "ATHLETI",
+      "hit": false,
+      "pattern": "_______",
+      "persona": "entertainment_fan",
+      "request": "64e27704dc5ad3689ceacad91e525e0eab807cfd86cfe2feba179b3673295fed",
+      "solved": 5,
+      "streak": 1,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:44:54+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "3487f6d6e549d98c9173f24dd8f1a2b93cf76b14f0cf2ea0941464bfda428e18",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:56+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "3487f6d6e549d98c9173f24dd8f1a2b93cf76b14f0cf2ea0941464bfda428e18",
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:44:56+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "CUP",
+      "hit": true,
+      "pattern": "___",
+      "persona": "entertainment_fan",
+      "request": "3487f6d6e549d98c9173f24dd8f1a2b93cf76b14f0cf2ea0941464bfda428e18",
+      "solved": 6,
+      "streak": 0,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:44:56+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "fed8df2a87e7fbc8f3e489f40671dd370bba5fc44b9a02ddfbb3dda430c3fbe6",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:04+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "fed8df2a87e7fbc8f3e489f40671dd370bba5fc44b9a02ddfbb3dda430c3fbe6",
+      "result": "a258eee06efb13b6f29cc273756d34bd2508c7abd3d3c14cacfc5fbe90f1c94a",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:04+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "6A",
+      "event": "submission",
+      "guess": "STAMP",
+      "hit": true,
+      "pattern": "_____",
+      "persona": "current_affairs_fan",
+      "request": "fed8df2a87e7fbc8f3e489f40671dd370bba5fc44b9a02ddfbb3dda430c3fbe6",
+      "solved": 1,
+      "streak": 0,
+      "turn": 1
+    },
+    {
+      "at": "2027-01-01T02:45:04+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "6a47d9b4a4d4da49959c3e4f48c924d39ccb178131c7ec654273c638987344b5",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:06+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "6a47d9b4a4d4da49959c3e4f48c924d39ccb178131c7ec654273c638987344b5",
+      "result": "d19816bcfd63f12980f9bada36219b1d7e224ddc695a67e2f6870dd505d9a2b9",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:06+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "4D",
+      "event": "submission",
+      "guess": "KOTAQ",
+      "hit": false,
+      "pattern": "__T__",
+      "persona": "current_affairs_fan",
+      "request": "6a47d9b4a4d4da49959c3e4f48c924d39ccb178131c7ec654273c638987344b5",
+      "solved": 1,
+      "streak": 1,
+      "turn": 2
+    },
+    {
+      "at": "2027-01-01T02:45:06+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "52cfddaae836e5ee777b9fdb79b9b0354aadfb63edd88045be9b11fd79e1085c",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:07+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "52cfddaae836e5ee777b9fdb79b9b0354aadfb63edd88045be9b11fd79e1085c",
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:07+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "7D",
+      "event": "submission",
+      "guess": "MURMU",
+      "hit": true,
+      "pattern": "M____",
+      "persona": "current_affairs_fan",
+      "request": "52cfddaae836e5ee777b9fdb79b9b0354aadfb63edd88045be9b11fd79e1085c",
+      "solved": 2,
+      "streak": 0,
+      "turn": 3
+    },
+    {
+      "at": "2027-01-01T02:45:07+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "206d2fc35e646452936a7f018ce45f4274d7cc61f8f4a996c57a8206c16fe7c4",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:09+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "206d2fc35e646452936a7f018ce45f4274d7cc61f8f4a996c57a8206c16fe7c4",
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:09+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "8A",
+      "event": "submission",
+      "guess": "MYSAA",
+      "hit": true,
+      "pattern": "M____",
+      "persona": "current_affairs_fan",
+      "request": "206d2fc35e646452936a7f018ce45f4274d7cc61f8f4a996c57a8206c16fe7c4",
+      "solved": 3,
+      "streak": 0,
+      "turn": 4
+    },
+    {
+      "at": "2027-01-01T02:45:09+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "c148315fccbee9a72ae47905a67a8dd80c4004d1d1bc5c5d33e47c9e3a4a6f81",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:10+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "c148315fccbee9a72ae47905a67a8dd80c4004d1d1bc5c5d33e47c9e3a4a6f81",
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:10+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "5D",
+      "event": "submission",
+      "guess": "NORWAY",
+      "hit": true,
+      "pattern": "____A_",
+      "persona": "current_affairs_fan",
+      "request": "c148315fccbee9a72ae47905a67a8dd80c4004d1d1bc5c5d33e47c9e3a4a6f81",
+      "solved": 4,
+      "streak": 0,
+      "turn": 5
+    },
+    {
+      "at": "2027-01-01T02:45:11+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "205de9d48458fcb679563a390c75017871707670086750f90bc13985b77bfa49",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:12+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "205de9d48458fcb679563a390c75017871707670086750f90bc13985b77bfa49",
+      "result": "056a8b2d024a77be0e9b05173b954ad45682c5890ee571807287b43bf45c8df2",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:12+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "1A",
+      "event": "submission",
+      "guess": "THROWBQ",
+      "hit": false,
+      "pattern": "_______",
+      "persona": "current_affairs_fan",
+      "request": "205de9d48458fcb679563a390c75017871707670086750f90bc13985b77bfa49",
+      "solved": 4,
+      "streak": 1,
+      "turn": 6
+    },
+    {
+      "at": "2027-01-01T02:45:12+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "6b21ab4840f613f1255991a4847e00cb3b46599e343744ca5c82c2b991a73573",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:14+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "6b21ab4840f613f1255991a4847e00cb3b46599e343744ca5c82c2b991a73573",
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:14+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "2D",
+      "event": "submission",
+      "guess": "CUP",
+      "hit": true,
+      "pattern": "___",
+      "persona": "current_affairs_fan",
+      "request": "6b21ab4840f613f1255991a4847e00cb3b46599e343744ca5c82c2b991a73573",
+      "solved": 5,
+      "streak": 0,
+      "turn": 7
+    },
+    {
+      "at": "2027-01-01T02:45:14+00:00",
+      "event": "request",
+      "kind_id": "player",
+      "request": "dce8c60f0b97ec0de8dd2eb4208f2bce688c5ef49fae0981b411cbd628b0213b",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:15+00:00",
+      "event": "accepted",
+      "kind_id": "player",
+      "request": "dce8c60f0b97ec0de8dd2eb4208f2bce688c5ef49fae0981b411cbd628b0213b",
+      "result": "cc49e25e75ddb9faea994d9d6f9ee1255f6cfa30ce5fbc2485eb8d611df89d1d",
+      "trial": 1
+    },
+    {
+      "at": "2027-01-01T02:45:15+00:00",
+      "board": "16580e0bc2dc1d2e69f2",
+      "entry": "3A",
+      "event": "submission",
+      "guess": "DELPIR",
+      "hit": false,
+      "pattern": "___P__",
+      "persona": "current_affairs_fan",
+      "request": "dce8c60f0b97ec0de8dd2eb4208f2bce688c5ef49fae0981b411cbd628b0213b",
+      "solved": 5,
+      "streak": 1,
+      "turn": 8
+    },
+    {
+      "at": "2027-01-01T02:45:16+00:00",
+      "event": "unloaded",
+      "free": {
+        "commit": 28053,
+        "disk": 3756,
+        "ram": 5080
+      }
+    },
+    {
+      "at": "2027-01-01T02:45:16+00:00",
+      "cmd": "release",
+      "digest": "b9462e96e15bbbfd4d50129e4442ccc64e2c79f50db4b62cb056b4b6f7bb3ee3",
+      "event": "complete"
+    }
+  ],
+  "receipts": {
+    "0359c49792527114cf5bc823f2637c39ca663b55a200d1584f7ea8fd56a97740": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:37:52+00:00",
+          "end": "2027-01-01T02:37:55+00:00",
+          "elapsed": 2.764,
+          "sha": "aaec329038da5f60d11fd580b128f3a92fe7f01916c4283a8be95e1854a3f7c8",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "602ec712e199818c1b1d21bac688ce0fcce627b28a12f88cc8f051f1444d5e95"
+    },
+    "0bab40e77952d84c282305120a0d88eda44616c7ee577e7d493e96762a07053f": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:36:00+00:00",
+          "end": "2027-01-01T02:36:03+00:00",
+          "elapsed": 3.0,
+          "sha": "9450b7e51d2b95247a69cb96e9612f95dc56f51cee1b0eb79c438cf6b69cd45b",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "da65baeec75ab9d10b45168940daeac7b9f7c1ec437bae098e0c9a026597f915"
+    },
+    "167eb9eecfc9ace106a5265a700c8d00e5ccd09fea31cca79be134e9528a1f35": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:36:12+00:00",
+          "end": "2027-01-01T02:36:19+00:00",
+          "elapsed": 7.345,
+          "sha": "3096f1fd78ac8b0aab94405218bd2a9beeed8a6110ef519bb72e6a72e4feff87",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "251533b1ff289039b7ace2fb07d39f8c98d22f39cfbe8eac88d166451caab97f"
+    },
+    "4a7e51d8e4e118f0d7249e66d91c1140d37cd96f490e2f23a071abd2280288e1": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:36:03+00:00",
+          "end": "2027-01-01T02:36:05+00:00",
+          "elapsed": 2.328,
+          "sha": "7103136aba7cbb0aba03e2ecbd2eb12f747046a1e245c066c84eab556ca1ada6",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "7f13400d44c99f8c372d86dc751879b801cdd79eb5dd195c1ee52fa42bb6e4fe"
+    },
+    "50c0d7b227fd8f07f3d5681eab7e12b4f22eb6372043d35f8be138a8c1401a95": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:37:38+00:00",
+          "end": "2027-01-01T02:37:44+00:00",
+          "elapsed": 6.098,
+          "sha": "57a6cf85d78e59e6f95541eb25ce7db48c749f93574f68e39d1a240ab23f2a02",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "600e98be253e50aeea355e69781a84cf6809c4e08e4efacc42b761e4aeea8c58"
+    },
+    "514e8d57f03a9d254ca374aab0b0a82bc287764d3ce76a6350a10699ee66a81a": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:36:05+00:00",
+          "end": "2027-01-01T02:36:12+00:00",
+          "elapsed": 6.656,
+          "sha": "e167afa015de37d400821671675aa5bf529e96bba5a6399458704d4adad1a164",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "b4ba741b04453ae8065f6b08641177920a2d1a77039583c76e7b755baea9674e"
+    },
+    "5779d07cfb5194a55508a3e1df70adc5dd3824759bc8be339d1477b16030bbe9": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:37:55+00:00",
+          "end": "2027-01-01T02:38:06+00:00",
+          "elapsed": 11.145,
+          "sha": "228499ae84c6fc7cc32ee8bcca90cf7cab450b6f89ca1f754ed06c7d99d47be6",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "05365fbfc3bbbabd26f23aa54e2c752e1a08538e5c5789c8d3b7f1883591f570"
+    },
+    "71436b89b2975a42945870e2cc50484065a29948928f6208cd23bf56a18561bf": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:38:16+00:00",
+          "end": "2027-01-01T02:38:19+00:00",
+          "elapsed": 3.043,
+          "sha": "168485ca82a81c350fbfecde0e26353a82a81801f74b1c6b1f5603a5a54190a0",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "c3dc071a4fa55fcdb370839c4754b1d299b87ab1bfc0ec584fe47d6198066f08"
+    },
+    "99a104fd0b2bc4acf01359ee928659713e39a918149194b6ebadaed663e1ee9f": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:37:44+00:00",
+          "end": "2027-01-01T02:37:52+00:00",
+          "elapsed": 8.334,
+          "sha": "232b4bede67010a210d04349ee681fa28dd94d76438f8f5d81390a75b601e3ba",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "b9d99670128c3b35e683f3d225112059d800bc529b1d6e9c48fd7794333ebe36"
+    },
+    "a63d94974134ffe898578e0993f2ddf094250898ea0be3c1f468339f1769c439": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:36:19+00:00",
+          "end": "2027-01-01T02:37:35+00:00",
+          "elapsed": 75.986,
+          "sha": "c92d43d06ffe0fd11fa300b775b0e7c8661ea1a44bc608b38a71ce344de24a0a",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "300a9ab6fea5176936a1c01ef0cd1c1e2ca28bdc2a8c745cd08842ea772899af"
+    },
+    "f7591dfce2ff645c399c5d1fccf2b59a79d56156d0004d8f8963b130fd9e6527": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:35:49+00:00",
+          "end": "2027-01-01T02:36:00+00:00",
+          "elapsed": 11.256,
+          "sha": "9a9a6add068f4761e4694dc6e346905951dbfc7f6db8ca1f3a851ffd2384f9fd",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "b8119ec182ded17f903cccfc1fb09c0dde3f08f95f4720ee157766dacb16372b"
+    },
+    "fb80121f0d181bd82766162750789c98f58ce3eee1fe4dee93dcc422926bca2d": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:38:06+00:00",
+          "end": "2027-01-01T02:38:16+00:00",
+          "elapsed": 9.485,
+          "sha": "2e1edaeebcd3b16dd5c2887b9ee667a2496c1f9664fb818dc4488d389367ebbd",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "38904848c54bc28f7f604a20a8c918a96d3ec797d7f6908fcd0dd6b3ade32c91"
+    },
+    "fcc5048ffce37ac56d14e43a13aaa828fb780414a6e66e48563bebffbf357847": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:37:35+00:00",
+          "end": "2027-01-01T02:37:38+00:00",
+          "elapsed": 2.293,
+          "sha": "775fe16572d8eee3e8d6a5f738cabca70a554f7a3e02a6af0d3317fe5be8797c",
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ],
+      "result": "fe05f13c06e509b7712eca0ba53be2974c1b291b88372a4bbab5fe3f11e02158"
+    },
+    "24a9938728565c77153ac5b3346bb7a5dbbf1a9f78a90a970643660f39269307": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:00+00:00",
+          "end": "2027-01-01T02:44:02+00:00",
+          "elapsed": 1.458,
+          "sha": "215653ce787fbe174c475398cc3deec0a0c2167ccb445fd8999444565a71ba3d",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1481,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5233,
+            "commit": 23735,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "3dc35765aeae7bf97fdbbfd7a35c3c0b6adb3fc89677f6bb893935410f08ec9d"
+    },
+    "3203dcac3eb501480ee6a2ecbb4a4680d5e6858f272bdcaccd3b53e848567aa3": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:51+00:00",
+          "end": "2027-01-01T02:43:52+00:00",
+          "elapsed": 1.454,
+          "sha": "fbc6452c7c05c491a14540a827615f5c756e6f0ace3f53e148cbeceedc605eda",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1479,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5235,
+            "commit": 23741,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac"
+    },
+    "708b3ab81ce669da89281aad6431d7d0fa5a1821c8dfe85cc4f9934aaa7ba510": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:52+00:00",
+          "end": "2027-01-01T02:43:54+00:00",
+          "elapsed": 1.488,
+          "sha": "c07f5d3737008f0959c7f8b3ab4967631787734d2e267f98594aa6d88582f86d",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1478,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5227,
+            "commit": 23734,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "31e5df5e36cf69cf3d68fd5317e0d54c9b7941e76fa3c6a325b4799b5f9417ab"
+    },
+    "8e37c53a65c781cc125cb7d924f154c47a61b4c6d132357868a43c6c5b976aec": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:54+00:00",
+          "end": "2027-01-01T02:43:55+00:00",
+          "elapsed": 1.479,
+          "sha": "36f7c818e02e5a6d78d1901d0d8374496d3923f3ddb68cc939bf5f4e693b34b5",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1481,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5234,
+            "commit": 23734,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "160d0323151e83908b7e1c6f7f5f68b4acf4e5fba1d39292e476c53f7da95c84"
+    },
+    "b096b07ebcc9d7fdf870a43cb58846dfab71dc1b0337fe6a200d387a8a61c784": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:57+00:00",
+          "end": "2027-01-01T02:43:59+00:00",
+          "elapsed": 1.52,
+          "sha": "9cf86c4599a93e408925e06cd6e07551539ce75c77727c6cd62a06a987e20845",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1481,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5241,
+            "commit": 23739,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "fd9bdb19e506e9a4b8414e369c86dc003758eb81260d6fbd8df8eced52c1958b"
+    },
+    "e145b673db7147bae1ac346bdaf2112b2f5b6219a50349d4b0aebbd3cff8cb94": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:40+00:00",
+          "end": "2027-01-01T02:43:51+00:00",
+          "elapsed": 10.23,
+          "sha": "87a426cd11d3707445af910d78bae05fe3d6019a93bd8cf0dd8f156a8e9c5eac",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1475,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5246,
+            "commit": 23752,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "956c4590928f34cbf1a08e3c7d64c57cb42e29012795d3704c6c321c52ec4d58"
+    },
+    "fa4778bc863b6bccd634bbc9870e8fd7d2d462ecfbc429ff0c72b5eeb762b654": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:56+00:00",
+          "end": "2027-01-01T02:43:57+00:00",
+          "elapsed": 1.46,
+          "sha": "9684976b8bb32c9d907f5ae0722dcfecacf83793123474c48e843cea475687ac",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1479,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5230,
+            "commit": 23732,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111"
+    },
+    "fdf736d93e05064d19d9cb26531c67e7335369c42ddee239837600b97b09965c": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:59+00:00",
+          "end": "2027-01-01T02:44:00+00:00",
+          "elapsed": 1.498,
+          "sha": "2fcec84f20f8674bca2b4de2a9b130a9164f762bf1f584b126be688368af28c8",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1485,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5236,
+            "commit": 23736,
+            "disk": 3807
+          }
+        }
+      ],
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d"
+    },
+    "20cb46aef85a46ae005fd5ac029fd2747750f26ca172e4165473c6bf1e64c032": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:31+00:00",
+          "end": "2027-01-01T02:43:32+00:00",
+          "elapsed": 1.438,
+          "sha": "b4eff1030c39971c47a2b1b4d04271c71218cf60d93aa561bca1b0499a9c6207",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1840,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5373,
+            "commit": 23907,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "160d0323151e83908b7e1c6f7f5f68b4acf4e5fba1d39292e476c53f7da95c84"
+    },
+    "6cc84fdbdf07dc82997807a5fb945006933c037ae3a779b6a85d9eea68368634": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:39+00:00",
+          "end": "2027-01-01T02:43:40+00:00",
+          "elapsed": 1.388,
+          "sha": "91d8a1a31971111c00ddb7d942a94a305cc1558bcd88dd40f171cb266b225e96",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1838,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5413,
+            "commit": 23901,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac"
+    },
+    "7be188d055702aac1c864c01843defb8a31976554a3739d15f80252cad4a52d0": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:37+00:00",
+          "end": "2027-01-01T02:43:39+00:00",
+          "elapsed": 1.46,
+          "sha": "dc86646445afd674417d2e79270b0e6bc79ed406b64eba824e06345e5121e009",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1834,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5412,
+            "commit": 23904,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "956c4590928f34cbf1a08e3c7d64c57cb42e29012795d3704c6c321c52ec4d58"
+    },
+    "7fdc575d675b2e56e8d4a56f68af6172683dca94a52be12d38e1d739ad54b52f": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:34+00:00",
+          "end": "2027-01-01T02:43:36+00:00",
+          "elapsed": 1.403,
+          "sha": "c1e09a963e90adc23dd8521eedd31e4e1ebb888cb84471f45cf22d005ca4839c",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1838,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5374,
+            "commit": 23905,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111"
+    },
+    "92fc02c74e5ed19b1b398d84dd17172ee1e76cd8301bdfeb4e04a2bb9abde56c": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:36+00:00",
+          "end": "2027-01-01T02:43:37+00:00",
+          "elapsed": 1.556,
+          "sha": "9be524379cc0d4f00920f8c0b195783ed48e0f567c961d4fede911c37d045d97",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1840,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5402,
+            "commit": 23899,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "497436b1edba2499a8562972c659aec99d50dea34b86760c2c61211659e6bd5c"
+    },
+    "a35c2eff520c744c5b1de56b1f3762c4154b6ac6be2c814ed6fb504fb96e8384": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:29+00:00",
+          "end": "2027-01-01T02:43:31+00:00",
+          "elapsed": 1.468,
+          "sha": "ed6813b4766bd4e8b83a3ad88b99d1b0528691456a058a9ff34e539910aa20cc",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1844,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5391,
+            "commit": 23908,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d"
+    },
+    "ce73a2b095ea29f52a236f9097cc9b0d8e8f9174a4c7563d4ddc6efd1b4a8cef": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:33+00:00",
+          "end": "2027-01-01T02:43:34+00:00",
+          "elapsed": 1.54,
+          "sha": "dd665a7ea938741668ec26cd27ab1f9e5b786bffa0aba875d2f8149f77624278",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1836,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5373,
+            "commit": 23906,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "cb4c424de306aa0e8973770b989785563ace5e3ff0104eeaf5d30eabd5f2921c"
+    },
+    "f9b77f8e8ecdcd2d7c31a98096e349e3ba0110d0e924a67df3a9d21aaf628077": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:17+00:00",
+          "end": "2027-01-01T02:43:29+00:00",
+          "elapsed": 12.614,
+          "sha": "357676a88df4d030718a64ea437ea7cd8f10eabeb7546472e77d5171fc9277fc",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1839,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5391,
+            "commit": 23921,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "fd9bdb19e506e9a4b8414e369c86dc003758eb81260d6fbd8df8eced52c1958b"
+    },
+    "23a104405d11ec4baf32a20d051da8a4bfc5ac0aba3da41febe5c69231ae64af": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:09+00:00",
+          "end": "2027-01-01T02:43:10+00:00",
+          "elapsed": 1.526,
+          "sha": "48b83736844e055c8dfe7477df5ff10da713b2beb2e0ec2f0959b8131dc42689",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3313,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5517,
+            "commit": 24003,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "d58b411cf1009afe988035b76ecd8a1ee625db10081be357eddbde48ed1d9bac"
+    },
+    "2dbea7368da45c235a64d935c09fc49164e939fad843aaf4bde3e750e7f3a03d": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:10+00:00",
+          "end": "2027-01-01T02:43:12+00:00",
+          "elapsed": 1.622,
+          "sha": "d7059890820fd324004fc800ce9a8dc8bbcbf135bcd693216d0f815b2be9c2ea",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3315,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5212,
+            "commit": 23731,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "cda8518e565b99ef7702655d406ca72c0a0d731c50afb18eda591aa2e6fbcfc9"
+    },
+    "416ca5e78518f2f55b78b5ee34490017997254b568063b795b4d8f31556b1e0d": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:38+00:00",
+          "end": "2027-01-01T02:43:05+00:00",
+          "elapsed": 26.745,
+          "sha": "d5e462f1abdce2688fb27ba3b0a6dfc2fc6d7339771fee601e90bb38dd435c8b",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3309,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5310,
+            "commit": 23760,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "9fa1ff421ed6fca35355e142f965c96608571f928132602c435226091d953fda"
+    },
+    "4646785cdbb21e9cbe6aeb9582ad695d01aaeaeb53f8cbe95a5656f312ec3186": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:15+00:00",
+          "end": "2027-01-01T02:43:17+00:00",
+          "elapsed": 1.522,
+          "sha": "3450067be1f01fe4cd90a2aafbb686006a41990d99b85216e9fa2f81efb7f268",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3316,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5569,
+            "commit": 24085,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "b2f5c86eb48fe637ce61cff3ebc0d22043d3dd053f2325af56a7332f9f464a4d"
+    },
+    "6507db2c10e5d782bcbf57a52d90e7112b1b83e20b9066640a5a1e9bf4880c19": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:07+00:00",
+          "end": "2027-01-01T02:43:08+00:00",
+          "elapsed": 1.626,
+          "sha": "7d2eee30534df1dad94121372b307213c6db7a1aa3d412e7f49861656c8455d1",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3309,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5583,
+            "commit": 24103,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "655fdcf6387ef1634a77deb126af09b5e960b09979d4bf4cda85ea7b1ff6ab80"
+    },
+    "bddc1a5311baabe7c71e2bbd04995d1494bed5309ebc0809ec355f1deeaf58bf": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:12+00:00",
+          "end": "2027-01-01T02:43:13+00:00",
+          "elapsed": 1.564,
+          "sha": "a92644bfd6dd7963db7f6b411bc18e98bad755cb69e45ecc977232dae750f85c",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3313,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5569,
+            "commit": 24089,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "fb9393a854cea23631c82debcaef2498e3d3f05301912a89d15b55c0081ad6b7"
+    },
+    "e9e9fadaa049361f9bd2f34e30312f265527c9db430cdfbe682f6d5d888f73d7": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:05+00:00",
+          "end": "2027-01-01T02:43:07+00:00",
+          "elapsed": 1.586,
+          "sha": "341df19b14196bbbefdc6545a074af74d914afa761b15a3d1b022864a8997d45",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3312,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5582,
+            "commit": 24120,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "8edb9dcf36537c6883c124b4bf60254d2eb35adcc7c86b24ee1ef9a4b817f431"
+    },
+    "f7c54198a68216ac26080ebf5a08db4a21ece3d181d33413615fe13b2343b3d0": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:43:14+00:00",
+          "end": "2027-01-01T02:43:15+00:00",
+          "elapsed": 1.472,
+          "sha": "979abdb2ffc60b9f62b90304f3a878541f371b3e0804b98edf57bd47c81ebb07",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3311,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5572,
+            "commit": 24090,
+            "disk": 3808
+          }
+        }
+      ],
+      "result": "5904893ed0c045e7e3ba1f338e988c83d6f3d5f0bb73c36aab2696b9d2f45111"
+    },
+    "205de9d48458fcb679563a390c75017871707670086750f90bc13985b77bfa49": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:11+00:00",
+          "end": "2027-01-01T02:45:12+00:00",
+          "elapsed": 1.515,
+          "sha": "8620e99af381493a0caa2f348a13d4fefb4b4cbf73b5e1971e22164c2611e283",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1159,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 3596,
+            "commit": 22350,
+            "disk": 3756
+          }
+        }
+      ],
+      "result": "056a8b2d024a77be0e9b05173b954ad45682c5890ee571807287b43bf45c8df2"
+    },
+    "206d2fc35e646452936a7f018ce45f4274d7cc61f8f4a996c57a8206c16fe7c4": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:07+00:00",
+          "end": "2027-01-01T02:45:09+00:00",
+          "elapsed": 1.473,
+          "sha": "af11889cc99a36360322de5642c87fb57f92e4bf8fe5f4f026487ff1fd1fcba3",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1160,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3925,
+            "commit": 22637,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb"
+    },
+    "52cfddaae836e5ee777b9fdb79b9b0354aadfb63edd88045be9b11fd79e1085c": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:06+00:00",
+          "end": "2027-01-01T02:45:07+00:00",
+          "elapsed": 1.444,
+          "sha": "f8640d920d9d5ed199faf9f5ee474124f3d3d7d3e5febe808f468474fea19530",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1161,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3963,
+            "commit": 22732,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e"
+    },
+    "6a47d9b4a4d4da49959c3e4f48c924d39ccb178131c7ec654273c638987344b5": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:04+00:00",
+          "end": "2027-01-01T02:45:06+00:00",
+          "elapsed": 1.471,
+          "sha": "531f0e6037a6c6b560cbc2068b17370fca41b77f395e24eb360e59e9ae2d8369",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1158,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3963,
+            "commit": 22730,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "d19816bcfd63f12980f9bada36219b1d7e224ddc695a67e2f6870dd505d9a2b9"
+    },
+    "6b21ab4840f613f1255991a4847e00cb3b46599e343744ca5c82c2b991a73573": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:12+00:00",
+          "end": "2027-01-01T02:45:14+00:00",
+          "elapsed": 1.463,
+          "sha": "57330bd21b90ab9061a30b8cf8eaaeb7fa840506290e902973b04cb36013e0ba",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1165,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 3960,
+            "commit": 22742,
+            "disk": 3756
+          }
+        }
+      ],
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36"
+    },
+    "c148315fccbee9a72ae47905a67a8dd80c4004d1d1bc5c5d33e47c9e3a4a6f81": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:09+00:00",
+          "end": "2027-01-01T02:45:10+00:00",
+          "elapsed": 1.432,
+          "sha": "4f8b747b76114a8ebce5861da695ce91863fafa4525dea959af83e4bae747427",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1158,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3891,
+            "commit": 22612,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927"
+    },
+    "dce8c60f0b97ec0de8dd2eb4208f2bce688c5ef49fae0981b411cbd628b0213b": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:45:14+00:00",
+          "end": "2027-01-01T02:45:15+00:00",
+          "elapsed": 1.516,
+          "sha": "d70c4796218df9b6ce943d9fad7939cd1644312906ab5cbdbebc64cadde3aed3",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1163,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3963,
+            "commit": 22745,
+            "disk": 3756
+          }
+        }
+      ],
+      "result": "cc49e25e75ddb9faea994d9d6f9ee1255f6cfa30ce5fbc2485eb8d611df89d1d"
+    },
+    "fed8df2a87e7fbc8f3e489f40671dd370bba5fc44b9a02ddfbb3dda430c3fbe6": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:56+00:00",
+          "end": "2027-01-01T02:45:04+00:00",
+          "elapsed": 8.078,
+          "sha": "332d6f793562bb3b457d0fde79f6edf677f56e5146e24a0d0347d1431959c929",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1159,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 3971,
+            "commit": 22738,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "a258eee06efb13b6f29cc273756d34bd2508c7abd3d3c14cacfc5fbe90f1c94a"
+    },
+    "02c25aae655b37a1d9d8cfa70c7d2d17484f3a1d344d3d13b22307121f1f8aa5": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:32+00:00",
+          "end": "2027-01-01T02:44:45+00:00",
+          "elapsed": 12.331,
+          "sha": "3944ce3c7ab72f181b15aafad6cec48bc2714bbe1b517d3f0a2aadcb9a3f1504",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1800,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3657,
+            "commit": 22287,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "619aef9707d9ed978d9e646459ecf6d2e477b1b24432369cc195c26969184e58"
+    },
+    "0bc08403eb600aba8b30a56415140b0b8071fdbeca0427b1e45b6af4f7bcc19c": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:45+00:00",
+          "end": "2027-01-01T02:44:46+00:00",
+          "elapsed": 1.498,
+          "sha": "d1ffc63124f74c01042e7d786038c4aa61a6a2d83e9910a00a08c38233083465",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1803,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 4008,
+            "commit": 22669,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb"
+    },
+    "3487f6d6e549d98c9173f24dd8f1a2b93cf76b14f0cf2ea0941464bfda428e18": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:54+00:00",
+          "end": "2027-01-01T02:44:56+00:00",
+          "elapsed": 1.53,
+          "sha": "36e313a4d1b7f281e4913c39af56153430836459b891b17a8080bfcb07162130",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1809,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 4119,
+            "commit": 22889,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36"
+    },
+    "64e27704dc5ad3689ceacad91e525e0eab807cfd86cfe2feba179b3673295fed": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:53+00:00",
+          "end": "2027-01-01T02:44:54+00:00",
+          "elapsed": 1.508,
+          "sha": "70d7933d18c66816a65e277aaeeb3fde08168b3bd13802c66666967435b4a793",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1803,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 4115,
+            "commit": 22887,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "bc4a16234f9ce18ff43be111c0d5432b5579c017d7df2066752f7004ad5d6380"
+    },
+    "8d9405acc121e0adeb6cd447e61598caa8571b5701f4e7df4e555086915f16d2": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:48+00:00",
+          "end": "2027-01-01T02:44:50+00:00",
+          "elapsed": 1.478,
+          "sha": "02487e388e3554521065c2bc2bab3a0c0fcd50c710eabb9abb255e579d112d1c",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1802,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 4102,
+            "commit": 22858,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927"
+    },
+    "b1987f0dc36578056345d47056ca26c5ce886544403644dc174c891e56966639": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:46+00:00",
+          "end": "2027-01-01T02:44:48+00:00",
+          "elapsed": 1.618,
+          "sha": "8a4e66781c2477397b4845d463a0d553593f932869d0af1ae1efeb3aab00ba57",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1807,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 4046,
+            "commit": 22722,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "7dd50fff5cc599d17098ae00a2f357e2eba0ffae0faf1a195c2aff6bf7c50cd1"
+    },
+    "d3bbb2e619076f4e6562a6afb8989e21b6d2a8956a1a6e8622d7404d3904ba77": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:51+00:00",
+          "end": "2027-01-01T02:44:53+00:00",
+          "elapsed": 1.511,
+          "sha": "82742d23b286265caf6682e8e8a621208010b834436da09873cbe7088238c7d9",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1807,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 4114,
+            "commit": 22887,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e"
+    },
+    "e090acdf0785511b7e53ca712dea04d50c427576c7187fce62cb13ef46368ed9": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:50+00:00",
+          "end": "2027-01-01T02:44:51+00:00",
+          "elapsed": 1.444,
+          "sha": "08fa8fd715aad5c42faf2ac0d29c561b05751a1ff2e2bd5e3a17ecbc46add657",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1805,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 4115,
+            "commit": 22888,
+            "disk": 3757
+          }
+        }
+      ],
+      "result": "a258eee06efb13b6f29cc273756d34bd2508c7abd3d3c14cacfc5fbe90f1c94a"
+    },
+    "0e0962ebaafcab981edcf122e1750eceef9f50f766c938491f2b46cfb9d566b6": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:20+00:00",
+          "end": "2027-01-01T02:44:22+00:00",
+          "elapsed": 1.631,
+          "sha": "e666953b5f39e23103771abb65a6ccb1377b4a41d736fb5cc0ede29088f33ae1",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1829,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 4030,
+            "commit": 22623,
+            "disk": 3771
+          }
+        }
+      ],
+      "result": "3c5612352f47ef76dc0f2d1aa72714a1e41ccc06eae4bffee8850b74778d6b36"
+    },
+    "19cda7c9d00592f1f5da93d5705ff20f15c2c464bfa249c799861f25ac42d1e1": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:29+00:00",
+          "end": "2027-01-01T02:44:31+00:00",
+          "elapsed": 1.532,
+          "sha": "2f881025b5783c19f83b81c2b0d5567cea2bd007161411ed2a0dbf30f443c0a5",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1824,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3967,
+            "commit": 22647,
+            "disk": 3763
+          }
+        }
+      ],
+      "result": "b08c362e3186f4606a115463b003831567b76b5bfcf300adc94de9d523b6f19c"
+    },
+    "244e1472683ec23c57dd0ea20ae645c946c7580fc7fe33a4fa86559b172bc8ee": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:03+00:00",
+          "end": "2027-01-01T02:44:20+00:00",
+          "elapsed": 17.13,
+          "sha": "100ccc04525f68ef7c5197778d5832eebce45d0722625a5d3216d4e7630e5dcf",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1822,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3791,
+            "commit": 22404,
+            "disk": 3772
+          }
+        }
+      ],
+      "result": "1fa1843305d4364b3d7b91ba9f47df2f25c8acd4e0a184632483c67ff4577e72"
+    },
+    "67ef9d8e27e41476bd1b67d514f51965314845d02dd07a2e781612c042ca6142": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:27+00:00",
+          "end": "2027-01-01T02:44:29+00:00",
+          "elapsed": 1.589,
+          "sha": "87e419329b5079341bc3a1d2ad9c8e8516c50d9237605f8d55f804db59690ff1",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1824,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3937,
+            "commit": 22631,
+            "disk": 3763
+          }
+        }
+      ],
+      "result": "e202cbe2012898ead4b009b42b8c89d50c86b51871f0b849526f8adad4d6a5fb"
+    },
+    "6ae839178892724e43dd95e1f22b8a4765d6d9988d35b1579220bedfc2c4e89d": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:24+00:00",
+          "end": "2027-01-01T02:44:26+00:00",
+          "elapsed": 1.53,
+          "sha": "e6ec38cc157a63d6c821d21b04f26a6e35df12b854885a87d5b3b3fcf148cb75",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1820,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3943,
+            "commit": 22589,
+            "disk": 3765
+          }
+        }
+      ],
+      "result": "d89f3ffe9eb2e2963e04fa16ca29e26c66de56bd2d826e651715ebf1a3fd0927"
+    },
+    "ccbe57f34f061dd5ef6f027895e7d6ed8edc6190f60917e84838ae6b00ea66ba": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:22+00:00",
+          "end": "2027-01-01T02:44:24+00:00",
+          "elapsed": 1.735,
+          "sha": "5063a0fe20362d9dd722576f216ed083b9a75a947f926e603001a5eb3bd766ff",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1826,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 3875,
+            "commit": 22509,
+            "disk": 3765
+          }
+        }
+      ],
+      "result": "897f973a825a48440de159b63e517659273160fd44f6e30982915cc1a9332be7"
+    },
+    "ed565ce76df5d638b31d43c542fda1c8f4950347cd4f2df4a6e31abab75b8c41": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:26+00:00",
+          "end": "2027-01-01T02:44:27+00:00",
+          "elapsed": 1.549,
+          "sha": "fe0a94f28c7de7ea4462ecda51692bb1655cca9845b1d7553e95660a385a2724",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1823,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 3939,
+            "commit": 22603,
+            "disk": 3763
+          }
+        }
+      ],
+      "result": "9cb2f5cff47846d747c2a0cc245dbb93820620742a380564510bcbf27851697e"
+    },
+    "f0b2d293a08f3dd20b528e54dd68a170dc25605c2e62f6ba6d669c18ec4872ad": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:44:31+00:00",
+          "end": "2027-01-01T02:44:32+00:00",
+          "elapsed": 1.482,
+          "sha": "6853480809c310f97a179186a318885871cf3fdbeaa14357eeaa93427b87794b",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1819,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 3972,
+            "commit": 22650,
+            "disk": 3763
+          }
+        }
+      ],
+      "result": "7670293e73e1aebe8383a9e73e23acb2cb1217e64489f72d04fffa454d72905f"
+    },
+    "169346e85f97f196214fcc3040079578cab4651a458cfa7381975c03cc93dd33": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:29+00:00",
+          "end": "2027-01-01T02:42:30+00:00",
+          "elapsed": 1.634,
+          "sha": "a10bd09f843730ec8904b402c18acc6e8635cdad29c48cf04da5cf4e8fc95168",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1681,
+          "eval_count": 11,
+          "memory_floor_mib": {
+            "ram": 5261,
+            "commit": 23725,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "5e189d61fc299b7e51af736dd910db3b89b066570c819c85ec7259facfb66ea5"
+    },
+    "407a56bb3a4d8ef866deab2ce5cbc2231a66bad6ed7bdb7ff50f663505a16fa5": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:27+00:00",
+          "end": "2027-01-01T02:42:29+00:00",
+          "elapsed": 1.44,
+          "sha": "e462bf07a6ca953a0e6107107451ab8d29e5cef8b8c2bca16681142d74dd5d7c",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1677,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5245,
+            "commit": 23710,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "ffd27001ae9506b27d41fd728401eb339a6204b53045040a60e37d1476bee6bf"
+    },
+    "714910c1c7b8cf22aa146d862bb81d1ce89c61c5b10d5362eb720078474e4743": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:35+00:00",
+          "end": "2027-01-01T02:42:37+00:00",
+          "elapsed": 1.64,
+          "sha": "197ad26726aad802d7f4d8aa923d200bb79622d7f1dcbe59cdb66d4c4635c71f",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1682,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5262,
+            "commit": 23731,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "5a86b296bd587fa731144dd8b753d8925796a3f9f70d0d7085929d0c70260b27"
+    },
+    "8e4dd27a68cd14c20a0cc2aaec02fa69d8c90b78e0dac46f20456144022f72a2": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:31+00:00",
+          "end": "2027-01-01T02:42:32+00:00",
+          "elapsed": 1.402,
+          "sha": "a70e65fd66c0f5c99c7a5966befd4d33f45f19c65352d537cd1e7987e4859c7b",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1678,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5263,
+            "commit": 23728,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "7f61f9ad3b8d0133bcf48229effcacacc0c4a84203eaa7c134287bf61a3b8eb2"
+    },
+    "c0e4aa95695fb3eb67b936b0252eb5f56060da416a75655f24597c7945218d79": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:32+00:00",
+          "end": "2027-01-01T02:42:34+00:00",
+          "elapsed": 1.446,
+          "sha": "e1839952bd39f701f98f79f1140a973531cd891a4194a4c4c8777d18ad7fa2e7",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1682,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5258,
+            "commit": 23723,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0"
+    },
+    "cabf1e8e286a764fef0ab163357efe5c8d459e42624b7217d402446132747773": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:34+00:00",
+          "end": "2027-01-01T02:42:35+00:00",
+          "elapsed": 1.495,
+          "sha": "9b0d1eeabd281d12714b4a8d1e3e51727ed7dcdfd1da013ea0ea532a188e4bad",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1679,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5257,
+            "commit": 23729,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5"
+    },
+    "e0b06a7ee561f3a8c16722660e1af7cb8e32e6436e011eb5c9a7d8f111b06aae": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:14+00:00",
+          "end": "2027-01-01T02:42:26+00:00",
+          "elapsed": 11.542,
+          "sha": "b75b24a5c9cbc4973c5c6fb4c84891efdfa48d70c35bd6e0a2e7bd0577d3bf1a",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1678,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 4964,
+            "commit": 23383,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "bfcd34cd959a24e71cc3d53b0a5da48226ec6c5ad52a8849c82041652ab37dc5"
+    },
+    "f9c2634816b4821ea7d53287c9ccad9bcd88ca8ebcd927af7cba52ea45d33050": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:26+00:00",
+          "end": "2027-01-01T02:42:27+00:00",
+          "elapsed": 1.428,
+          "sha": "019e8e003efdc5e62b09b8e01742d82b887744cd708aa44241999921f0b08647",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 1676,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 4969,
+            "commit": 23389,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3"
+    },
+    "056452e96c8e761a5ed5403eb14ed309c8eb1de6f20ba0f4e98d60b2f8b96291": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:12+00:00",
+          "end": "2027-01-01T02:42:14+00:00",
+          "elapsed": 1.512,
+          "sha": "631999f72382f1eba22b79e78af65396a9d2cd4990dec17b5e1f85832ab54a54",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3028,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5092,
+            "commit": 23539,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "2f426582b682faf12160467e7ff69312f3c218d1bc8aa9e56226cb3c4a84d0d4"
+    },
+    "17975db7878f499b7e7d3ed182d129cfa5d3c3fa76f3818fc6d91b43c1d7bfc5": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:03+00:00",
+          "end": "2027-01-01T02:42:04+00:00",
+          "elapsed": 1.474,
+          "sha": "6bbc9bbb4d2273ed9dbc3be7b7d640d538a04a05a93911e4ac72c03e2b959d0e",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3032,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5485,
+            "commit": 23949,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "ed37525d8b0ef25eeab79e7153e8eae25de2b1d831ee11c1959c223fc5c49973"
+    },
+    "4e47ec316a93b10a93d88f27a37f140be730653421ae388853d3a12c98d01b5e": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:42+00:00",
+          "end": "2027-01-01T02:42:03+00:00",
+          "elapsed": 20.783,
+          "sha": "13dda808c76a976af8ceafa240df3d0705e9fca3b3dc8fa529c67622904a9ebf",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3033,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5272,
+            "commit": 23940,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0"
+    },
+    "a004cffae06304475f15002ac38b5fd9daead36907d75494fc2401585147a98c": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:04+00:00",
+          "end": "2027-01-01T02:42:06+00:00",
+          "elapsed": 1.528,
+          "sha": "0c6aa73aadf26c33b2f9bca4af1e1eec65bc6f5ed302c732c72fde81b220b410",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3030,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5478,
+            "commit": 23952,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5"
+    },
+    "a1953461a514a95bf8607b123dd6e1ced6b527a6b7005107493968cbd6edc5b9": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:06+00:00",
+          "end": "2027-01-01T02:42:08+00:00",
+          "elapsed": 1.655,
+          "sha": "ef4496514c5e836968f3eebd0644d3b04854abb9134a99c7e9f5c1b866cfc626",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3031,
+          "eval_count": 11,
+          "memory_floor_mib": {
+            "ram": 5488,
+            "commit": 23958,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "b364a1f659d0fda7ccafd6b5c40bb47387e5ed26b282077c5f9a7e145761c2ef"
+    },
+    "ac7388773153124ad49e17d8dd9712ff6d12a199a8fa4eac6556fbb1f942c1c1": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:08+00:00",
+          "end": "2027-01-01T02:42:09+00:00",
+          "elapsed": 1.485,
+          "sha": "1bb4b3bbd0056678a7d69d51f43b07b16175f44a4d34ae1186f5afa5e124420d",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3029,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5478,
+            "commit": 23941,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "59b6253616dce1801332706fb494e52c3fbd7b5727022266923d4644d4038700"
+    },
+    "b8a0bb6db07a43d2a29dfc99068c36ab157e49c440c31d07bdca0f28ab4673cd": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:11+00:00",
+          "end": "2027-01-01T02:42:12+00:00",
+          "elapsed": 1.468,
+          "sha": "0235c5a93895cb89ce63250c1c6f61dd625f6ce08eb6addbfbd752d92247a4b0",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3027,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5478,
+            "commit": 23940,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3"
+    },
+    "ea6532bcaf50f7d23ece05d0c589b827af49aabc88f63daa829d17b7193a0450": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:42:09+00:00",
+          "end": "2027-01-01T02:42:11+00:00",
+          "elapsed": 1.563,
+          "sha": "98662526d2e6712afd94da5880d484ce4b2b86182c3179db6d9a45d07cd37716",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 3029,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5480,
+            "commit": 23940,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "9f5eaa6dc445ed246e72dab0ca0bd33df3fe69fd4a6a23650bd1099e2bf7ab3f"
+    },
+    "613d4abc6211f382e247e29d77fd2e3495647ea63ece792af0fb76ebace43f0e": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:33+00:00",
+          "end": "2027-01-01T02:41:35+00:00",
+          "elapsed": 1.463,
+          "sha": "24715bc7fb85beb729bbe11695d92bd8e33c2ea2470901b6d3ba31d56a97fff2",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2035,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5449,
+            "commit": 24140,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "6c4409ee04b0185120b55ea12bdd5231067f9336c2bb94807abc716e6654e8a0"
+    },
+    "711f11b68513819edd3e2c6f87fb9a20507cce329a148f750df33b6306647587": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:32+00:00",
+          "end": "2027-01-01T02:41:33+00:00",
+          "elapsed": 1.5,
+          "sha": "51773b40fe41646ef51a6ba1e72a6f46ad049b8c34fccc32ba40a7dee8d8e620",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2031,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5439,
+            "commit": 24136,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "e1fe55a915f82f30b4805b24d1bb6d2a52f3d5976fb0859473141d10e904c8a5"
+    },
+    "8248d425b4a3d2a05924902255f1135e33c12bf174b841148ff1a5f99f52b49f": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:11+00:00",
+          "end": "2027-01-01T02:41:30+00:00",
+          "elapsed": 18.798,
+          "sha": "4c213389fcfd4c356bd4c538c332a9ea4846c2aae76ca77b39825a2a77409b61",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2030,
+          "eval_count": 7,
+          "memory_floor_mib": {
+            "ram": 5143,
+            "commit": 23762,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "7f61f9ad3b8d0133bcf48229effcacacc0c4a84203eaa7c134287bf61a3b8eb2"
+    },
+    "9707848fc2bb6292a83d204471647b816e3dd708552de0964a4905b387553e51": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:37+00:00",
+          "end": "2027-01-01T02:41:38+00:00",
+          "elapsed": 1.587,
+          "sha": "6ec6c03af0d732ad20bf7ff67f622682400545987cb9ae0684c0b16419357cbe",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2032,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5443,
+            "commit": 24129,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "db6ebadf6cb94fbd39bfecb02589849218227e9f09dbbb8778d002e9c16e34c0"
+    },
+    "9ff5bf604f96c406ef9f678f9b6203afc6b47fb765e4daa0ae443103bd23f0f1": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:38+00:00",
+          "end": "2027-01-01T02:41:40+00:00",
+          "elapsed": 1.43,
+          "sha": "d5de9807374da94a05a8098a6279fa107d6d55e0b99954dc8cbf9e300ae19f08",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2029,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5442,
+            "commit": 24131,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "f4faccabd239fdbc8bc8515c5f51f5ff2f62fcf93d9c2d5b488c36a60123fee3"
+    },
+    "ac14631212266cbac199d16ba65eae3cef1f14619c40c3f4a4e3e109afe266f9": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:35+00:00",
+          "end": "2027-01-01T02:41:37+00:00",
+          "elapsed": 1.657,
+          "sha": "5de27b7e4dc470c5e6d945d575ead249fcc0defba86776b5ca855db49fc21868",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2034,
+          "eval_count": 10,
+          "memory_floor_mib": {
+            "ram": 5443,
+            "commit": 24134,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "9b84b1e8a7cd34e4dfe07966b8529e865e4d9c40de0786a2c7adc08ff680151d"
+    },
+    "b581edf47ee7e6054c6c3c165144f35654a74dc103693fa741c8e28908684ffd": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:30+00:00",
+          "end": "2027-01-01T02:41:32+00:00",
+          "elapsed": 1.466,
+          "sha": "0962a616398deea7b1ea1b44f0b10cfd73e8ca39c2ce728cb97b621050fd33cb",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2031,
+          "eval_count": 8,
+          "memory_floor_mib": {
+            "ram": 5450,
+            "commit": 24138,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "3aa1ce0d91ecd86060747b3753674ee65209e611a43162f049d483f3a276f3c5"
+    },
+    "db3eb06dceb5c8da11daa6841e6a3fa87ed63585267646af5f04bc7e150d0caa": {
+      "trials": [
+        {
+          "trial": 1,
+          "start": "2027-01-01T02:41:40+00:00",
+          "end": "2027-01-01T02:41:42+00:00",
+          "elapsed": 1.626,
+          "sha": "c2b6c43dae7357397a3164e4e84ad5732a3b1aa68cfb888ec0673b8107c34353",
+          "model": "qwen3.5:4b",
+          "prompt_eval_count": 2032,
+          "eval_count": 9,
+          "memory_floor_mib": {
+            "ram": 5436,
+            "commit": 24129,
+            "disk": 3809
+          }
+        }
+      ],
+      "result": "23073860c2a4912914a736fd170d196ddbf96e2f1202d95e47673f7bcc3dcf92"
+    }
+  }
+}

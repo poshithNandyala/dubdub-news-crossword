@@ -1,0 +1,647 @@
+{
+  "choice": "visible",
+  "calibration": {
+    "base": 0.26763006337410494,
+    "visible": 0.25698689390821966
+  },
+  "n": 114,
+  "arms": {
+    "R0": {
+      "band": 3,
+      "all_three": 0,
+      "distance": 1.8666666666666667,
+      "early": 5,
+      "target_brier": 0.17227071126302082,
+      "expected_band": 4.82421875
+    },
+    "base": {
+      "band": 8,
+      "all_three": 1,
+      "distance": 1.0666666666666667,
+      "early": 4,
+      "target_brier": 0.26561575063882775,
+      "expected_band": 5.757894497911322
+    },
+    "visible": {
+      "band": 10,
+      "all_three": 2,
+      "distance": 0.3333333333333333,
+      "early": 1,
+      "target_brier": 0.28043157098726185,
+      "expected_band": 6.345728384677179
+    }
+  },
+  "prediction": {
+    "R0": {
+      "brier": 0.25,
+      "bins": [
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 114,
+          "forecast": 0.5,
+          "observed": 0.5964912280701754
+        }
+      ],
+      "daily": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "base": {
+      "brier": 0.22366236957357002,
+      "bins": [
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 58,
+          "forecast": 0.4584178498985801,
+          "observed": 0.4827586206896552
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 56,
+          "forecast": 0.6144984048209855,
+          "observed": 0.7142857142857143
+        }
+      ],
+      "daily": [
+        0.24397725108316676,
+        0.2089927478311067,
+        0.23014475915148427,
+        0.22134414106643976,
+        0.2150732475913498
+      ]
+    },
+    "visible": {
+      "brier": 0.21213941689053353,
+      "bins": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 29,
+          "forecast": 0.30166880616174585,
+          "observed": 0.2413793103448276
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 44,
+          "forecast": 0.5498056584881214,
+          "observed": 0.7045454545454546
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 41,
+          "forecast": 0.6277579401104185,
+          "observed": 0.7317073170731707
+        }
+      ],
+      "daily": [
+        0.20797394012965864,
+        0.1839530864926425,
+        0.24431068874753648,
+        0.2085828112289215,
+        0.2128588204897411
+      ]
+    }
+  },
+  "brier_delta": {
+    "by_date": [
+      -0.036003310953508116,
+      -0.025039661338464192,
+      0.014165929596052201,
+      -0.012761329837518265,
+      -0.0022144271016086847
+    ],
+    "mean": -0.012370559927009412,
+    "leave_one_out": [
+      -0.006462372170384735,
+      -0.009203284574145716,
+      -0.019004682307774814,
+      -0.012272867449382198,
+      -0.014909593133359593
+    ],
+    "range": [
+      -0.019004682307774814,
+      -0.006462372170384735
+    ]
+  },
+  "comparisons": {
+    "visible_minus_base": {
+      "distance": {
+        "by_date": [
+          -1.6666666666666665,
+          -1,
+          -1.0,
+          0.0,
+          0
+        ],
+        "mean": -0.7333333333333333,
+        "leave_one_out": [
+          -0.5,
+          -0.6666666666666666,
+          -0.6666666666666666,
+          -0.9166666666666666,
+          -0.9166666666666666
+        ],
+        "range": [
+          -0.9166666666666666,
+          -0.5
+        ]
+      },
+      "changed": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ]
+    },
+    "visible_minus_R0": {
+      "distance": {
+        "by_date": [
+          -1,
+          -2.6666666666666665,
+          -1.0,
+          -1.3333333333333335,
+          -1.6666666666666667
+        ],
+        "mean": -1.5333333333333334,
+        "leave_one_out": [
+          -1.6666666666666667,
+          -1.25,
+          -1.6666666666666667,
+          -1.5833333333333333,
+          -1.5
+        ],
+        "range": [
+          -1.6666666666666667,
+          -1.25
+        ]
+      },
+      "changed": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    },
+    "base_minus_R0": {
+      "distance": {
+        "by_date": [
+          0.6666666666666665,
+          -1.6666666666666665,
+          0.0,
+          -1.3333333333333335,
+          -1.6666666666666667
+        ],
+        "mean": -0.8,
+        "leave_one_out": [
+          -1.1666666666666667,
+          -0.5833333333333335,
+          -1.0,
+          -0.6666666666666667,
+          -0.5833333333333334
+        ],
+        "range": [
+          -1.1666666666666667,
+          -0.5833333333333334
+        ]
+      },
+      "changed": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
+      ]
+    }
+  },
+  "days": [
+    {
+      "day": "2026-12-12",
+      "pool": "71baa178b96efaa4a46c907d211589ee8a919d81f20911c1e391b24b4ab049e7",
+      "ids": {
+        "R0": "3a4a6f1e0aee03c3e545",
+        "base": "0824a02bd11a6303d854",
+        "visible": "4e87d1ced6e205b3bcd9"
+      },
+      "chosen": "4e87d1ced6e205b3bcd9",
+      "arms": {
+        "R0": {
+          "scores": {
+            "sports_fan": 1,
+            "entertainment_fan": 4,
+            "current_affairs_fan": 4
+          },
+          "hits": 0,
+          "all_three": false,
+          "distance": 2,
+          "early": 1,
+          "target_brier": 0.10352071126302083,
+          "forecast_target": {
+            "sports_fan": 0.30859375,
+            "entertainment_fan": 0.328125,
+            "current_affairs_fan": 0.328125
+          },
+          "expected": {
+            "sports_fan": 3.37890625,
+            "entertainment_fan": 3.78125,
+            "current_affairs_fan": 3.98046875
+          }
+        },
+        "base": {
+          "scores": {
+            "sports_fan": 2,
+            "entertainment_fan": 1,
+            "current_affairs_fan": 4
+          },
+          "hits": 0,
+          "all_three": false,
+          "distance": 2.6666666666666665,
+          "early": 2,
+          "target_brier": 0.1325105665118146,
+          "forecast_target": {
+            "sports_fan": 0.38312511383734216,
+            "entertainment_fan": 0.383891118141197,
+            "current_affairs_fan": 0.3215189824798358
+          },
+          "expected": {
+            "sports_fan": 3.91231035330814,
+            "entertainment_fan": 4.09910982127926,
+            "current_affairs_fan": 3.951050275900724
+          }
+        },
+        "visible": {
+          "scores": {
+            "sports_fan": 4,
+            "entertainment_fan": 7,
+            "current_affairs_fan": 4
+          },
+          "hits": 0,
+          "all_three": false,
+          "distance": 1,
+          "early": 0,
+          "target_brier": 0.17773373372431767,
+          "forecast_target": {
+            "sports_fan": 0.31944723954283905,
+            "entertainment_fan": 0.4861750426266632,
+            "current_affairs_fan": 0.4413484907058992
+          },
+          "expected": {
+            "sports_fan": 3.6243857744966648,
+            "entertainment_fan": 4.590942311842406,
+            "current_affairs_fan": 4.493327329495214
+          }
+        }
+      },
+      "unique": 3,
+      "brier": {
+        "R0": 0.25,
+        "base": 0.24397725108316676,
+        "visible": 0.20797394012965864
+      }
+    },
+    {
+      "day": "2026-12-13",
+      "pool": "f30476c6cf84e2d4df128b9ee92d90883004f664e627f7bfaa5cc246242d8ec0",
+      "ids": {
+        "R0": "147fa3592b27b7bdfaeb",
+        "base": "1634b81781742b7eeab1",
+        "visible": "6f0440f374de019198f0"
+      },
+      "chosen": "6f0440f374de019198f0",
+      "arms": {
+        "R0": {
+          "scores": {
+            "sports_fan": 4,
+            "entertainment_fan": 2,
+            "current_affairs_fan": 1
+          },
+          "hits": 0,
+          "all_three": false,
+          "distance": 2.6666666666666665,
+          "early": 2,
+          "target_brier": 0.10352071126302083,
+          "forecast_target": {
+            "sports_fan": 0.30859375,
+            "entertainment_fan": 0.328125,
+            "current_affairs_fan": 0.328125
+          },
+          "expected": {
+            "sports_fan": 3.37890625,
+            "entertainment_fan": 3.78125,
+            "current_affairs_fan": 3.98046875
+          }
+        },
+        "base": {
+          "scores": {
+            "sports_fan": 6,
+            "entertainment_fan": 2,
+            "current_affairs_fan": 6
+          },
+          "hits": 2,
+          "all_three": false,
+          "distance": 1,
+          "early": 1,
+          "target_brier": 0.29208634804492933,
+          "forecast_target": {
+            "sports_fan": 0.3966546788858495,
+            "entertainment_fan": 0.3651432390134297,
+            "current_affairs_fan": 0.38444831035303634
+          },
+          "expected": {
+            "sports_fan": 3.9968203429553095,
+            "entertainment_fan": 4.046466451559678,
+            "current_affairs_fan": 4.2449282323184585
+          }
+        },
+        "visible": {
+          "scores": {
+            "sports_fan": 5,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 6
+          },
+          "hits": 3,
+          "all_three": true,
+          "distance": 0,
+          "early": 0,
+          "target_brier": 0.292741806354649,
+          "forecast_target": {
+            "sports_fan": 0.4395534993729706,
+            "entertainment_fan": 0.44734518061467554,
+            "current_affairs_fan": 0.49137657386919475
+          },
+          "expected": {
+            "sports_fan": 4.194104275715336,
+            "entertainment_fan": 4.416761771685778,
+            "current_affairs_fan": 4.744331904674011
+          }
+        }
+      },
+      "unique": 3,
+      "brier": {
+        "R0": 0.25,
+        "base": 0.2089927478311067,
+        "visible": 0.1839530864926425
+      }
+    },
+    {
+      "day": "2026-12-14",
+      "pool": "3b8a027e7c702a1e8920148e45898ad25a25562c6a8718c52550144d269227a5",
+      "ids": {
+        "R0": "0e8046870f02948e9914",
+        "base": "1139b70ebca885166cbd",
+        "visible": "095459a648fede9a2126"
+      },
+      "chosen": "095459a648fede9a2126",
+      "arms": {
+        "R0": {
+          "scores": {
+            "sports_fan": 2,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 4
+          },
+          "hits": 1,
+          "all_three": false,
+          "distance": 1.3333333333333333,
+          "early": 0,
+          "target_brier": 0.21810404459635416,
+          "forecast_target": {
+            "sports_fan": 0.30859375,
+            "entertainment_fan": 0.328125,
+            "current_affairs_fan": 0.328125
+          },
+          "expected": {
+            "sports_fan": 3.37890625,
+            "entertainment_fan": 3.78125,
+            "current_affairs_fan": 3.98046875
+          }
+        },
+        "base": {
+          "scores": {
+            "sports_fan": 6,
+            "entertainment_fan": 2,
+            "current_affairs_fan": 7
+          },
+          "hits": 1,
+          "all_three": false,
+          "distance": 1.3333333333333333,
+          "early": 0,
+          "target_brier": 0.23733195793644118,
+          "forecast_target": {
+            "sports_fan": 0.36942803803925617,
+            "entertainment_fan": 0.3651432390134297,
+            "current_affairs_fan": 0.4254941710541792
+          },
+          "expected": {
+            "sports_fan": 3.824618065823246,
+            "entertainment_fan": 4.032203293665038,
+            "current_affairs_fan": 4.434797640752521
+          }
+        },
+        "visible": {
+          "scores": {
+            "sports_fan": 5,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 7
+          },
+          "hits": 2,
+          "all_three": false,
+          "distance": 0.3333333333333333,
+          "early": 0,
+          "target_brier": 0.2979703884344731,
+          "forecast_target": {
+            "sports_fan": 0.3928712938504509,
+            "entertainment_fan": 0.46022867650036814,
+            "current_affairs_fan": 0.483686693842253
+          },
+          "expected": {
+            "sports_fan": 3.8865834868741085,
+            "entertainment_fan": 4.407780571562103,
+            "current_affairs_fan": 4.755881379447812
+          }
+        }
+      },
+      "unique": 3,
+      "brier": {
+        "R0": 0.25,
+        "base": 0.23014475915148427,
+        "visible": 0.24431068874753648
+      }
+    },
+    {
+      "day": "2026-12-15",
+      "pool": "547cc3b63362e2c801f465b88e0669bb904b77ab47afcce1b642d544fd6052a0",
+      "ids": {
+        "R0": "07662a1c101df3b0b73a",
+        "base": "1800d7118cf9a96aac76",
+        "visible": "1800d7118cf9a96aac76"
+      },
+      "chosen": "1800d7118cf9a96aac76",
+      "arms": {
+        "R0": {
+          "scores": {
+            "sports_fan": 7,
+            "entertainment_fan": 1,
+            "current_affairs_fan": 5
+          },
+          "hits": 1,
+          "all_three": false,
+          "distance": 1.6666666666666667,
+          "early": 1,
+          "target_brier": 0.21810404459635416,
+          "forecast_target": {
+            "sports_fan": 0.30859375,
+            "entertainment_fan": 0.328125,
+            "current_affairs_fan": 0.328125
+          },
+          "expected": {
+            "sports_fan": 3.37890625,
+            "entertainment_fan": 3.78125,
+            "current_affairs_fan": 3.98046875
+          }
+        },
+        "base": {
+          "scores": {
+            "sports_fan": 4,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 6
+          },
+          "hits": 2,
+          "all_three": false,
+          "distance": 0.3333333333333333,
+          "early": 1,
+          "target_brier": 0.3128735203564169,
+          "forecast_target": {
+            "sports_fan": 0.39582012514734455,
+            "entertainment_fan": 0.3844483103530363,
+            "current_affairs_fan": 0.36514323901342977
+          },
+          "expected": {
+            "sports_fan": 3.9778043869919806,
+            "entertainment_fan": 4.056399003286053,
+            "current_affairs_fan": 4.1521867199082045
+          }
+        },
+        "visible": {
+          "scores": {
+            "sports_fan": 4,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 6
+          },
+          "hits": 2,
+          "all_three": false,
+          "distance": 0.3333333333333333,
+          "early": 1,
+          "target_brier": 0.3260234908986723,
+          "forecast_target": {
+            "sports_fan": 0.3535132941629878,
+            "entertainment_fan": 0.3570714736488863,
+            "current_affairs_fan": 0.33686974616593246
+          },
+          "expected": {
+            "sports_fan": 3.8296087893384345,
+            "entertainment_fan": 3.8962768143304536,
+            "current_affairs_fan": 4.006858551462759
+          }
+        }
+      },
+      "unique": 2,
+      "brier": {
+        "R0": 0.25,
+        "base": 0.22134414106643976,
+        "visible": 0.2085828112289215
+      }
+    },
+    {
+      "day": "2026-12-16",
+      "pool": "f364d4d01ad1fc5ae07b5e6990a6b9dec2dd0d6680db795517d99d2acd74266a",
+      "ids": {
+        "R0": "1ce1337b68457c60634e",
+        "base": "9e596559662af58aa92a",
+        "visible": "9e596559662af58aa92a"
+      },
+      "chosen": "9e596559662af58aa92a",
+      "arms": {
+        "R0": {
+          "scores": {
+            "sports_fan": 2,
+            "entertainment_fan": 6,
+            "current_affairs_fan": 3
+          },
+          "hits": 1,
+          "all_three": false,
+          "distance": 1.6666666666666667,
+          "early": 1,
+          "target_brier": 0.21810404459635416,
+          "forecast_target": {
+            "sports_fan": 0.30859375,
+            "entertainment_fan": 0.328125,
+            "current_affairs_fan": 0.328125
+          },
+          "expected": {
+            "sports_fan": 3.37890625,
+            "entertainment_fan": 3.78125,
+            "current_affairs_fan": 3.98046875
+          }
+        },
+        "base": {
+          "scores": {
+            "sports_fan": 6,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 5
+          },
+          "hits": 3,
+          "all_three": true,
+          "distance": 0,
+          "early": 0,
+          "target_brier": 0.3532763603445367,
+          "forecast_target": {
+            "sports_fan": 0.3839794529267917,
+            "entertainment_fan": 0.4076314227219796,
+            "current_affairs_fan": 0.4260250569311852
+          },
+          "expected": {
+            "sports_fan": 3.8218318397092035,
+            "entertainment_fan": 4.150076840453871,
+            "current_affairs_fan": 4.4314573618300495
+          }
+        },
+        "visible": {
+          "scores": {
+            "sports_fan": 6,
+            "entertainment_fan": 5,
+            "current_affairs_fan": 5
+          },
+          "hits": 3,
+          "all_three": true,
+          "distance": 0,
+          "early": 0,
+          "target_brier": 0.30768843552419706,
+          "forecast_target": {
+            "sports_fan": 0.4336314086963101,
+            "entertainment_fan": 0.44238109457738006,
+            "current_affairs_fan": 0.4602286765003681
+          },
+          "expected": {
+            "sports_fan": 4.0913004072734,
+            "entertainment_fan": 4.374552811109063,
+            "current_affairs_fan": 4.5835872120479255
+          }
+        }
+      },
+      "unique": 2,
+      "brier": {
+        "R0": 0.25,
+        "base": 0.2150732475913498,
+        "visible": 0.2128588204897411
+      }
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+[
+  {
+    "number": 0,
+    "source": "189734a3bbd7",
+    "answer": "TULAIL",
+    "clue": "Valley in Gurez where tragic avalanche incidents occurred recently",
+    "digest": "abecf6c748899c601fa8addc35297594d955e5b678247dd347d957fbe57674fa",
+    "support": "",
+    "visible_ids": [],
+    "event": "66cf6d8b4ab9",
+    "method": "independent",
+    "proof_hash": "00736a6755ab5350079a87d8a0f84499b5769449a86be747b1dd6a634cadc300",
+    "decision": "exclude",
+    "reason": "Sensitive avalanche reference and the receipt does not establish the landform."
+  },
+  {
+    "number": 1,
+    "source": "189734a3bbd7",
+    "answer": "OMAR",
+    "clue": "First name of the Chief Minister who met Amit Shah",
+    "digest": "a7b0c876704be244e03cc0235b96107021d6e8736db5f9582847874171140c03",
+    "support": "",
+    "visible_ids": [],
+    "event": "66cf6d8b4ab9",
+    "method": "independent",
+    "proof_hash": "405dab40adb690c9ba1eda8f72d5e5a7b1a7c40542f04e1ac97409a2159c5d0b",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 2,
+    "source": "189734a3bbd7",
+    "answer": "AMIT",
+    "clue": "First name of the Union Home Minister visited by Abdullah",
+    "digest": "b44e80b3195c972adf3db4b2079f287281bc43e7e1a92faa0059d21c31973879",
+    "support": "",
+    "visible_ids": [],
+    "event": "66cf6d8b4ab9",
+    "method": "independent",
+    "proof_hash": "af2139f6a0eabb72934041fe28a38c7971cf0bb102809350e8ff62a62b327aa1",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 3,
+    "source": "2c5346534f82",
+    "answer": "BHOPAL",
+    "clue": "City hosting the 69th National Shooting Championship 2026",
+    "digest": "64e66e44af59906c7555f54fb4a0999ae1e04cb4f41e73ed7743c38178310e86",
+    "support": "",
+    "visible_ids": [],
+    "event": "c3d1c90faa46",
+    "method": "independent",
+    "proof_hash": "324ce5016230157a9f835a7c67faf227f35756f131f7ea26edea05dbbd68e073",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 4,
+    "source": "2c5346534f82",
+    "answer": "ANU",
+    "clue": "First name of the Sikkim shooter qualifying for nationals",
+    "digest": "04bedc9b5a018f6423e4847ef06d8441627bd67b92c6a73e1b2807f92ffc0335",
+    "support": "2c5346534f82",
+    "visible_ids": [
+      "2c5346534f82"
+    ],
+    "event": "c3d1c90faa46",
+    "method": "independent",
+    "proof_hash": "c8d7a1c506e04c430d60ab4cf2a86b18a74ca6d4f9123670920329bf0f61575e",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 5,
+    "source": "2c5346534f82",
+    "answer": "PISTOL",
+    "clue": "Weapon used by Chhetri in the 10M women's event",
+    "digest": "c3ea9182b247da9d9d3c0533974d237e642b85750c8041451fcc1c84a9099851",
+    "support": "",
+    "visible_ids": [],
+    "event": "c3d1c90faa46",
+    "method": "independent",
+    "proof_hash": "b3c11245fc50abb4727b68183cb77f8f2165d567846d0e8fd63b0300c9ef28ad",
+    "decision": "exclude",
+    "reason": "The event is air pistol and the clue does not identify the missing component."
+  },
+  {
+    "number": 6,
+    "source": "877b20df8d56",
+    "answer": "CHIMPU",
+    "clue": "Location of the Dorjee Khandu Badminton Academy in Arunachal",
+    "digest": "bc26f29bc91cb8cc4a311ad23b22c1137d84a00c9ae58479d938372e06c4833a",
+    "support": "",
+    "visible_ids": [],
+    "event": "99bafe1c6679",
+    "method": "independent",
+    "proof_hash": "7caf53e8f6ffb3d214fbd03e2906903d91f479251b6fc0f6c86c33a1c98a2918",
+    "decision": "exclude",
+    "reason": "The story names both a locality and Itanagar. The clue does not specify which."
+  },
+  {
+    "number": 7,
+    "source": "880ab800e128",
+    "answer": "STAMP",
+    "clue": "Postal item released by Nirmala Sitharaman for ICAS",
+    "digest": "3f966d910b34512363f5fde8bf664a7dc972b7db5f0aa1900ccb0258b78b38b2",
+    "support": "",
+    "visible_ids": [
+      "880ab800e128"
+    ],
+    "event": "9152619d1cf8",
+    "method": "independent",
+    "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 8,
+    "source": "880ab800e128",
+    "answer": "KUBERA",
+    "clue": "Lord depicted on the label of the ICAS stamp",
+    "digest": "1222bb4e71301e71a43071b5ccfbb104c2e134e7cdacbfe2f6b8cde7397f4213",
+    "support": "",
+    "visible_ids": [],
+    "event": "9152619d1cf8",
+    "method": "independent",
+    "proof_hash": "085fc46c8fa6c18f36fe7e5c2fb3f1eb3b8889afd1298235770c6731557bb6e6",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 9,
+    "source": "880ab800e128",
+    "answer": "DELHI",
+    "clue": "City where the ICAS My Stamp was released",
+    "digest": "5eec39284eca8d3042de8dbca0784d7b91e364f799accc9252b0f1f537eaa0f5",
+    "support": "",
+    "visible_ids": [],
+    "event": "9152619d1cf8",
+    "method": "independent",
+    "proof_hash": "b62e61b2fd8084c5db9c003cbbdf6ddc65a7e75986255242a0bd8b1fc6018692",
+    "decision": "exclude",
+    "reason": "The city is New Delhi, with no missing-word cue."
+  },
+  {
+    "number": 10,
+    "source": "94ed1c25b967",
+    "answer": "NORWAY",
+    "clue": "Home country of the World Number One Magnus Carlsen",
+    "digest": "278493ae56ca4db043c45c86748e1855ac159a3ccf1d2db8ed04815eae33b8e4",
+    "support": "94ed1c25b967",
+    "visible_ids": [
+      "94ed1c25b967"
+    ],
+    "event": "07b7cbabbd89",
+    "method": "independent",
+    "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 11,
+    "source": "94ed1c25b967",
+    "answer": "HANS",
+    "clue": "First name of the American Grandmaster who finished third",
+    "digest": "e484f5f949810bd89777b1c9e91d7ac9c0c82906514c5a37430c2b11e1866987",
+    "support": "",
+    "visible_ids": [],
+    "event": "07b7cbabbd89",
+    "method": "independent",
+    "proof_hash": "5bc2e8460553025cda224f86360e0b131619267bbc12b063e2ede4dcc0fc5808",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 12,
+    "source": "bf29f6d71470",
+    "answer": "JAMAICA",
+    "clue": "Caribbean nation whose contingent arrived in Kolkata for games",
+    "digest": "6990ec83d0f840788f00a7de21135cc599a273d49ed60235ec10d34c3f6828c1",
+    "support": "",
+    "visible_ids": [],
+    "event": "ef5e07859a9c",
+    "method": "independent",
+    "proof_hash": "f8489c7ec49842a02c826d05a7dcc4a5eee17cbb0009eec27752c49018cc7ed0",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 13,
+    "source": "bf29f6d71470",
+    "answer": "YOGA",
+    "clue": "Discipline demonstrated alongside athletics at the Girmitiya Games",
+    "digest": "1b8e6d8b508245780114b37dc0898b3789892d05947a08a842e2c323e3afb0a4",
+    "support": "",
+    "visible_ids": [],
+    "event": "ef5e07859a9c",
+    "method": "independent",
+    "proof_hash": "23546b072ba4dea59c6066659491a8b560dd52c0bef1180d7591523137a6f557",
+    "decision": "exclude",
+    "reason": "The games are in the future. Demonstrations had not yet taken place."
+  },
+  {
+    "number": 14,
+    "source": "cd9c7986f816",
+    "answer": "KING",
+    "clue": "Shah Rukh Khan film that punched into the Top 5",
+    "digest": "86dcf355195bc3abd133fc630a1bfd25ef3838d9302ef7b9e628e842fbfa8595",
+    "support": "",
+    "visible_ids": [
+      "cd9c7986f816"
+    ],
+    "event": "85a42374dd87",
+    "method": "independent",
+    "proof_hash": "5a1c477740a38e340309cdbf5612c6afd244a128973fe233409558cd562d40c6",
+    "decision": "exclude",
+    "reason": "Which top five and which time period are unspecified."
+  },
+  {
+    "number": 15,
+    "source": "b9f8b59e5a66",
+    "answer": "SUNE",
+    "clue": "First name of the South African player scoring unbeaten 66",
+    "digest": "f172aa8e2356a90749e92564b276af3a0e043dda3fcc415551804da5908305ef",
+    "support": "",
+    "visible_ids": [],
+    "event": "36f65be82084",
+    "method": "independent",
+    "proof_hash": "21cfe2530b9e707e3ea66a95fa320a3876e74830a07d8c7066af7f9cf8f691f3",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 16,
+    "source": "b9f8b59e5a66",
+    "answer": "LAURA",
+    "clue": "First name of the South African skipper scoring 54 runs",
+    "digest": "1767abc83b91e4a30bb63c6b074a979710f5006f7743f5795659d84f45f6260f",
+    "support": "",
+    "visible_ids": [],
+    "event": "36f65be82084",
+    "method": "independent",
+    "proof_hash": "94b017a97a699d42566deeff263a37260a7797b142e6331f0d0c8ec908945c73",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 17,
+    "source": "b7930a52f643",
+    "answer": "KALINGA",
+    "clue": "Stadium in Bhubaneswar hosting the Janjati National Sports Competition",
+    "digest": "e3798038f2648e8b2eb66274a57a68e837744c752928ec6be6fbff47149b5f97",
+    "support": "",
+    "visible_ids": [],
+    "event": "6015e8d556d4",
+    "method": "independent",
+    "proof_hash": "5d2f5569885350c3c9111ad43c4fe3f4b7293b9b8dcf44577b63a8953b619041",
+    "decision": "exclude",
+    "reason": "The answer omits part of the stadium name without a completion cue."
+  },
+  {
+    "number": 18,
+    "source": "b7930a52f643",
+    "answer": "VIKSIT",
+    "clue": "Vision of India that tribal youth should contribute towards",
+    "digest": "136ac50981575943b668c8654fbaccfcb175730eac5ad3e3ce94cf56555efafc",
+    "support": "",
+    "visible_ids": [],
+    "event": "6015e8d556d4",
+    "method": "independent",
+    "proof_hash": "ba8ec0fcc493ad4ffb3d58c03f560618ed8ca58e7af24ee92193cd27f0023922",
+    "decision": "exclude",
+    "reason": "Viksit Bharat is a two-word vision with no missing-word indication."
+  },
+  {
+    "number": 19,
+    "source": "92916416ab16",
+    "answer": "CRICKET",
+    "clue": "Sport returning to the Olympic programme after 128 years",
+    "digest": "915059bb59f22c9737b01d4139a80350cdc62a2a8cbacd19af9b212887bd9c2b",
+    "support": "",
+    "visible_ids": [
+      "92916416ab16"
+    ],
+    "event": "c5f479357fed",
+    "method": "independent",
+    "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 20,
+    "source": "9e596e1ac903",
+    "answer": "MYSAA",
+    "clue": "Action thriller film featuring Rashmika Mandanna as a police officer",
+    "digest": "631bd481b3453c56a190c0e88a2dbb36b4e03d443476430c763a3898d4b1ddef",
+    "support": "",
+    "visible_ids": [
+      "9e596e1ac903"
+    ],
+    "event": "232ebb59c3eb",
+    "method": "independent",
+    "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 21,
+    "source": "9e596e1ac903",
+    "answer": "BANGKOK",
+    "clue": "City where Rashmika Mandanna underwent an 8-hour combat bootcamp",
+    "digest": "d1803dcfce20e7ae244e3e57c1ae2921e90299769a516e224647c2ebce51c3ed",
+    "support": "",
+    "visible_ids": [],
+    "event": "232ebb59c3eb",
+    "method": "independent",
+    "proof_hash": "a5463f6f8b7da1414c711417d7f87f49f86f928c51591334715005d9741680a0",
+    "decision": "exclude",
+    "reason": "The source specifies eight hours per day, not a single eight-hour event."
+  },
+  {
+    "number": 22,
+    "source": "9e596e1ac903",
+    "answer": "JAKES",
+    "clue": "First name of the music director for the film Mysaa",
+    "digest": "a5eaa3b5f5922518be3cc329b1382302da2a9fb8f728bf50a19d00b807a9fb8c",
+    "support": "",
+    "visible_ids": [],
+    "event": "232ebb59c3eb",
+    "method": "independent",
+    "proof_hash": "990270e5917c5878e2153a3a32767ca077466c57cc4408f409551c505f974b06",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 23,
+    "source": "c33a98488bed",
+    "answer": "UGADI",
+    "clue": "Telugu New Year occasion for presenting the film awards",
+    "digest": "36b66aa02a3647067eaf3870060f1452d2025201d20da3667f22bf3d1ae463fb",
+    "support": "",
+    "visible_ids": [],
+    "event": "e91b3e9dfffd",
+    "method": "independent",
+    "proof_hash": "b87a59b5999343b78a46ea98b4fce4b7486a7bf6b987a45085bc63aef745ec13",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 24,
+    "source": "c33a98488bed",
+    "answer": "HITEX",
+    "clue": "Convention complex hosting the Telangana film awards event",
+    "digest": "52f8e4e3c562659c19f149567aa84bc33463b718185a455e893dffdf9f3b8316",
+    "support": "",
+    "visible_ids": [],
+    "event": "e91b3e9dfffd",
+    "method": "independent",
+    "proof_hash": "8e8caf0911907eb685f65621535c42d119b75aec4f9cb717473cc65691f719df",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 25,
+    "source": "4eebb1802981",
+    "answer": "LADAKH",
+    "clue": "Union Territory where the Lieutenant Governor spoke to Modi",
+    "digest": "511e1f7916f304d7f44c310f7e0067490801bc3d807716e0e86b5ed6e9d01427",
+    "support": "",
+    "visible_ids": [
+      "4eebb1802981"
+    ],
+    "event": "ba3eafa65a48",
+    "method": "independent",
+    "proof_hash": "221d92a448bcc4dd26cb9d3d0fdcaec0c0b85d32df969646e0e502ee6c60c623",
+    "decision": "exclude",
+    "reason": "A telephone call with the Lieutenant Governor does not establish the location of the parties."
+  },
+  {
+    "number": 26,
+    "source": "4eebb1802981",
+    "answer": "VINAI",
+    "clue": "First name of the Lieutenant Governor of Ladakh",
+    "digest": "995ea153d123c585efb572e743c63f85b8cc863870e91a2c13d07ee7413a8eb0",
+    "support": "",
+    "visible_ids": [],
+    "event": "ba3eafa65a48",
+    "method": "independent",
+    "proof_hash": "e61984d8f1843f0927d8d1619f9b8e60d0f22eb50f795751427587e329b0a5ef",
+    "decision": "exclude",
+    "reason": "Article does not establish a complete personal name"
+  },
+  {
+    "number": 27,
+    "source": "4eebb1802981",
+    "answer": "ARMY",
+    "clue": "Force coordinating with the Ladakh Administration for relief operations",
+    "digest": "8a3c1acd84243c2520898f6c71efea0cdf740e26e965e50f02aef1c1e7e293de",
+    "support": "",
+    "visible_ids": [],
+    "event": "ba3eafa65a48",
+    "method": "independent",
+    "proof_hash": "6900d66db2a5f3684eb4ce36bfa4458e5f2d4c342a912f52cf49d57457805a5a",
+    "decision": "exclude",
+    "reason": "Several forces are explicitly listed. The question has no disambiguating clue."
+  },
+  {
+    "number": 28,
+    "source": "189734a3bbd7",
+    "answer": "UNION",
+    "clue": "J&K CM calls on ___ Home Minister regarding situation arising from heavy snowfall across UT",
+    "digest": "ef85e6844b2c402b3e22ba85d6d4b34966e27ffbaad96422e7e97b2e6851cca2",
+    "support": "189734a3bbd7",
+    "visible_ids": [
+      "189734a3bbd7"
+    ],
+    "event": "66cf6d8b4ab9",
+    "method": "exact headline completion",
+    "proof_hash": "ad729e1cb4d8612b81acfeb1ebee20d053439c8d159b6da3baebfae072ebc09a",
+    "decision": "exclude",
+    "reason": "The generic office fragment lacks a distinctive answer hook."
+  },
+  {
+    "number": 29,
+    "source": "2c5346534f82",
+    "answer": "ANU",
+    "clue": "___ Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+    "digest": "2251f94b97c7ac11b3cb2900444454332a80fb89c46dd1f3171cd9e6205b0bc6",
+    "support": "2c5346534f82",
+    "visible_ids": [
+      "2c5346534f82"
+    ],
+    "event": "c3d1c90faa46",
+    "method": "exact headline completion",
+    "proof_hash": "e470b6f32719d9a8626d392676d93246bbb5fd7af6cee266143020ad97935779",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 30,
+    "source": "4eebb1802981",
+    "answer": "PRIME",
+    "clue": "___ Minister speaks with Ladakh LG to enquire about prevailing situation in UT",
+    "digest": "5bd0e950a710f02f34a65a2c066eda4622190a4a93f8e5b087278d3547a931a4",
+    "support": "4eebb1802981",
+    "visible_ids": [
+      "4eebb1802981"
+    ],
+    "event": "ba3eafa65a48",
+    "method": "exact headline completion",
+    "proof_hash": "3f57c77417db0a8b157299b70c5d4c4d094de955acec7fc312bbc52e45567e39",
+    "decision": "exclude",
+    "reason": "Generic title completion that does not identify a news figure."
+  },
+  {
+    "number": 31,
+    "source": "877b20df8d56",
+    "answer": "CUP",
+    "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026",
+    "digest": "3c9adbe6acd1a132745078b51be605ffe471498bcdd5123185dcf5fc3fcc6ab7",
+    "support": "877b20df8d56",
+    "visible_ids": [
+      "877b20df8d56"
+    ],
+    "event": "99bafe1c6679",
+    "method": "exact headline completion",
+    "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 32,
+    "source": "880ab800e128",
+    "answer": "NIRMALA",
+    "clue": "FM ___ Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+    "digest": "9b3d6ad8207a4c093a5d2f4b31bfc0654c18194d7de246925cf12ee86427e362",
+    "support": "880ab800e128",
+    "visible_ids": [
+      "880ab800e128"
+    ],
+    "event": "9152619d1cf8",
+    "method": "exact headline completion",
+    "proof_hash": "d88be6e9052044f34049bad88542e079b3ad36cda930be4f3723c74de2f623aa",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 33,
+    "source": "92916416ab16",
+    "answer": "MEN",
+    "clue": "Indian ___’s Cricket team secure direct qualification for 2028 Olympics",
+    "digest": "209c71c14e59150b947b073c12889d330981c565eda17e827ce69043643a8434",
+    "support": "92916416ab16",
+    "visible_ids": [
+      "877b20df8d56",
+      "92916416ab16"
+    ],
+    "event": "c5f479357fed",
+    "method": "exact headline completion",
+    "proof_hash": "064e6b079c00b4cdf45b7e99fea0973eb4ac4a8b225beea33a0d354d847a56c1",
+    "decision": "exclude",
+    "reason": "Awkward possessive fragment and agreement in the original headline."
+  },
+  {
+    "number": 34,
+    "source": "94ed1c25b967",
+    "answer": "NUMBER",
+    "clue": "World ___ One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+    "digest": "f562b9abe21262baa1e76aa8dc2165860b261a94716c243b6c9c88565822e311",
+    "support": "94ed1c25b967",
+    "visible_ids": [
+      "94ed1c25b967"
+    ],
+    "event": "07b7cbabbd89",
+    "method": "exact headline completion",
+    "proof_hash": "d191ec0a2eeefcf37bf579a0aac02ee8f4e3d3f759b3a62c2599dda25262cf6c",
+    "decision": "exclude",
+    "reason": "Filler token in a long headline."
+  },
+  {
+    "number": 35,
+    "source": "9e596e1ac903",
+    "answer": "MYSAA",
+    "clue": "___: Runtime, certificate and Rashmika Mandanna’s remuneration",
+    "digest": "05776def9dc05867716769a4369596f29423cec94694859ecc335fc98b956567",
+    "support": "9e596e1ac903",
+    "visible_ids": [
+      "9e596e1ac903"
+    ],
+    "event": "232ebb59c3eb",
+    "method": "exact headline completion",
+    "proof_hash": "4fc67a0e0ff6e449c10044f27036222b40aa87b4016efb4404d41ebbc0eedbb5",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 36,
+    "source": "b7930a52f643",
+    "answer": "MURMU",
+    "clue": "President Droupadi ___ calls upon tribal youth to recognise their sporting potential",
+    "digest": "42abc59c3195b6f8134a81230cab39aeb1ab6ede5b69b5b4c4173b16c379716f",
+    "support": "b7930a52f643",
+    "visible_ids": [
+      "b7930a52f643"
+    ],
+    "event": "6015e8d556d4",
+    "method": "exact headline completion",
+    "proof_hash": "ded34edf4660d85e5aa1068315ebbc08220f03da3fb31b9f35427ab7fd0fb662",
+    "decision": "eligible",
+    "reason": ""
+  },
+  {
+    "number": 37,
+    "source": "b9f8b59e5a66",
+    "answer": "SOUTH",
+    "clue": "3rd T20I: ___ Africa Women clinch T20I series 2-1 with 7-wicket victory over India",
+    "digest": "e736af1b187a7e689cc840c0e4e16712d03e4681e8af68b0a39a4302274f8738",
+    "support": "b9f8b59e5a66",
+    "visible_ids": [
+      "b9f8b59e5a66"
+    ],
+    "event": "36f65be82084",
+    "method": "exact headline completion",
+    "proof_hash": "b1cba9cae69f3a09bc6026eb1941d281a81601d4e620c4196c055e2cf24ea0f5",
+    "decision": "exclude",
+    "reason": "The omitted compass direction is predictable without the news and makes a weak hook."
+  },
+  {
+    "number": 38,
+    "source": "c33a98488bed",
+    "answer": "GADDAR",
+    "clue": "Telangana ___ Film Awards on April 7",
+    "digest": "0448644944f99b36e56234a53b2170ab02ab313cf883a80a7f748ea35158992b",
+    "support": "c33a98488bed",
+    "visible_ids": [
+      "c33a98488bed"
+    ],
+    "event": "e91b3e9dfffd",
+    "method": "exact headline completion",
+    "proof_hash": "475994c26e8a27eab68c923aaf2a1cfec9efb40c6b476d4f2f036a9270384bc9",
+    "decision": "eligible",
+    "reason": ""
+  }
+]

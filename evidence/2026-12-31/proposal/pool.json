@@ -1,0 +1,2064 @@
+{
+  "00f9322e4acdcd4ae6a1": {
+    "board": {
+      "puzzle_id": "00f9322e4acdcd4ae6a1",
+      "news_date": "2026-12-31",
+      "grid": [
+        "###MYSAA#",
+        "#A###T###",
+        "#NORWAY##",
+        "#U###M###",
+        "###CUP###",
+        "####G####",
+        "#JAMAICA#",
+        "####D####",
+        "##CRICKET"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 4,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 6,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 2,
+          "answer": "ANU",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "___ Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 2,
+          "answer": "NORWAY",
+          "topic": "sports",
+          "source": {
+            "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+            "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Home country of the World Number One Magnus Carlsen"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 4,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 5,
+          "col": 5,
+          "answer": "UGADI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Telugu New Year occasion for presenting the film awards"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 7,
+          "col": 2,
+          "answer": "JAMAICA",
+          "topic": "sports",
+          "source": {
+            "title": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3",
+            "url": "https://newsonair.gov.in/international-contigents-start-to-arrive-for-world-girmitiya-games-to-be-held-in-kolkata-from-january-3/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Caribbean nation whose contingent arrived in Kolkata for games"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 3,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "2D": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      },
+      "3D": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": true,
+        "headline_id": "2c5346534f82",
+        "visible_ids": [
+          "2c5346534f82"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "e470b6f32719d9a8626d392676d93246bbb5fd7af6cee266143020ad97935779"
+      },
+      "4A": {
+        "id": "94ed1c25b967",
+        "event": "07b7cbabbd89",
+        "headline": true,
+        "headline_id": "94ed1c25b967",
+        "visible_ids": [
+          "94ed1c25b967"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc"
+      },
+      "5A": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "6D": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "b87a59b5999343b78a46ea98b4fce4b7486a7bf6b987a45085bc63aef745ec13"
+      },
+      "7A": {
+        "id": "bf29f6d71470",
+        "event": "ef5e07859a9c",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "f8489c7ec49842a02c826d05a7dcc4a5eee17cbb0009eec27752c49018cc7ed0"
+      },
+      "8A": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.875,
+      "score": 92.5
+    }
+  },
+  "1fda67edee1f351d3295": {
+    "board": {
+      "puzzle_id": "1fda67edee1f351d3295",
+      "news_date": "2026-12-31",
+      "grid": [
+        "#########",
+        "C#B#S####",
+        "R#HITEX##",
+        "I#O#A####",
+        "CUP#MURMU",
+        "K#A#P##Y#",
+        "E#L####S#",
+        "T######A#",
+        "#JAMAICA#"
+      ],
+      "words": [
+        {
+          "id": "1D",
+          "direction": "down",
+          "row": 2,
+          "col": 1,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 2,
+          "col": 3,
+          "answer": "BHOPAL",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "City hosting the 69th National Shooting Championship 2026"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 5,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 3,
+          "answer": "HITEX",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Convention complex hosting the Telangana film awards event"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 1,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "6A",
+          "direction": "across",
+          "row": 5,
+          "col": 5,
+          "answer": "MURMU",
+          "topic": "sports",
+          "source": {
+            "title": "President Droupadi Murmu calls upon tribal youth to recognise their sporting potential",
+            "url": "https://newsonair.gov.in/president-droupadi-murmu-calls-upon-tribal-youth-to-recognise-their-sporting-potential/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "President Droupadi ___ calls upon tribal youth to recognise their sporting potential"
+        },
+        {
+          "id": "7D",
+          "direction": "down",
+          "row": 5,
+          "col": 8,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 2,
+          "answer": "JAMAICA",
+          "topic": "sports",
+          "source": {
+            "title": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3",
+            "url": "https://newsonair.gov.in/international-contigents-start-to-arrive-for-world-girmitiya-games-to-be-held-in-kolkata-from-january-3/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Caribbean nation whose contingent arrived in Kolkata for games"
+        }
+      ]
+    },
+    "info": {
+      "1D": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      },
+      "2D": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "324ce5016230157a9f835a7c67faf227f35756f131f7ea26edea05dbbd68e073"
+      },
+      "3D": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      },
+      "4A": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "8e8caf0911907eb685f65621535c42d119b75aec4f9cb717473cc65691f719df"
+      },
+      "5A": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "6A": {
+        "id": "b7930a52f643",
+        "event": "6015e8d556d4",
+        "headline": true,
+        "headline_id": "b7930a52f643",
+        "visible_ids": [
+          "b7930a52f643"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "ded34edf4660d85e5aa1068315ebbc08220f03da3fb31b9f35427ab7fd0fb662"
+      },
+      "7D": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "8A": {
+        "id": "bf29f6d71470",
+        "event": "ef5e07859a9c",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "f8489c7ec49842a02c826d05a7dcc4a5eee17cbb0009eec27752c49018cc7ed0"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.75,
+      "score": 90.0
+    }
+  },
+  "75702f6f06ce3042066b": {
+    "board": {
+      "puzzle_id": "75702f6f06ce3042066b",
+      "news_date": "2026-12-31",
+      "grid": [
+        "#########",
+        "C#B#S####",
+        "R#HITEX##",
+        "I#O#A####",
+        "CUP#MURMU",
+        "K#A#P##Y#",
+        "E#L####S#",
+        "T######A#",
+        "###NORWAY"
+      ],
+      "words": [
+        {
+          "id": "1D",
+          "direction": "down",
+          "row": 2,
+          "col": 1,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 2,
+          "col": 3,
+          "answer": "BHOPAL",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "City hosting the 69th National Shooting Championship 2026"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 5,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 3,
+          "answer": "HITEX",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Convention complex hosting the Telangana film awards event"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 1,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "6A",
+          "direction": "across",
+          "row": 5,
+          "col": 5,
+          "answer": "MURMU",
+          "topic": "sports",
+          "source": {
+            "title": "President Droupadi Murmu calls upon tribal youth to recognise their sporting potential",
+            "url": "https://newsonair.gov.in/president-droupadi-murmu-calls-upon-tribal-youth-to-recognise-their-sporting-potential/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "President Droupadi ___ calls upon tribal youth to recognise their sporting potential"
+        },
+        {
+          "id": "7D",
+          "direction": "down",
+          "row": 5,
+          "col": 8,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 4,
+          "answer": "NORWAY",
+          "topic": "sports",
+          "source": {
+            "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+            "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Home country of the World Number One Magnus Carlsen"
+        }
+      ]
+    },
+    "info": {
+      "1D": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      },
+      "2D": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "324ce5016230157a9f835a7c67faf227f35756f131f7ea26edea05dbbd68e073"
+      },
+      "3D": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      },
+      "4A": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "8e8caf0911907eb685f65621535c42d119b75aec4f9cb717473cc65691f719df"
+      },
+      "5A": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "6A": {
+        "id": "b7930a52f643",
+        "event": "6015e8d556d4",
+        "headline": true,
+        "headline_id": "b7930a52f643",
+        "visible_ids": [
+          "b7930a52f643"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "ded34edf4660d85e5aa1068315ebbc08220f03da3fb31b9f35427ab7fd0fb662"
+      },
+      "7D": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "8A": {
+        "id": "94ed1c25b967",
+        "event": "07b7cbabbd89",
+        "headline": true,
+        "headline_id": "94ed1c25b967",
+        "visible_ids": [
+          "94ed1c25b967"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.75,
+      "score": 90.0
+    }
+  },
+  "d49e07035c60d31f51e9": {
+    "board": {
+      "puzzle_id": "d49e07035c60d31f51e9",
+      "news_date": "2026-12-31",
+      "grid": [
+        "#########",
+        "C#B#S####",
+        "R#HITEX##",
+        "I#O#A####",
+        "CUP#MURMU",
+        "K#A#P##Y#",
+        "E#L####S#",
+        "T##NORWAY",
+        "#######A#"
+      ],
+      "words": [
+        {
+          "id": "1D",
+          "direction": "down",
+          "row": 2,
+          "col": 1,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 2,
+          "col": 3,
+          "answer": "BHOPAL",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "City hosting the 69th National Shooting Championship 2026"
+        },
+        {
+          "id": "3D",
+          "direction": "down",
+          "row": 2,
+          "col": 5,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        },
+        {
+          "id": "4A",
+          "direction": "across",
+          "row": 3,
+          "col": 3,
+          "answer": "HITEX",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Convention complex hosting the Telangana film awards event"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 1,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "6A",
+          "direction": "across",
+          "row": 5,
+          "col": 5,
+          "answer": "MURMU",
+          "topic": "sports",
+          "source": {
+            "title": "President Droupadi Murmu calls upon tribal youth to recognise their sporting potential",
+            "url": "https://newsonair.gov.in/president-droupadi-murmu-calls-upon-tribal-youth-to-recognise-their-sporting-potential/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "President Droupadi ___ calls upon tribal youth to recognise their sporting potential"
+        },
+        {
+          "id": "7D",
+          "direction": "down",
+          "row": 5,
+          "col": 8,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 8,
+          "col": 4,
+          "answer": "NORWAY",
+          "topic": "sports",
+          "source": {
+            "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+            "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Home country of the World Number One Magnus Carlsen"
+        }
+      ]
+    },
+    "info": {
+      "1D": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      },
+      "2D": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "324ce5016230157a9f835a7c67faf227f35756f131f7ea26edea05dbbd68e073"
+      },
+      "3D": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      },
+      "4A": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "8e8caf0911907eb685f65621535c42d119b75aec4f9cb717473cc65691f719df"
+      },
+      "5A": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "6A": {
+        "id": "b7930a52f643",
+        "event": "6015e8d556d4",
+        "headline": true,
+        "headline_id": "b7930a52f643",
+        "visible_ids": [
+          "b7930a52f643"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "ded34edf4660d85e5aa1068315ebbc08220f03da3fb31b9f35427ab7fd0fb662"
+      },
+      "7D": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "8A": {
+        "id": "94ed1c25b967",
+        "event": "07b7cbabbd89",
+        "headline": true,
+        "headline_id": "94ed1c25b967",
+        "visible_ids": [
+          "94ed1c25b967"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.75,
+      "score": 90.0
+    }
+  },
+  "ea8a19d63d2b0c7dfd55": {
+    "board": {
+      "puzzle_id": "ea8a19d63d2b0c7dfd55",
+      "news_date": "2026-12-31",
+      "grid": [
+        "#MYSAA###",
+        "###T#####",
+        "###ANU#N#",
+        "###M###O#",
+        "#CUP###R#",
+        "##G####W#",
+        "#JAMAICA#",
+        "##D####Y#",
+        "CRICKET##"
+      ],
+      "words": [
+        {
+          "id": "1A",
+          "direction": "across",
+          "row": 1,
+          "col": 2,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 4,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        },
+        {
+          "id": "3A",
+          "direction": "across",
+          "row": 3,
+          "col": 4,
+          "answer": "ANU",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "___ Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter"
+        },
+        {
+          "id": "4D",
+          "direction": "down",
+          "row": 3,
+          "col": 8,
+          "answer": "NORWAY",
+          "topic": "sports",
+          "source": {
+            "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+            "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Home country of the World Number One Magnus Carlsen"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 2,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "6D",
+          "direction": "down",
+          "row": 5,
+          "col": 3,
+          "answer": "UGADI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Telugu New Year occasion for presenting the film awards"
+        },
+        {
+          "id": "7A",
+          "direction": "across",
+          "row": 7,
+          "col": 2,
+          "answer": "JAMAICA",
+          "topic": "sports",
+          "source": {
+            "title": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3",
+            "url": "https://newsonair.gov.in/international-contigents-start-to-arrive-for-world-girmitiya-games-to-be-held-in-kolkata-from-january-3/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Caribbean nation whose contingent arrived in Kolkata for games"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 1,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        }
+      ]
+    },
+    "info": {
+      "1A": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "2D": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      },
+      "3A": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": true,
+        "headline_id": "2c5346534f82",
+        "visible_ids": [
+          "2c5346534f82"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "e470b6f32719d9a8626d392676d93246bbb5fd7af6cee266143020ad97935779"
+      },
+      "4D": {
+        "id": "94ed1c25b967",
+        "event": "07b7cbabbd89",
+        "headline": true,
+        "headline_id": "94ed1c25b967",
+        "visible_ids": [
+          "94ed1c25b967"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc"
+      },
+      "5A": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "6D": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "b87a59b5999343b78a46ea98b4fce4b7486a7bf6b987a45085bc63aef745ec13"
+      },
+      "7A": {
+        "id": "bf29f6d71470",
+        "event": "ef5e07859a9c",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "f8489c7ec49842a02c826d05a7dcc4a5eee17cbb0009eec27752c49018cc7ed0"
+      },
+      "8A": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.875,
+      "score": 92.5
+    }
+  },
+  "fd9dd4118e18719c43be": {
+    "board": {
+      "puzzle_id": "fd9dd4118e18719c43be",
+      "news_date": "2026-12-31",
+      "grid": [
+        "#####M##N",
+        "#####Y##O",
+        "#ANU#S##R",
+        "###G#A##W",
+        "##JAMAICA",
+        "###D####Y",
+        "#CRICKET#",
+        "####U####",
+        "STAMP####"
+      ],
+      "words": [
+        {
+          "id": "1D",
+          "direction": "down",
+          "row": 1,
+          "col": 6,
+          "answer": "MYSAA",
+          "topic": "entertainment",
+          "source": {
+            "title": "Mysaa: Runtime, certificate and Rashmika Mandanna’s remuneration",
+            "url": "https://www.siasat.com/mysaa-runtime-certificate-and-rashmika-mandannas-remuneration-3611099/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Action thriller film featuring Rashmika Mandanna as a police officer"
+        },
+        {
+          "id": "2D",
+          "direction": "down",
+          "row": 1,
+          "col": 9,
+          "answer": "NORWAY",
+          "topic": "sports",
+          "source": {
+            "title": "World Number One Magnus Carlsen of Norway wins FIDE World Blitz Championship in Istanbul",
+            "url": "https://newsonair.gov.in/world-number-one-magnus-carlsen-of-norway-wins-fide-world-blitz-championship-in-istanbul/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Home country of the World Number One Magnus Carlsen"
+        },
+        {
+          "id": "3A",
+          "direction": "across",
+          "row": 3,
+          "col": 2,
+          "answer": "ANU",
+          "topic": "sports",
+          "source": {
+            "title": "Anu Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter",
+            "url": "https://newsonair.gov.in/anu-chhetri-becomes-1st-woman-from-sikkim-to-qualify-as-national-level-shooter/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "___ Chhetri becomes 1st woman from Sikkim to qualify as National-Level Shooter"
+        },
+        {
+          "id": "4D",
+          "direction": "down",
+          "row": 3,
+          "col": 4,
+          "answer": "UGADI",
+          "topic": "entertainment",
+          "source": {
+            "title": "Telangana Gaddar Film Awards on April 7",
+            "url": "https://www.siasat.com/telangana-gaddar-film-awards-on-april-7-3611317/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Telugu New Year occasion for presenting the film awards"
+        },
+        {
+          "id": "5A",
+          "direction": "across",
+          "row": 5,
+          "col": 3,
+          "answer": "JAMAICA",
+          "topic": "sports",
+          "source": {
+            "title": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3",
+            "url": "https://newsonair.gov.in/international-contigents-start-to-arrive-for-world-girmitiya-games-to-be-held-in-kolkata-from-january-3/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Caribbean nation whose contingent arrived in Kolkata for games"
+        },
+        {
+          "id": "6A",
+          "direction": "across",
+          "row": 7,
+          "col": 2,
+          "answer": "CRICKET",
+          "topic": "sports",
+          "source": {
+            "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics",
+            "url": "https://newsonair.gov.in/indian-cricket-team-secures-direct-qualification-for-2028-los-angeles-olympics/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Sport returning to the Olympic programme after 128 years"
+        },
+        {
+          "id": "7D",
+          "direction": "down",
+          "row": 7,
+          "col": 5,
+          "answer": "CUP",
+          "topic": "sports",
+          "source": {
+            "title": "India wins both men’s and women’s categories at International Throwball Cup 2026",
+            "url": "https://newsonair.gov.in/india-wins-both-mens-and-womens-categories-at-international-throwball-cup-2026/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "India wins both men’s and women’s categories at International Throwball ___ 2026"
+        },
+        {
+          "id": "8A",
+          "direction": "across",
+          "row": 9,
+          "col": 1,
+          "answer": "STAMP",
+          "topic": "current_affairs",
+          "source": {
+            "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
+            "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
+            "published_date": "2026-12-31"
+          },
+          "clue": "Postal item released by Nirmala Sitharaman for ICAS"
+        }
+      ]
+    },
+    "info": {
+      "1D": {
+        "id": "9e596e1ac903",
+        "event": "232ebb59c3eb",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "9e596e1ac903"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "72d6f87d033430cb3b0154e0f5a4f50828de724ea31a4728e912d3456554fa4b"
+      },
+      "2D": {
+        "id": "94ed1c25b967",
+        "event": "07b7cbabbd89",
+        "headline": true,
+        "headline_id": "94ed1c25b967",
+        "visible_ids": [
+          "94ed1c25b967"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "e5a19952f6d59304dae98a984adbe46b619794806b342263c16d2e81d8ae21cc"
+      },
+      "3A": {
+        "id": "2c5346534f82",
+        "event": "c3d1c90faa46",
+        "headline": true,
+        "headline_id": "2c5346534f82",
+        "visible_ids": [
+          "2c5346534f82"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "e470b6f32719d9a8626d392676d93246bbb5fd7af6cee266143020ad97935779"
+      },
+      "4D": {
+        "id": "c33a98488bed",
+        "event": "e91b3e9dfffd",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "b87a59b5999343b78a46ea98b4fce4b7486a7bf6b987a45085bc63aef745ec13"
+      },
+      "5A": {
+        "id": "bf29f6d71470",
+        "event": "ef5e07859a9c",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": false
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": false
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": false
+          }
+        },
+        "method": "independent",
+        "proof_hash": "f8489c7ec49842a02c826d05a7dcc4a5eee17cbb0009eec27752c49018cc7ed0"
+      },
+      "6A": {
+        "id": "92916416ab16",
+        "event": "c5f479357fed",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "92916416ab16"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "79f8c47ef2a4dd37b0cf06cc4e2660d301acb217be6d535155b347fbf93f7135"
+      },
+      "7D": {
+        "id": "877b20df8d56",
+        "event": "99bafe1c6679",
+        "headline": true,
+        "headline_id": "877b20df8d56",
+        "visible_ids": [
+          "877b20df8d56"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": true,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": true,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": true,
+            "visible": true
+          }
+        },
+        "method": "exact headline completion",
+        "proof_hash": "db265429ed0f51d3d9aa6db571f6605a0e42eab710074da5559b3793d5f76210"
+      },
+      "8A": {
+        "id": "880ab800e128",
+        "event": "9152619d1cf8",
+        "headline": false,
+        "headline_id": "",
+        "visible_ids": [
+          "880ab800e128"
+        ],
+        "aliases": {},
+        "views": {
+          "sports_fan": {
+            "support": false,
+            "visible": true
+          },
+          "entertainment_fan": {
+            "support": false,
+            "visible": true
+          },
+          "current_affairs_fan": {
+            "support": false,
+            "visible": true
+          }
+        },
+        "method": "independent",
+        "proof_hash": "1d2f6b5297ff176a8da5ec63b12bec18b986b43169e1da195faf9f7d2261dcd7"
+      }
+    },
+    "editorial": {
+      "concision": 1.0,
+      "events": 1.0,
+      "balance": 0.75,
+      "crossings": 0.875,
+      "score": 92.5
+    }
+  }
+}

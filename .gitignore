@@ -1,0 +1,14 @@
+private/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.venv/
+.DS_Store
+*.lockfile
+

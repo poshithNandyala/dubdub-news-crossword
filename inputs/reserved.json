@@ -1,0 +1,115 @@
+{
+  "plan": "713ebaae4e263de1fed867b8a178645b54598b9f4c72f6f082e7df543a9d2463",
+  "days": [
+    {
+      "day": "2026-12-06",
+      "digest": "937fe57da66a1b6dad472e4dffc64a508f57bd59ac8891c95112296a9e839c42",
+      "counts": {
+        "sports": 7,
+        "entertainment": 5,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "calibration"
+    },
+    {
+      "day": "2026-12-08",
+      "digest": "f10f54ddefabdbb78f513fa6ed77569f6d661cc7e19d1fb6dcbbdcff1d93ddca",
+      "counts": {
+        "sports": 6,
+        "entertainment": 5,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "calibration"
+    },
+    {
+      "day": "2026-12-09",
+      "digest": "715af240f24f5f9188b76f00fa41075e80e9029eb4d75238f77256b9d5775a58",
+      "counts": {
+        "sports": 7,
+        "entertainment": 7,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "calibration"
+    },
+    {
+      "day": "2026-12-10",
+      "digest": "1fccbe141ab01b2c61341b47b0957ddde4d7f800afbd7554222f2c32f96280b6",
+      "counts": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "calibration"
+    },
+    {
+      "day": "2026-12-11",
+      "digest": "451110c234eb2aa1aaf07701ea25ca2e3fe95a93525cff8a2ea3fac4cdc4c190",
+      "counts": {
+        "sports": 5,
+        "entertainment": 7,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "calibration"
+    },
+    {
+      "day": "2026-12-12",
+      "digest": "e5f2baf68cbc03a39a6833933a8ab9794e679cc8b9ce31257bab231946d0621f",
+      "counts": {
+        "sports": 4,
+        "entertainment": 6,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "test"
+    },
+    {
+      "day": "2026-12-13",
+      "digest": "617549f9d1ac13d981192448e8fbbb2f78c0dcf56072eab1636f0da88745a80f",
+      "counts": {
+        "sports": 7,
+        "entertainment": 7,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "test"
+    },
+    {
+      "day": "2026-12-14",
+      "digest": "eaa1d6be89dd7125ce6504aa3b40667f95da6fac3a865922b80da01b9b44b69f",
+      "counts": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "test"
+    },
+    {
+      "day": "2026-12-15",
+      "digest": "9f41b4baf95ca8d4f90b1eba9fe519a78f7a4141a5f583ede23900af80200a82",
+      "counts": {
+        "sports": 6,
+        "entertainment": 7,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "test"
+    },
+    {
+      "day": "2026-12-16",
+      "digest": "40c90c4bd93adfdc4426869ae23d65ea0380c06f979552d96399f08f3f63a071",
+      "counts": {
+        "sports": 6,
+        "entertainment": 6,
+        "current_affairs": 7
+      },
+      "errors": [],
+      "role": "test"
+    }
+  ]
+}

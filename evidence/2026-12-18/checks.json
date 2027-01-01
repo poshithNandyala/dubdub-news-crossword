@@ -1,0 +1,42 @@
+{
+  "1A": {
+    "decision": "pass",
+    "word": "2354fe608a48db2c76216a1e6b1323204262ec98bdcdc51cb3d32e5b6b6f21dc",
+    "reason": "The publisher names Union Textiles Minister Giriraj Singh. The requested component is explicitly the first name."
+  },
+  "2D": {
+    "decision": "pass",
+    "word": "6e084db12731ac7550e0fea375d75b682b612c7f776765224e8ac6093decc7a8",
+    "reason": "The squash report names Ramit Tandon as the player who defeated Nicolas Mueller. Only his first name is requested."
+  },
+  "3D": {
+    "decision": "pass",
+    "word": "b88649b6ea2cc35670d81405ccf2aad31c267eb8dec2cfdf1993927b1d3b560d",
+    "reason": "The schedule distinguishes Bengaluru on December 18 from Mumbai on December 19. The clue preserves the scheduled status."
+  },
+  "4A": {
+    "decision": "pass",
+    "word": "ca6decda9638b919b9ea189cda6dcf024bf86051bcf95750dc5bf73ff39c5adf",
+    "reason": "The telephone exchange identifies Narendra Modi and Gadi Eisenkot. The clue asks for the Indian leader’s surname."
+  },
+  "5A": {
+    "decision": "pass",
+    "word": "777414a1422c7f7aeaa16320b4238f0a6cbc8b30a82a5da1f0f416b6aaa656f8",
+    "reason": "The minister attended Bhutan’s 119th National Day celebration at its embassy in New Delhi. The requested answer is the country."
+  },
+  "6D": {
+    "decision": "pass",
+    "word": "be0224d5698d853fdec7b538572ba83203e98ddf2f442dc65f3c04ce03909e81",
+    "reason": "The report identifies India and Nepal as the two parties to the security dialogue in Kathmandu."
+  },
+  "7A": {
+    "decision": "pass",
+    "word": "bd156b6c76bbd45904dfbcf22f67133cab65df0765bb67a47d2ad5000e66307a",
+    "reason": "Exact headline completion. The omitted film title is King, and the remaining text identifies SRK and the certification report."
+  },
+  "8A": {
+    "decision": "pass",
+    "word": "af9aa571c82fbbdae86f07ec4b8cc16ae61daf2ae64e45bb71041a255b6d3a78",
+    "reason": "Exact headline completion. The remainder of Khelo India Youth Games and the two athletes are present."
+  }
+}

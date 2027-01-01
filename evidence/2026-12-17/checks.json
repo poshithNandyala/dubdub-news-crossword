@@ -1,0 +1,42 @@
+{
+  "1A": {
+    "decision": "pass",
+    "word": "28b11d3f90fc8b76a63994963a4bc5dcdfd9ce856ddfc5713d473c6f3d56a1d8",
+    "reason": "Kishan describes Siraj practising in the nets during the period before his return to the ODI side."
+  },
+  "2D": {
+    "decision": "pass",
+    "word": "6812a5ef72312c4fb2de0a9bd5a573488baf5a3a0c98e489303ee859aacf2ccd",
+    "reason": "The boxing report associates Nikhat Zareen with Telangana in this championship. The clue concerns the state she represents, not birthplace."
+  },
+  "3D": {
+    "decision": "pass",
+    "word": "167fe114a550672dbc28799076e3760af3241ee15dc1d44bd5bf3a487ae0bb5f",
+    "reason": "Exact title completion. Arjun is supplied and the omitted token is Allu. The qualifier limiting the first screening to India remains intact."
+  },
+  "4D": {
+    "decision": "pass",
+    "word": "5a1bbb79f3856a5da586a16e4ad8c9c0d6604245c0ec987fe25fad5e4a4fa4be",
+    "reason": "The report names Priyadarshi in connection with Idupu Kayitham and identifies the drama as Telugu."
+  },
+  "5A": {
+    "decision": "pass",
+    "word": "a627e0d92a10067fc36b1c7d129398a378569713f32306467a486c0798dc37a4",
+    "reason": "Exact headline completion. The electoral authority specifies Delhi as the SIR territory, without calling it New Delhi."
+  },
+  "6A": {
+    "decision": "pass",
+    "word": "9fbd5bdb2770e0f8bf13de217adde60533c8311c6187f298f4f7e33b80e22514",
+    "reason": "The match report explicitly places the second India–Sri Lanka ODI at a stadium in Bengaluru. It is more than a dateline."
+  },
+  "7A": {
+    "decision": "pass",
+    "word": "250b0952d63a5d19e56ed4b3d88510cb2ad8249fbe8372be9e2f0c586679b81e",
+    "reason": "The ministry names NAKSHA and explains its purpose of creating and updating urban land records."
+  },
+  "8A": {
+    "decision": "pass",
+    "word": "a8fb8adc1d4feff2deed3c212c0dd904169636f1f810dbfecbb7d1143da1a49f",
+    "reason": "The proposal to Russia and Ukraine contains a maritime corridor for Black Sea shipping. The requested answer is the type of corridor."
+  }
+}

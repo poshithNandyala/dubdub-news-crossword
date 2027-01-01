@@ -1,0 +1,9 @@
+* text=auto eol=lf
+check_puzzle.py -text
+*.pdf binary
+
+docs/PROTOCOL.md -text
+study/* -text
+*.zip binary
+*.png binary
+submission/*.json -text
